@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#F3F6FA">
+
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/nv-favicon-48.png">
+<link rel="apple-touch-icon" href="/assets/nv-apple-touch.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F6FA;--bg2:#E9EEF5;--white:#FFF;--ink:#482719;--muted:rgba(72,39,25,.7);--soft:rgba(72,39,25,.6);--hair:rgba(72,39,25,.12);--hair-2:rgba(72,39,25,.07);--orange:#FF681F;--rose:#FF9EBC;--rose-s:#FFE6EE;--jaune-s:#FFF2D0;--bleu-s:#DFE7FF;--t:'Space Grotesk','DM Sans',system-ui,sans-serif;--b:'DM Sans',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;--e:cubic-bezier(.22,.61,.36,1);}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;color-scheme:only light;}
+body{background:var(--bg);color:var(--ink);font-family:var(--b);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+a{color:inherit;}
+b,strong{font-weight:600;}
+h1,h2,h3{font-family:var(--t);font-weight:700;letter-spacing:-.02em;line-height:1.12;}
+.wrap{max-width:760px;margin:0 auto;padding:0 28px;}
+.wide{max-width:1180px;}
+.dot{color:var(--orange);}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;padding:13px 22px;border-radius:100px;background:var(--orange);color:var(--ink);border:0;cursor:pointer;text-decoration:none;transition:background .3s,box-shadow .35s;}
+.btn:hover{background:#FF7A3A;box-shadow:0 12px 28px -14px rgba(255,104,31,.7);}
+header{position:sticky;top:0;z-index:50;background:rgba(243,246,250,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--hair-2);}
+header .wrap{max-width:1180px;display:flex;justify-content:space-between;align-items:center;height:62px;}
+.brand{font-family:var(--t);font-weight:700;font-size:20px;letter-spacing:-.03em;text-decoration:none;}
+header .rt{display:flex;gap:18px;align-items:center;font-size:13.5px;font-weight:500;}
+header .rt a{color:var(--muted);text-decoration:none;}
+header .rt a:hover{color:var(--ink);}
+header .rt a.btn{color:var(--ink);padding:9px 16px;font-size:13px;}
+.bc{font-size:12.5px;color:var(--soft);padding:22px 0 0;}
+.bc a{color:var(--soft);text-decoration:none;}
+.bc a:hover{color:var(--orange);}
+.hd{padding:16px 0 26px;}
+.hd h1{font-size:clamp(28px,4.2vw,44px);margin-bottom:14px;}
+.lead{font-size:18px;color:var(--muted);}
+.meta{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--soft);margin-top:14px;}
+.meta span+span::before{content:'·';margin-right:14px;}
+.cover{margin:6px 0 10px;border-radius:20px;overflow:hidden;background:var(--bg2);}
+.cover img{display:block;width:100%;height:auto;}
+.rte{padding:22px 0 10px;font-size:17px;}
+.rte h2{font-size:clamp(22px,2.5vw,27px);margin:38px 0 12px;}
+.rte h3{font-size:18px;margin:26px 0 8px;}
+.rte p{margin-bottom:16px;color:rgba(72,39,25,.82);}
+.rte p strong,.rte li strong{color:var(--ink);}
+.rte ul,.rte ol{margin:0 0 18px;padding-left:0;list-style:none;}
+.rte li{position:relative;padding-left:18px;margin-bottom:9px;color:rgba(72,39,25,.82);}
+.rte li::before{content:'';position:absolute;left:0;top:11px;width:6px;height:6px;border-radius:50%;background:var(--orange);}
+.rte a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--orange);}
+.rte img{max-width:100%;height:auto;border-radius:16px;margin:10px 0;}
+.rte table{width:100%;border-collapse:collapse;margin:8px 0 22px;font-size:15px;display:block;overflow-x:auto;}
+.rte th,.rte td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--hair);}
+.rte th{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600;}
+.rte tr:first-child td{font-weight:600;color:var(--ink);}
+.rte blockquote{background:var(--rose-s);border-radius:16px;padding:20px 22px;margin:22px 0;font-size:16px;}
+.rte blockquote p:last-child{margin-bottom:0;}
+.aut{display:flex;gap:14px;align-items:center;background:var(--white);border:1px solid var(--hair-2);border-radius:18px;padding:18px 20px;margin:30px 0 10px;}
+.aut .mono{width:46px;height:46px;border-radius:14px;background:var(--rose);display:grid;place-items:center;font-family:var(--t);font-weight:700;font-size:22px;flex:none;}
+.aut .mono i{color:var(--orange);font-style:normal;}
+.aut p{font-size:14px;color:var(--muted);}
+.aut b{color:var(--ink);}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.post{background:var(--white);border:1px solid var(--hair-2);border-radius:18px;padding:22px;text-decoration:none;display:flex;flex-direction:column;gap:10px;transition:transform .35s var(--e),box-shadow .35s var(--e);}
+.post:hover{transform:translateY(-3px);box-shadow:0 22px 40px -28px rgba(72,39,25,.35);}
+.post small{font-size:12px;color:var(--soft);letter-spacing:.04em;}
+.post b{font-family:var(--t);font-size:18px;line-height:1.25;}
+.post span{font-size:14px;color:var(--muted);flex:1;}
+.post em{font-style:normal;font-size:13px;font-weight:600;color:#C94A0E;}
+.pag{display:flex;justify-content:center;gap:10px;margin:30px 0;font-size:14px;}
+.pag a,.pag span{padding:8px 14px;border-radius:100px;background:var(--white);text-decoration:none;}
+.more{padding:40px 0 10px;}
+.more h2{font-size:clamp(20px,2.4vw,26px);margin-bottom:16px;}
+.ct{background:var(--bg2);margin-top:44px;padding:48px 0 52px;}
+.ct h2{font-size:clamp(22px,2.6vw,30px);margin-bottom:10px;}
+.ct p{color:var(--muted);margin-bottom:20px;}
+footer{background:var(--bg2);padding:30px 0;border-top:1px solid var(--hair);}
+footer .wrap{max-width:1180px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:var(--muted);}
+footer a{color:var(--muted);text-decoration:none;}
+footer a:hover{color:var(--orange);}
+footer .lk{display:flex;gap:18px;flex-wrap:wrap;}
+@media (max-width:860px){.posts{grid-template-columns:1fr 1fr;}}
+@media (max-width:620px){.wrap{padding:0 20px;}.posts{grid-template-columns:1fr;}header .rt a:not(.btn){display:none;}.rte{font-size:16px;}footer .lk a{padding:6px 0;}}
+</style>
+
+<title>Alternative à Odoo pour TPE : 3 options et comment choisir · Novyance</title>
+<meta name="description" content="Alternative à Odoo pour une TPE : logiciel léger, ERP libre ou outil sur mesure. Comparatif et quatre questions pour choisir le bon outil.">
+<meta property="og:title" content="Alternative à Odoo pour TPE : 3 options et comment choisir">
+<meta property="og:description" content="Alternative à Odoo pour une TPE : logiciel léger, ERP libre ou outil sur mesure. Comparatif et quatre questions pour choisir le bon outil.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://novyance.fr/blogs/blog/alternative-odoo-tpe">
+<meta property="og:image" content="https://novyance.fr/assets/nv-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://novyance.fr/blogs/blog/alternative-odoo-tpe">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"Alternative à Odoo pour une TPE : trois chemins, un seul critère","description":"Alternative à Odoo pour une TPE : logiciel léger, ERP libre ou outil sur mesure. Comparatif et quatre questions pour choisir le bon outil.","datePublished":"2026-11-30T09:00:00+01:00","dateModified":"2026-11-30T09:00:00+01:00","image":"https://novyance.fr/assets/nv-og.png","mainEntityOfPage":"https://novyance.fr/blogs/blog/alternative-odoo-tpe","author":{"@type":"Person","name":"Aurélien Ruotte","url":"https://novyance.fr/"},"publisher":{"@type":"Organization","name":"Novyance","url":"https://novyance.fr/","logo":{"@type":"ImageObject","url":"https://novyance.fr/assets/nv-apple-touch.png"}}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://novyance.fr/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://novyance.fr/blogs/blog"},{"@type":"ListItem","position":3,"name":"Alternative à Odoo pour une TPE : trois chemins, un seul critère","item":"https://novyance.fr/blogs/blog/alternative-odoo-tpe"}]}
+</script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Odoo est-il trop compliqué pour une TPE ?", "acceptedAnswer": {"@type": "Answer", "text": "Pas forcément, si vous avez un intégrateur et un vrai besoin de relier compta, stocks et production. Pour une petite équipe qui veut surtout suivre ses clients, ses chantiers ou sa trésorerie, il est souvent plus gros que nécessaire."}}, {"@type": "Question", "name": "Existe-t-il une alternative gratuite à Odoo ?", "acceptedAnswer": {"@type": "Answer", "text": "Des ERP libres comme Dolibarr se téléchargent gratuitement. Le logiciel est gratuit, pas sa mise en place : comptez l'hébergement et le temps de configuration, le vôtre ou celui d'un prestataire."}}, {"@type": "Question", "name": "Combien coûte un outil sur mesure pour une TPE ?", "acceptedAnswer": {"@type": "Answer", "text": "La mise en place démarre à partir de 590 €, puis à partir de 89 € par mois, maintenance comprise. Le prix est par entreprise, pas par utilisateur, et il est confirmé au devis selon la taille de l'équipe."}}, {"@type": "Question", "name": "Puis-je migrer depuis Odoo ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, en général. Vos contacts, vos clients et vos produits s'exportent en fichiers que je peux reprendre. Je regarde ce qui vaut la peine d'être gardé avant de tout transférer."}}, {"@type": "Question", "name": "Est-ce que je peux récupérer mes données si j'arrête ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Elles sont exportables à tout moment, et l'engagement est de 3 mois, puis résiliable chaque mois."}}, {"@type": "Question", "name": "Quel délai pour être opérationnel ?", "acceptedAnswer": {"@type": "Answer", "text": "Une semaine en général pour une première version utilisable. Une session de formation est comprise. Vous hésitez entre un logiciel du marché et un outil construit pour vous ? Décrivez votre activité en trois questions , je vous réponds sous 24 h ouvrées, avec un avis franc, même si la réponse est « prenez un logiciel standard »."}}]}</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="/" class="brand">novyance<span class="dot">.</span></a>
+    <div class="rt">
+      <a href="/pages/outils-metier">Outils</a>
+      <a href="/pages/site-internet">Sites</a>
+      <a href="/pages/automatisation-ia-entreprise">Automatisation et IA</a>
+      <a href="/pages/apporteurs-affaires">Apporteurs d'affaires</a>
+      <a href="/blogs/blog">Blog</a>
+      <a href="/#appel" class="btn">Parlons-en</a>
+      
+<button class="nvb" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nvm"><i></i><i></i><i></i></button>
+<nav class="nvm" id="nvm" aria-label="Menu">
+  <a href="/">Accueil</a>
+  <a href="/pages/outils-metier">Outils métier<small>Un outil construit autour de votre métier</small></a>
+  <a href="/pages/automatisation-ia-entreprise">Automatisation et IA<small>Ce qui se répète, on l'automatise</small></a>
+  <a href="/pages/outils-metier#briques">Exemples à essayer<small>Trois outils avec des données fictives</small></a>
+  <a href="/pages/outils-metier#prix">Outils sur mesure<small>À partir de 590 €, puis 89 € par mois</small></a>
+  <a href="/pages/site-internet">Sites internet<small>Dès 400 €, en ligne en 10 jours ouvrés</small></a>
+  <a href="/blogs/blog">Blog</a>
+  <div class="nvm-ct">
+    <a href="tel:+33786523681" class="nvm-tel">07 86 52 36 81</a>
+    <a href="/#appel" class="nvm-go">Parlons-en</a>
+  </div>
+</nav>
+<style>
+  .nvb{display:none;width:44px;height:44px;flex:0 0 44px;border-radius:14px;border:1px solid rgba(72,39,25,.14);background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;padding:0;margin-left:8px;}
+  .nvb i{display:block;width:18px;height:2px;border-radius:2px;background:#482719;transition:transform .25s,opacity .25s;}
+  .nvb[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg);}
+  .nvb[aria-expanded="true"] i:nth-child(2){opacity:0;}
+  .nvb[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+  .nvm{display:none;}
+  @media (max-width:860px){
+    .nvb{display:inline-flex;}
+    .nvm.open{display:block;position:fixed;top:68px;left:12px;right:12px;z-index:80;background:#fff;border:1px solid rgba(72,39,25,.08);border-radius:20px;box-shadow:0 30px 60px -30px rgba(72,39,25,.45);padding:8px;max-height:calc(100vh - 84px);max-height:calc(100dvh - 84px);overflow:auto;animation:nvm-in .2s ease both;}
+    .nvm a{display:block !important;padding:13px 16px !important;border-radius:12px;text-decoration:none;color:#482719 !important;font-weight:600;font-size:16px !important;line-height:1.3;}
+    .nvm a:active,.nvm a:hover{background:#F3F6FA;}
+    .nvm a small{display:block;font-weight:400;font-size:13px;color:rgba(72,39,25,.6);margin-top:2px;}
+    .nvm-ct{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px;border-top:1px solid rgba(72,39,25,.08);margin-top:6px;}
+    .nvm-ct a{text-align:center;border-radius:100px;padding:14px 10px !important;font-size:15px !important;}
+    .nvm-ct .nvm-tel{border:1px solid rgba(72,39,25,.14);}
+    .nvm-ct .nvm-go{background:#FF681F;}
+    @keyframes nvm-in{from{opacity:0;transform:translateY(-6px);}}
+  }
+</style>
+<script>
+  (function(){
+    var b = document.currentScript.parentNode.querySelector('.nvb'), m = document.getElementById('nvm');
+    if (!b || !m) return;
+    function poser(o){ m.classList.toggle('open', o); b.setAttribute('aria-expanded', o ? 'true' : 'false'); b.setAttribute('aria-label', o ? 'Fermer le menu' : 'Ouvrir le menu'); }
+    b.addEventListener('click', function(e){ e.stopPropagation(); poser(!m.classList.contains('open')); });
+    m.addEventListener('click', function(e){ if (e.target.closest('a')) poser(false); });
+    document.addEventListener('click', function(e){ if (m.classList.contains('open') && !m.contains(e.target)) poser(false); });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape') poser(false); });
+  })();
+</script>
+
+    </div>
+  </div>
+</header>
+
+<article class="wrap">
+  <div class="bc"><a href="/">Accueil</a> · <a href="/blogs/blog">Blog</a> · Alternative à Odoo pour une TPE : trois chemins, un seul critère</div>
+  <div class="hd">
+    <h1>Alternative à Odoo pour une TPE : trois chemins, un seul critère</h1>
+    <p class="lead">Odoo est un ERP pensé pour de grandes structures. Une TPE a rarement besoin de tout ça. Voici trois chemins possibles (logiciel léger, ERP libre, outil sur mesure) et quatre questions pour choisir sans se tromper.</p>
+    <div class="meta"><span>Aurélien Ruotte</span><span>30/11/2026</span><span>5 min de lecture</span></div>
+  </div>
+  
+  <div class="rte"><p>Vous cherchez une <strong>alternative à Odoo pour votre TPE</strong> ? Vous êtes probablement dans l'un de ces deux cas. Soit vous avez regardé Odoo et le nombre de modules, de réglages et de devis d'intégration vous a refroidi. Soit vous l'avez installé et personne dans l'équipe ne s'en sert vraiment.</p><p>Les articles qui répondent à cette recherche alignent des listes de logiciels. Je préfère poser la question avant : de quoi avez-vous réellement besoin ? La réponse change complètement le choix.</p><blockquote><p><strong>En bref.</strong> Odoo est un ERP, pensé pour structurer toute une entreprise. Une équipe de 2 à 30 personnes a rarement besoin de tout ça. Trois chemins existent : un logiciel de gestion léger du marché, un ERP libre plus simple comme Dolibarr, ou un outil sur mesure composé de ce dont vous vous servez vraiment. Le bon choix dépend du nombre de choses que vous voulez gérer et de la façon dont votre métier est particulier.</p></blockquote><h2>Pourquoi Odoo pèse lourd dans une petite entreprise</h2><p>Odoo est un bon produit, et c'est justement le sujet. Il couvre la compta, les stocks, la fabrication, le commerce, les RH, le site web. Tout est relié, ce qui est une force dans une entreprise de 200 personnes avec un responsable par service.</p><p>Dans une TPE, le même responsable fait tout. Trois problèmes reviennent :</p><ul><li><strong>Le paramétrage.</strong> Chaque module demande des choix. Personne n'a le temps de les faire, donc on le confie à un intégrateur.</li><li><strong>Le coût caché.</strong> L'abonnement affiché est par utilisateur, et l'<a href="https://www.odoo.com/fr_FR/pricing" target="_blank" rel="noopener">offre Odoo</a> ne dit rien du temps de mise en place. Mes repères de septembre 2026 : de 20 à 35 € par utilisateur et par mois, plus 5 000 à 15 000 € d'intégration chez un partenaire.</li><li><strong>L'adoption.</strong> Un outil qui demande une formation de plusieurs jours reste ouvert par le patron et ignoré par les autres.</li></ul><p><strong>Un outil trop grand pour l'équipe finit comme un tableur que seule une personne comprend.</strong></p><h2>Trois chemins possibles</h2><table><thead><tr><th></th><th>Logiciel de gestion léger</th><th>ERP libre (type Dolibarr)</th><th>Outil sur mesure</th></tr></thead><tbody><tr><td>Mise en route</td><td>Rapide, vous le faites vous-même</td><td>Installation et réglages à prévoir</td><td>Faite avec vous, en une semaine</td></tr><tr><td>Prix</td><td>Abonnement mensuel, souvent par utilisateur</td><td>Logiciel gratuit, hébergement et aide à payer</td><td>Un forfait par entreprise, à partir de 590 € puis à partir de 89 € par mois</td></tr><tr><td>Adapté à votre métier</td><td>Pour les cas courants</td><td>Pour qui sait le configurer</td><td>Construit sur votre façon de travailler</td></tr><tr><td>Risque</td><td>Payer des fonctions inutilisées</td><td>Dépendre de la personne qui l'a installé</td><td>Dépendre d'un seul prestataire (données exportables à tout moment)</td></tr></tbody></table><h2>Le logiciel de gestion léger</h2><p>Si votre besoin se résume à des devis, des factures et un suivi des clients, un logiciel du marché suffit largement. Des éditeurs français visent précisément les TPE et les artisans. Les prix d'entrée tournent autour de quelques dizaines d'euros par mois, avec des différences notables d'un éditeur à l'autre, à vérifier sur leur site.</p><p>Là où ça coince : <strong>dès que votre façon de travailler sort du cas standard, vous vous adaptez au logiciel et non l'inverse.</strong> Un planning d'atelier avec des machines, un suivi de chantier par étapes, une relance de facture qui part de la banque : ces besoins-là demandent des contournements.</p><h2>L'ERP libre plus simple</h2><p><a href="https://www.dolibarr.fr" target="_blank" rel="noopener">Dolibarr</a> est le nom qui revient le plus. Le logiciel est libre, plus léger qu'Odoo, et couvre l'essentiel d'une petite structure. C'est une vraie option si quelqu'un chez vous aime configurer, ou si vous avez un prestataire informatique de confiance.</p><p>Sinon, vous retrouvez en plus petit le même défaut : <strong>beaucoup de réglages à faire avant que l'outil serve réellement</strong>, et une interface que vos équipes devront apprendre.</p><h2>L'outil sur mesure, composé de briques</h2><p>C'est ce que je fais chez Novyance. Je ne vous livre pas un ERP en miniature. Je pars de votre quotidien, je choisis les briques dont vous avez besoin, et je laisse de côté le reste. Un <a href="/pages/outils-metier">outil métier</a> peut contenir seulement un planning, ou seulement un <a href="/pages/crm-sur-mesure">suivi commercial</a>, ou les deux plus des relances de factures.</p><p>Vous pouvez regarder à quoi ça ressemble avec la <a href="/pages/demo-atelier">démo Atelier</a> et la <a href="/pages/demo-pilotage">démo Pilotage</a>, avec des données fictives.</p><p>La différence tient à une chose : <strong>vous ne payez que ce que vous utilisez, et vos équipes retrouvent leurs mots à l'écran.</strong> Un menuisier voit ses chantiers, pas un module « gestion de production ». Le détail du fonctionnement se trouve sur la page <a href="/pages/application-pilotage-sur-mesure">application de pilotage sur mesure</a>.</p><h2>Comment choisir, en quatre questions</h2><ol><li><strong>Combien de fonctions voulez-vous réellement ?</strong> Si c'est une ou deux, un ERP est de trop.</li><li><strong>Votre métier a-t-il des particularités ?</strong> Si oui, un logiciel standard va vous obliger à contourner.</li><li><strong>Qui s'occupera de l'outil ?</strong> Si personne, évitez ce qui demande des réglages réguliers.</li><li><strong>Pouvez-vous récupérer vos données ?</strong> Demandez-le avant de signer, quel que soit le chemin.</li></ol><p>Si vous répondez « une ou deux fonctions, un métier particulier, personne pour s'en occuper », le sur mesure est le plus logique. Si vous répondez « devis et factures, rien de spécial », prenez un logiciel léger et gardez votre argent.</p><h2>Questions fréquentes</h2><h3>Odoo est-il trop compliqué pour une TPE ?</h3><p>Pas forcément, si vous avez un intégrateur et un vrai besoin de relier compta, stocks et production. Pour une petite équipe qui veut surtout suivre ses clients, ses chantiers ou sa trésorerie, il est souvent plus gros que nécessaire.</p><h3>Existe-t-il une alternative gratuite à Odoo ?</h3><p>Des ERP libres comme Dolibarr se téléchargent gratuitement. Le logiciel est gratuit, pas sa mise en place : comptez l'hébergement et le temps de configuration, le vôtre ou celui d'un prestataire.</p><h3>Combien coûte un outil sur mesure pour une TPE ?</h3><p>La mise en place démarre à partir de 590 €, puis à partir de 89 € par mois, maintenance comprise. Le prix est par entreprise, pas par utilisateur, et il est confirmé au devis selon la taille de l'équipe.</p><h3>Puis-je migrer depuis Odoo ?</h3><p>Oui, en général. Vos contacts, vos clients et vos produits s'exportent en fichiers que je peux reprendre. Je regarde ce qui vaut la peine d'être gardé avant de tout transférer.</p><h3>Est-ce que je peux récupérer mes données si j'arrête ?</h3><p>Oui. Elles sont exportables à tout moment, et l'engagement est de 3 mois, puis résiliable chaque mois.</p><h3>Quel délai pour être opérationnel ?</h3><p>Une semaine en général pour une première version utilisable. Une session de formation est comprise.</p><p><strong>Vous hésitez entre un logiciel du marché et un outil construit pour vous ?</strong> <a href="/#top">Décrivez votre activité en trois questions</a>, je vous réponds sous 24 h ouvrées, avec un avis franc, même si la réponse est « prenez un logiciel standard ».</p>
+<script data-goatcounter="https://novyance.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></div>
+  <div class="aut"><div class="mono">n<i>.</i></div><p><b>Aurélien Ruotte</b>, fondateur de Novyance à Lyon. Il construit des sites et des outils sur mesure pour les TPE et PME, et répond lui-même à chaque demande.</p></div>
+</article>
+<section class="wrap wide more"><h2>À lire aussi<span class="dot">.</span></h2><div class="posts"><a class="post" href="/blogs/blog/outil-prospection-automatisee-tpe"><small>26/11/2026</small><b>Outil de prospection automatisée pour TPE : un seul outil, pas cinq</b><span>Les comparatifs d&#x27;outils de prospection proposent une pile de quatre ou cinq logiciels, pensée pour des équipes commerciales. Dans une TPE, c&#x27;est le patron qui prospecte.</span><em>Lire l'article →</em></a><a class="post" href="/blogs/blog/logiciel-gestion-stock-petit-commerce"><small>23/11/2026</small><b>Logiciel gestion stock petit commerce : ce qu&#x27;il faut vraiment suivre</b><span>Dans un petit commerce, le problème n&#x27;est pas le logiciel mais un stock affiché qui ne correspond plus au rayon. Voici les quatre choses à suivre</span><em>Lire l'article →</em></a><a class="post" href="/blogs/blog/logiciel-planning-equipe-restaurant"><small>19/11/2026</small><b>Logiciel planning équipe restaurant : le test du changement de dernière minute</b><span>Pour un restaurant de 5 à 20 personnes, un bon planning se juge le jour où il change : cuisinier absent, service complet. Voici ce qu&#x27;il</span><em>Lire l'article →</em></a></div></section>
+<footer>
+  <div class="wrap">
+    <span>Novyance · Aurélien Ruotte · Lyon · <a href="mailto:contact@novyance.fr">contact@novyance.fr</a></span>
+    <span class="lk">
+      <a href="/pages/outils-metier">Outils métier sur mesure</a>
+      <a href="/pages/creation-site-internet-lyon">Site à Lyon</a>
+      <a href="/pages/application-pilotage-sur-mesure">Application de pilotage</a>
+      <a href="/pages/crm-sur-mesure">CRM sur mesure</a>
+      <a href="/pages/prospection-automatisee">Prospection automatisée</a>
+      <a href="/blogs/blog">Blog</a>
+      <a href="/">Accueil</a>
+      
+      <a href="/pages/cgv">CGV</a>
+      <a href="/pages/confidentialite">Confidentialité</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>
