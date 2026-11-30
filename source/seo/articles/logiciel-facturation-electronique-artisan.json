@@ -1,0 +1,14 @@
+{
+  "statut": "rédigé 30/11, daté 2026-12-21",
+  "title": "Logiciel de facturation électronique pour artisan : ce qu'il faut vérifier",
+  "handle": "logiciel-facturation-electronique-artisan",
+  "author": "Aurélien Ruotte",
+  "templateSuffix": "nv",
+  "isPublished": false,
+  "publishDate": "2026-12-21T09:00:00+01:00",
+  "summary": "<p>Les comparatifs listent des logiciels. Ils oublient l'essentiel : la facture électronique passe par une plateforme agréée, et vos fiches clients doivent être propres. Voici ce qui change pour un artisan, les questions à poser avant de signer, et quand un nouvel outil n'est pas nécessaire.</p>",
+  "metafields": [
+    {"namespace": "global", "key": "title_tag", "type": "single_line_text_field", "value": "Logiciel facturation électronique artisan : le guide"},
+    {"namespace": "global", "key": "description_tag", "type": "single_line_text_field", "value": "Facturation électronique pour artisan : plateforme agréée, fiches clients, dates à retenir et questions à poser avant de choisir ou de changer d'outil."}
+  ]
+}
