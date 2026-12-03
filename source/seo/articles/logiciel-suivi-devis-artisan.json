@@ -1,0 +1,24 @@
+{
+  "statut": "rédigé 03/12, daté 2026-12-24",
+  "title": "Logiciel de suivi de devis pour artisan : savoir qui relancer",
+  "handle": "logiciel-suivi-devis-artisan",
+  "author": "Aurélien Ruotte",
+  "templateSuffix": "nv",
+  "isPublished": false,
+  "publishDate": "2026-12-24T09:00:00+01:00",
+  "summary": "<p>Les logiciels de devis aident à écrire le devis, rarement à le suivre. Voici comment suivre chaque devis envoyé, relancer au bon moment avec un brouillon prêt et garder la raison des devis perdus, sans ressaisie jusqu'au planning.</p>",
+  "metafields": [
+    {
+      "namespace": "global",
+      "key": "title_tag",
+      "type": "single_line_text_field",
+      "value": "Logiciel suivi devis artisan : relancer au bon moment"
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Logiciel de suivi de devis pour artisan : voir ceux qui dorment, relancer en brouillon validé d'un clic, garder la raison des devis perdus."
+    }
+  ]
+}
