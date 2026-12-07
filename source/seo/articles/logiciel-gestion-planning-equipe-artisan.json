@@ -1,0 +1,24 @@
+{
+  "statut": "programmé 2026-12-28 9 h sur novyance.fr (envoyé au dépôt le 07/12)",
+  "title": "Logiciel de gestion de planning d'équipe pour artisan : qui est où demain",
+  "handle": "logiciel-gestion-planning-equipe-artisan",
+  "author": "Aurélien Ruotte",
+  "templateSuffix": "nv",
+  "isPublished": false,
+  "publishDate": "2026-12-28T09:00:00+01:00",
+  "summary": "<p>Les logiciels de planning parlent de chantiers, rarement des gens. Voici comment suivre qui est où, gérer les absences, prévenir l'équipe d'un changement sans appel et le client d'un nouveau créneau, dans une équipe de quelques personnes.</p>",
+  "metafields": [
+    {
+      "namespace": "global",
+      "key": "title_tag",
+      "type": "single_line_text_field",
+      "value": "Logiciel planning équipe artisan : qui est où demain"
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Logiciel de gestion de planning d'équipe pour artisan : voir qui est où, gérer les absences, prévenir équipe et client d'un changement."
+    }
+  ]
+}
