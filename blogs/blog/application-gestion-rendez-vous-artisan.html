@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#F3F6FA">
+
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/nv-favicon-48.png">
+<link rel="apple-touch-icon" href="/assets/nv-apple-touch.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F6FA;--bg2:#E9EEF5;--white:#FFF;--ink:#482719;--muted:rgba(72,39,25,.7);--soft:rgba(72,39,25,.6);--hair:rgba(72,39,25,.12);--hair-2:rgba(72,39,25,.07);--orange:#FF681F;--rose:#FF9EBC;--rose-s:#FFE6EE;--jaune-s:#FFF2D0;--bleu-s:#DFE7FF;--t:'Space Grotesk','DM Sans',system-ui,sans-serif;--b:'DM Sans',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;--e:cubic-bezier(.22,.61,.36,1);}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;color-scheme:only light;}
+body{background:var(--bg);color:var(--ink);font-family:var(--b);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+a{color:inherit;}
+b,strong{font-weight:600;}
+h1,h2,h3{font-family:var(--t);font-weight:700;letter-spacing:-.02em;line-height:1.12;}
+.wrap{max-width:760px;margin:0 auto;padding:0 28px;}
+.wide{max-width:1180px;}
+.dot{color:var(--orange);}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;padding:13px 22px;border-radius:100px;background:var(--orange);color:var(--ink);border:0;cursor:pointer;text-decoration:none;transition:background .3s,box-shadow .35s;}
+.btn:hover{background:#FF7A3A;box-shadow:0 12px 28px -14px rgba(255,104,31,.7);}
+header{position:sticky;top:0;z-index:50;background:rgba(243,246,250,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--hair-2);}
+header .wrap{max-width:1180px;display:flex;justify-content:space-between;align-items:center;height:62px;}
+.brand{font-family:var(--t);font-weight:700;font-size:20px;letter-spacing:-.03em;text-decoration:none;}
+header .rt{display:flex;gap:18px;align-items:center;font-size:13.5px;font-weight:500;}
+header .rt a{color:var(--muted);text-decoration:none;}
+header .rt a:hover{color:var(--ink);}
+header .rt a.btn{color:var(--ink);padding:9px 16px;font-size:13px;}
+.bc{font-size:12.5px;color:var(--soft);padding:22px 0 0;}
+.bc a{color:var(--soft);text-decoration:none;}
+.bc a:hover{color:var(--orange);}
+.hd{padding:16px 0 26px;}
+.hd h1{font-size:clamp(28px,4.2vw,44px);margin-bottom:14px;}
+.lead{font-size:18px;color:var(--muted);}
+.meta{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--soft);margin-top:14px;}
+.meta span+span::before{content:'·';margin-right:14px;}
+.cover{margin:6px 0 10px;border-radius:20px;overflow:hidden;background:var(--bg2);}
+.cover img{display:block;width:100%;height:auto;}
+.rte{padding:22px 0 10px;font-size:17px;}
+.rte h2{font-size:clamp(22px,2.5vw,27px);margin:38px 0 12px;}
+.rte h3{font-size:18px;margin:26px 0 8px;}
+.rte p{margin-bottom:16px;color:rgba(72,39,25,.82);}
+.rte p strong,.rte li strong{color:var(--ink);}
+.rte ul,.rte ol{margin:0 0 18px;padding-left:0;list-style:none;}
+.rte li{position:relative;padding-left:18px;margin-bottom:9px;color:rgba(72,39,25,.82);}
+.rte li::before{content:'';position:absolute;left:0;top:11px;width:6px;height:6px;border-radius:50%;background:var(--orange);}
+.rte a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--orange);}
+.rte img{max-width:100%;height:auto;border-radius:16px;margin:10px 0;}
+.rte table{width:100%;border-collapse:collapse;margin:8px 0 22px;font-size:15px;display:block;overflow-x:auto;}
+.rte th,.rte td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--hair);}
+.rte th{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600;}
+.rte tr:first-child td{font-weight:600;color:var(--ink);}
+.rte blockquote{background:var(--rose-s);border-radius:16px;padding:20px 22px;margin:22px 0;font-size:16px;}
+.rte blockquote p:last-child{margin-bottom:0;}
+.aut{display:flex;gap:14px;align-items:center;background:var(--white);border:1px solid var(--hair-2);border-radius:18px;padding:18px 20px;margin:30px 0 10px;}
+.aut .mono{width:46px;height:46px;border-radius:14px;background:var(--rose);display:grid;place-items:center;font-family:var(--t);font-weight:700;font-size:22px;flex:none;}
+.aut .mono i{color:var(--orange);font-style:normal;}
+.aut p{font-size:14px;color:var(--muted);}
+.aut b{color:var(--ink);}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.post{background:var(--white);border:1px solid var(--hair-2);border-radius:18px;padding:22px;text-decoration:none;display:flex;flex-direction:column;gap:10px;transition:transform .35s var(--e),box-shadow .35s var(--e);}
+.post:hover{transform:translateY(-3px);box-shadow:0 22px 40px -28px rgba(72,39,25,.35);}
+.post small{font-size:12px;color:var(--soft);letter-spacing:.04em;}
+.post b{font-family:var(--t);font-size:18px;line-height:1.25;}
+.post span{font-size:14px;color:var(--muted);flex:1;}
+.post em{font-style:normal;font-size:13px;font-weight:600;color:#C94A0E;}
+.pag{display:flex;justify-content:center;gap:10px;margin:30px 0;font-size:14px;}
+.pag a,.pag span{padding:8px 14px;border-radius:100px;background:var(--white);text-decoration:none;}
+.more{padding:40px 0 10px;}
+.more h2{font-size:clamp(20px,2.4vw,26px);margin-bottom:16px;}
+.ct{background:var(--bg2);margin-top:44px;padding:48px 0 52px;}
+.ct h2{font-size:clamp(22px,2.6vw,30px);margin-bottom:10px;}
+.ct p{color:var(--muted);margin-bottom:20px;}
+footer{background:var(--bg2);padding:30px 0;border-top:1px solid var(--hair);}
+footer .wrap{max-width:1180px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:var(--muted);}
+footer a{color:var(--muted);text-decoration:none;}
+footer a:hover{color:var(--orange);}
+footer .lk{display:flex;gap:18px;flex-wrap:wrap;}
+@media (max-width:860px){.posts{grid-template-columns:1fr 1fr;}}
+@media (max-width:620px){.wrap{padding:0 20px;}.posts{grid-template-columns:1fr;}header .rt a:not(.btn){display:none;}.rte{font-size:16px;}footer .lk a{padding:6px 0;}}
+</style>
+
+<title>Application gestion rendez-vous artisan : trier d&#x27;abord · Novyance</title>
+<meta name="description" content="Application de gestion de rendez-vous pour artisan : trajets, durée variable, urgences, suite du rendez-vous. Ce qu&#x27;il faut regarder avant de choisir.">
+<meta property="og:title" content="Application gestion rendez-vous artisan : trier d&#x27;abord">
+<meta property="og:description" content="Application de gestion de rendez-vous pour artisan : trajets, durée variable, urgences, suite du rendez-vous. Ce qu&#x27;il faut regarder avant de choisir.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://novyance.fr/blogs/blog/application-gestion-rendez-vous-artisan">
+<meta property="og:image" content="https://novyance.fr/assets/nv-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://novyance.fr/blogs/blog/application-gestion-rendez-vous-artisan">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"Application de gestion de rendez-vous pour artisan : trier avant de donner un créneau","description":"Application de gestion de rendez-vous pour artisan : trajets, durée variable, urgences, suite du rendez-vous. Ce qu'il faut regarder avant de choisir.","datePublished":"2026-12-07T09:00:00+01:00","dateModified":"2026-12-07T09:00:00+01:00","image":"https://novyance.fr/assets/nv-og.png","mainEntityOfPage":"https://novyance.fr/blogs/blog/application-gestion-rendez-vous-artisan","author":{"@type":"Person","name":"Aurélien Ruotte","url":"https://novyance.fr/"},"publisher":{"@type":"Organization","name":"Novyance","url":"https://novyance.fr/","logo":{"@type":"ImageObject","url":"https://novyance.fr/assets/nv-apple-touch.png"}}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://novyance.fr/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://novyance.fr/blogs/blog"},{"@type":"ListItem","position":3,"name":"Application de gestion de rendez-vous pour artisan : trier avant de donner un créneau","item":"https://novyance.fr/blogs/blog/application-gestion-rendez-vous-artisan"}]}
+</script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quelle application de rendez-vous choisir quand on est artisan seul ?", "acceptedAnswer": {"@type": "Answer", "text": "Si vos interventions se ressemblent et que votre secteur est petit, prenez un outil simple qui se cale sur l'agenda de votre téléphone et envoie des rappels. Vérifiez seulement que vous pouvez bloquer du temps de trajet entre deux rendez-vous."}}, {"@type": "Question", "name": "Faut-il laisser les clients réserver seuls en ligne ?", "acceptedAnswer": {"@type": "Answer", "text": "Pour une visite de devis dans votre secteur, pourquoi pas. Pour une intervention, je préfère une demande en ligne suivie d'un créneau que vous proposez. Vous gardez la main sur vos trajets et sur la durée."}}, {"@type": "Question", "name": "Les rappels par SMS valent-ils le coup ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, quand vous vous déplacez. Un rappel la veille laisse au client le temps de vous prévenir s'il n'est plus disponible, et vous de donner le créneau à quelqu'un d'autre."}}, {"@type": "Question", "name": "Combien coûte un outil sur mesure ?", "acceptedAnswer": {"@type": "Answer", "text": "La mise en place démarre à partir de 590 €, puis à partir de 89 € par mois, maintenance comprise. Le prix est par entreprise, pas par utilisateur, et il est confirmé au devis."}}, {"@type": "Question", "name": "Mes données restent-elles à moi ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Vos clients, vos rendez-vous et votre historique sont exportables à tout moment. Vous voulez un agenda qui tient compte de vos trajets et de vos devis ? Décrivez votre façon de travailler en trois questions , je vous réponds sous 24 h."}}]}</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="/" class="brand">novyance<span class="dot">.</span></a>
+    <div class="rt">
+      <a href="/pages/outils-metier">Outils</a>
+      <a href="/pages/site-internet">Sites</a>
+      <a href="/pages/automatisation-ia-entreprise">Automatisation et IA</a>
+      <a href="/pages/apporteurs-affaires">Apporteurs d'affaires</a>
+      <a href="/blogs/blog">Blog</a>
+      <a href="/#appel" class="btn">Parlons-en</a>
+      
+<button class="nvb" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nvm"><i></i><i></i><i></i></button>
+<nav class="nvm" id="nvm" aria-label="Menu">
+  <a href="/">Accueil</a>
+  <a href="/pages/outils-metier">Outils métier<small>Un outil construit autour de votre métier</small></a>
+  <a href="/pages/automatisation-ia-entreprise">Automatisation et IA<small>Ce qui se répète, on l'automatise</small></a>
+  <a href="/pages/outils-metier#briques">Exemples à essayer<small>Trois outils avec des données fictives</small></a>
+  <a href="/pages/outils-metier#prix">Outils sur mesure<small>À partir de 590 €, puis 89 € par mois</small></a>
+  <a href="/pages/site-internet">Sites internet<small>Dès 400 €, en ligne en 10 jours ouvrés</small></a>
+  <a href="/blogs/blog">Blog</a>
+  <div class="nvm-ct">
+    <a href="tel:+33786523681" class="nvm-tel">07 86 52 36 81</a>
+    <a href="/#appel" class="nvm-go">Parlons-en</a>
+  </div>
+</nav>
+<style>
+  .nvb{display:none;width:44px;height:44px;flex:0 0 44px;border-radius:14px;border:1px solid rgba(72,39,25,.14);background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;padding:0;margin-left:8px;}
+  .nvb i{display:block;width:18px;height:2px;border-radius:2px;background:#482719;transition:transform .25s,opacity .25s;}
+  .nvb[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg);}
+  .nvb[aria-expanded="true"] i:nth-child(2){opacity:0;}
+  .nvb[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+  .nvm{display:none;}
+  @media (max-width:860px){
+    .nvb{display:inline-flex;}
+    .nvm.open{display:block;position:fixed;top:68px;left:12px;right:12px;z-index:80;background:#fff;border:1px solid rgba(72,39,25,.08);border-radius:20px;box-shadow:0 30px 60px -30px rgba(72,39,25,.45);padding:8px;max-height:calc(100vh - 84px);max-height:calc(100dvh - 84px);overflow:auto;animation:nvm-in .2s ease both;}
+    .nvm a{display:block !important;padding:13px 16px !important;border-radius:12px;text-decoration:none;color:#482719 !important;font-weight:600;font-size:16px !important;line-height:1.3;}
+    .nvm a:active,.nvm a:hover{background:#F3F6FA;}
+    .nvm a small{display:block;font-weight:400;font-size:13px;color:rgba(72,39,25,.6);margin-top:2px;}
+    .nvm-ct{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px;border-top:1px solid rgba(72,39,25,.08);margin-top:6px;}
+    .nvm-ct a{text-align:center;border-radius:100px;padding:14px 10px !important;font-size:15px !important;}
+    .nvm-ct .nvm-tel{border:1px solid rgba(72,39,25,.14);}
+    .nvm-ct .nvm-go{background:#FF681F;}
+    @keyframes nvm-in{from{opacity:0;transform:translateY(-6px);}}
+  }
+</style>
+<script>
+  (function(){
+    var b = document.currentScript.parentNode.querySelector('.nvb'), m = document.getElementById('nvm');
+    if (!b || !m) return;
+    function poser(o){ m.classList.toggle('open', o); b.setAttribute('aria-expanded', o ? 'true' : 'false'); b.setAttribute('aria-label', o ? 'Fermer le menu' : 'Ouvrir le menu'); }
+    b.addEventListener('click', function(e){ e.stopPropagation(); poser(!m.classList.contains('open')); });
+    m.addEventListener('click', function(e){ if (e.target.closest('a')) poser(false); });
+    document.addEventListener('click', function(e){ if (m.classList.contains('open') && !m.contains(e.target)) poser(false); });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape') poser(false); });
+  })();
+</script>
+
+    </div>
+  </div>
+</header>
+
+<article class="wrap">
+  <div class="bc"><a href="/">Accueil</a> · <a href="/blogs/blog">Blog</a> · Application de gestion de rendez-vous pour artisan : trier avant de donner un créneau</div>
+  <div class="hd">
+    <h1>Application de gestion de rendez-vous pour artisan : trier avant de donner un créneau</h1>
+    <p class="lead">Les applications de rendez-vous sont pensées pour des commerces où le client se déplace. Un artisan, lui, roule, et ne connaît pas la durée de l&#x27;intervention à l&#x27;avance. Voici ce qu&#x27;il faut regarder : le trajet, le tri des demandes avant de donner un créneau, et la suite du rendez-vous, du devis à la facture.</p>
+    <div class="meta"><span>Aurélien Ruotte</span><span>07/12/2026</span><span>5 min de lecture</span></div>
+  </div>
+  
+  <div class="rte"><p>Vous cherchez une <strong>application de gestion de rendez-vous pour artisan</strong> et tout ce qu'on vous montre ressemble à l'agenda d'un salon de coiffure : le client choisit un créneau, il reçoit un rappel, c'est réglé. Pour un coiffeur, ça marche : le client vient à lui.</p><p>Vous, c'est l'inverse. C'est vous qui roulez, et vous ne savez pas combien de temps prendra l'intervention avant d'avoir vu le problème. Voici comment je regarderais un outil de rendez-vous si j'étais plombier, électricien ou menuisier.</p><blockquote><p><strong>En bref.</strong> Presque toutes les applications de rendez-vous savent afficher un agenda, laisser le client réserver et envoyer un rappel. Pour un artisan, le vrai sujet est ailleurs : le trajet, la durée qu'on ne connaît pas à l'avance, l'urgence qui bouscule la journée, et ce que devient le rendez-vous une fois terminé. Mon conseil : ne donnez pas un créneau avant d'avoir trié la demande. L'outil propose, vous décidez.</p></blockquote><h2>Ce que les applications de rendez-vous font toutes</h2><p>La base est la même d'un outil à l'autre. Une application de prise de rendez-vous correcte sait :</p><ul><li>afficher vos disponibilités sur une page que vous envoyez au client ;</li><li>bloquer le créneau dès qu'il est pris, pour éviter les doublons ;</li><li>envoyer une confirmation, puis un rappel par mail ou par SMS ;</li><li>laisser le client déplacer ou annuler son rendez-vous ;</li><li>se caler sur l'agenda de votre téléphone.</li></ul><p>Si vous travaillez seul, dans un petit secteur, avec des interventions qui se ressemblent, un outil simple et peu cher suffit. Je vous le dis sans détour. <strong>Le choix se complique quand vos journées ne se ressemblent pas.</strong></p><h2>Pourquoi le rendez-vous d'un artisan n'est pas un créneau comme les autres</h2><p>Quatre choses séparent votre agenda de celui d'un commerce où le client se déplace.</p><ol><li><strong>Le trajet.</strong> Deux rendez-vous collés sur l'agenda peuvent se trouver aux deux bouts du département. L'agenda les voit comme deux cases voisines. Vous, vous voyez la route entre les deux.</li><li><strong>La durée.</strong> Une fuite peut se régler vite ou vous occuper la matinée. Vous le saurez sur place, pas avant.</li><li><strong>Le type de rendez-vous.</strong> Une visite pour un devis, une intervention prévue et un dépannage n'ont ni la même durée, ni la même valeur, ni la même suite.</li><li><strong>L'urgence.</strong> Un appel le matin peut décaler tout ce qui était prévu l'après-midi. Il faut prévenir les clients suivants, et vite.</li></ol><p>Un agenda ouvert à tout le monde ne sait rien de tout ça. Il remplit des cases. Vous risquez alors une semaine pleine de petits travaux éloignés les uns des autres, et plus de place pour le chantier qui fait vivre l'entreprise.</p><h2>Trier la demande avant de donner un créneau</h2><p>C'est le point que les comparatifs oublient. Ils partent du principe que le client doit pouvoir réserver seul, à toute heure. Pour un artisan, je pense le contraire : <strong>le client n'a pas besoin de voir tout votre agenda, il a besoin d'une réponse rapide et d'une heure tenue.</strong></p><p>Un bon outil commence donc par trois questions, posées au client dans un formulaire court :</p><ul><li><strong>Où ?</strong> L'adresse, pour savoir si vous passez déjà dans le secteur cette semaine.</li><li><strong>Quoi ?</strong> Le type de demande, avec une photo si possible. Une photo vous évite souvent un déplacement pour rien.</li><li><strong>Pour quand ?</strong> Urgent, cette semaine, ou sans date précise.</li></ul><p>Avec ces trois réponses, l'outil peut vous proposer les créneaux qui tombent bien : ceux où vous êtes déjà dans le coin, avec assez de marge pour le type de travail annoncé. Vous validez, le client reçoit sa confirmation. Ce formulaire peut vivre sur votre <a href="/pages/site-internet-artisan">site internet d'artisan</a>.</p><h2>Agenda ouvert ou demande triée : la différence</h2><table><thead><tr><th></th><th>Agenda en ligne ouvert</th><th>Demande triée, créneau proposé</th></tr></thead><tbody><tr><td>Qui choisit l'heure</td><td>Le client, parmi toutes vos cases libres</td><td>Vous, parmi les créneaux qui tombent bien</td></tr><tr><td>Trajets</td><td>Ignorés</td><td>Regroupés par secteur</td></tr><tr><td>Durée</td><td>La même pour tout le monde</td><td>Selon le type de travail annoncé</td></tr><tr><td>Urgences</td><td>À caser à la main</td><td>Signalées dès la demande</td></tr><tr><td>Après le rendez-vous</td><td>Rien, la case est passée</td><td>Devis, intervention ou facture à suivre</td></tr><tr><td>Convient à</td><td>Rendez-vous courts, tous pareils, sur place</td><td>Interventions chez le client, de durée variable</td></tr></tbody></table><h2>Ce que devient le rendez-vous une fois terminé</h2><p>Un rendez-vous d'artisan ouvre presque toujours une suite.</p><ul><li><strong>Après une visite de devis</strong>, il reste un devis à envoyer, puis à relancer. Pour certains travaux de dépannage et de réparation, le devis est même encadré par la loi : la fiche <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F31144" target="_blank" rel="noopener">Devis obligatoire : activités concernées</a> de Service Public donne la liste.</li><li><strong>Après une intervention</strong>, il reste une facture à faire, et un paiement à voir arriver.</li><li><strong>Après un premier passage sur un chantier</strong>, il reste des dates à tenir. J'en parle dans mon article sur le <a href="/blogs/blog/logiciel-suivi-chantier-artisan">logiciel de suivi de chantier</a>.</li></ul><p>Si votre outil de rendez-vous ne sait rien de cette suite, vous la notez ailleurs : un carnet, un message, votre mémoire. <strong>Le devis qui n'est jamais parti après une visite, c'est du temps de route payé pour rien.</strong></p><p>Un mot sur les numéros de téléphone que vous récoltez. Prévenir un client de l'heure de votre passage fait partie du service. Lui envoyer une promotion plus tard, c'est de la prospection, avec ses règles. La CNIL les explique sur sa page consacrée à la <a href="https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel" target="_blank" rel="noopener">prospection commerciale par courrier électronique et SMS</a>.</p><h2>Quand un outil du marché suffit, et quand il ne suffit plus</h2><p><strong>Un outil du marché suffit</strong> si vous êtes seul, que vos interventions se ressemblent et que vous gardez les devis et les factures dans un autre logiciel sans que ça vous gêne.</p><p><strong>Il ne suffit plus</strong> quand vous êtes plusieurs sur la route, que les urgences cassent le planning chaque semaine, et que des visites restent sans devis parce que personne ne s'en souvient. À ce stade, il vous faut un agenda relié au reste : la demande du client, le planning de l'équipe, le devis, la facture.</p><p>C'est ce que je construis : un outil sur mesure, fait pour votre façon de travailler. Le planning de l'équipe ressemble à celui de la <a href="/pages/demo-atelier">démo Atelier</a>, qui tourne avec des données fictives. L'historique de chaque client, avec ses demandes et ses devis, se range dans un <a href="/pages/crm-sur-mesure">CRM sur mesure</a>. Les deux font partie des <a href="/pages/outils-metier">outils métier</a> que je compose entreprise par entreprise.</p><h2>Questions fréquentes</h2><h3>Quelle application de rendez-vous choisir quand on est artisan seul ?</h3><p>Si vos interventions se ressemblent et que votre secteur est petit, prenez un outil simple qui se cale sur l'agenda de votre téléphone et envoie des rappels. Vérifiez seulement que vous pouvez bloquer du temps de trajet entre deux rendez-vous.</p><h3>Faut-il laisser les clients réserver seuls en ligne ?</h3><p>Pour une visite de devis dans votre secteur, pourquoi pas. Pour une intervention, je préfère une demande en ligne suivie d'un créneau que vous proposez. Vous gardez la main sur vos trajets et sur la durée.</p><h3>Les rappels par SMS valent-ils le coup ?</h3><p>Oui, quand vous vous déplacez. Un rappel la veille laisse au client le temps de vous prévenir s'il n'est plus disponible, et vous de donner le créneau à quelqu'un d'autre.</p><h3>Combien coûte un outil sur mesure ?</h3><p>La mise en place démarre à partir de 590 €, puis à partir de 89 € par mois, maintenance comprise. Le prix est par entreprise, pas par utilisateur, et il est confirmé au devis.</p><h3>Mes données restent-elles à moi ?</h3><p>Oui. Vos clients, vos rendez-vous et votre historique sont exportables à tout moment.</p><p><strong>Vous voulez un agenda qui tient compte de vos trajets et de vos devis ?</strong> <a href="/#top">Décrivez votre façon de travailler en trois questions</a>, je vous réponds sous 24 h.</p>
+<script data-goatcounter="https://novyance.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></div>
+  <div class="aut"><div class="mono">n<i>.</i></div><p><b>Aurélien Ruotte</b>, fondateur de Novyance à Lyon. Il construit des sites et des outils sur mesure pour les TPE et PME, et répond lui-même à chaque demande.</p></div>
+</article>
+<section class="wrap wide more"><h2>À lire aussi<span class="dot">.</span></h2><div class="posts"><a class="post" href="/blogs/blog/logiciel-devis-facture-artisan"><small>03/12/2026</small><b>Logiciel devis facture artisan : le trajet du devis à l&#x27;encaissement</b><span>Les comparatifs de logiciels de devis et facture pour artisan listent des outils et des prix. Ils parlent peu de ce qui se passe entre le</span><em>Lire l'article →</em></a><a class="post" href="/blogs/blog/alternative-odoo-tpe"><small>30/11/2026</small><b>Alternative à Odoo pour une TPE : trois chemins, un seul critère</b><span>Odoo est un ERP pensé pour de grandes structures. Une TPE a rarement besoin de tout ça. Voici trois chemins possibles (logiciel léger, ERP libre, outil</span><em>Lire l'article →</em></a><a class="post" href="/blogs/blog/outil-prospection-automatisee-tpe"><small>26/11/2026</small><b>Outil de prospection automatisée pour TPE : un seul outil, pas cinq</b><span>Les comparatifs d&#x27;outils de prospection proposent une pile de quatre ou cinq logiciels, pensée pour des équipes commerciales. Dans une TPE, c&#x27;est le patron qui prospecte.</span><em>Lire l'article →</em></a></div></section>
+<footer>
+  <div class="wrap">
+    <span>Novyance · Aurélien Ruotte · Lyon · <a href="mailto:contact@novyance.fr">contact@novyance.fr</a></span>
+    <span class="lk">
+      <a href="/pages/outils-metier">Outils métier sur mesure</a>
+      <a href="/pages/creation-site-internet-lyon">Site à Lyon</a>
+      <a href="/pages/application-pilotage-sur-mesure">Application de pilotage</a>
+      <a href="/pages/crm-sur-mesure">CRM sur mesure</a>
+      <a href="/pages/prospection-automatisee">Prospection automatisée</a>
+      <a href="/blogs/blog">Blog</a>
+      <a href="/">Accueil</a>
+      
+      <a href="/pages/cgv">CGV</a>
+      <a href="/pages/confidentialite">Confidentialité</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>
