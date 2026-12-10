@@ -1,0 +1,25 @@
+{
+  "statut": "rédigé 10/12, daté 2027-01-04",
+  "blogId": "gid://shopify/Blog/129686995286",
+  "title": "CRM pour petite entreprise de services : garder le fil avec chaque client",
+  "handle": "crm-petite-entreprise-de-services",
+  "author": "Aurélien Ruotte",
+  "templateSuffix": "nv",
+  "isPublished": false,
+  "publishDate": "2027-01-04T09:00:00+01:00",
+  "summary": "<p>Les comparatifs de CRM sont pensés pour des équipes commerciales. Dans une petite entreprise de services, la même personne vend et livre. Voici les cinq champs qui suffisent, les trois fuites à boucher et comment choisir entre Excel, un CRM du marché ou un outil sur mesure.</p>",
+  "metafields": [
+    {
+      "namespace": "global",
+      "key": "title_tag",
+      "type": "single_line_text_field",
+      "value": "CRM petite entreprise de services : garder le fil client"
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "CRM pour petite entreprise de services : les 5 champs qui suffisent, Excel, CRM du marché ou sur mesure, pour ne plus perdre un client."
+    }
+  ]
+}
