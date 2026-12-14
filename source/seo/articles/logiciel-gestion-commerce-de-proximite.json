@@ -1,0 +1,24 @@
+{
+  "statut": "à envoyer",
+  "title": "Logiciel de gestion pour commerce de proximité : au-delà de la caisse",
+  "handle": "logiciel-gestion-commerce-de-proximite",
+  "author": "Aurélien Ruotte",
+  "templateSuffix": "nv",
+  "isPublished": false,
+  "publishDate": "2027-01-07T09:00:00+01:00",
+  "summary": "<p>Les comparatifs parlent de caisses. Mais dans un commerce de proximité, la gestion se joue autour de la caisse : commandes clients, fournisseurs, planning, trésorerie. Voici ce qu'il faut garder sur la caisse, et ce qu'il faut sortir du cahier.</p>",
+  "metafields": [
+    {
+      "namespace": "global",
+      "key": "title_tag",
+      "type": "single_line_text_field",
+      "value": "Logiciel gestion commerce de proximité : plus qu'une caisse"
+    },
+    {
+      "namespace": "global",
+      "key": "description_tag",
+      "type": "single_line_text_field",
+      "value": "Logiciel de gestion pour commerce de proximité : gardez votre caisse, suivez commandes clients, fournisseurs, équipe et trésorerie au même endroit."
+    }
+  ]
+}
