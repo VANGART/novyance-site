@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#F3F6FA">
+
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/nv-favicon-48.png">
+<link rel="apple-touch-icon" href="/assets/nv-apple-touch.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F6FA;--bg2:#E9EEF5;--white:#FFF;--ink:#482719;--muted:rgba(72,39,25,.7);--soft:rgba(72,39,25,.6);--hair:rgba(72,39,25,.12);--hair-2:rgba(72,39,25,.07);--orange:#FF681F;--rose:#FF9EBC;--rose-s:#FFE6EE;--jaune-s:#FFF2D0;--bleu-s:#DFE7FF;--t:'Space Grotesk','DM Sans',system-ui,sans-serif;--b:'DM Sans',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;--e:cubic-bezier(.22,.61,.36,1);}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;color-scheme:only light;}
+body{background:var(--bg);color:var(--ink);font-family:var(--b);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+a{color:inherit;}
+b,strong{font-weight:600;}
+h1,h2,h3{font-family:var(--t);font-weight:700;letter-spacing:-.02em;line-height:1.12;}
+.wrap{max-width:760px;margin:0 auto;padding:0 28px;}
+.wide{max-width:1180px;}
+.dot{color:var(--orange);}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;padding:13px 22px;border-radius:100px;background:var(--orange);color:var(--ink);border:0;cursor:pointer;text-decoration:none;transition:background .3s,box-shadow .35s;}
+.btn:hover{background:#FF7A3A;box-shadow:0 12px 28px -14px rgba(255,104,31,.7);}
+header{position:sticky;top:0;z-index:50;background:rgba(243,246,250,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--hair-2);}
+header .wrap{max-width:1180px;display:flex;justify-content:space-between;align-items:center;height:62px;}
+.brand{font-family:var(--t);font-weight:700;font-size:20px;letter-spacing:-.03em;text-decoration:none;}
+header .rt{display:flex;gap:18px;align-items:center;font-size:13.5px;font-weight:500;}
+header .rt a{color:var(--muted);text-decoration:none;}
+header .rt a:hover{color:var(--ink);}
+header .rt a.btn{color:var(--ink);padding:9px 16px;font-size:13px;}
+.bc{font-size:12.5px;color:var(--soft);padding:22px 0 0;}
+.bc a{color:var(--soft);text-decoration:none;}
+.bc a:hover{color:var(--orange);}
+.hd{padding:16px 0 26px;}
+.hd h1{font-size:clamp(28px,4.2vw,44px);margin-bottom:14px;}
+.lead{font-size:18px;color:var(--muted);}
+.meta{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--soft);margin-top:14px;}
+.meta span+span::before{content:'·';margin-right:14px;}
+.cover{margin:6px 0 10px;border-radius:20px;overflow:hidden;background:var(--bg2);}
+.cover img{display:block;width:100%;height:auto;}
+.rte{padding:22px 0 10px;font-size:17px;}
+.rte h2{font-size:clamp(22px,2.5vw,27px);margin:38px 0 12px;}
+.rte h3{font-size:18px;margin:26px 0 8px;}
+.rte p{margin-bottom:16px;color:rgba(72,39,25,.82);}
+.rte p strong,.rte li strong{color:var(--ink);}
+.rte ul,.rte ol{margin:0 0 18px;padding-left:0;list-style:none;}
+.rte li{position:relative;padding-left:18px;margin-bottom:9px;color:rgba(72,39,25,.82);}
+.rte li::before{content:'';position:absolute;left:0;top:11px;width:6px;height:6px;border-radius:50%;background:var(--orange);}
+.rte a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--orange);}
+.rte img{max-width:100%;height:auto;border-radius:16px;margin:10px 0;}
+.rte table{width:100%;border-collapse:collapse;margin:8px 0 22px;font-size:15px;display:block;overflow-x:auto;}
+.rte th,.rte td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--hair);}
+.rte th{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600;}
+.rte tr:first-child td{font-weight:600;color:var(--ink);}
+.rte blockquote{background:var(--rose-s);border-radius:16px;padding:20px 22px;margin:22px 0;font-size:16px;}
+.rte blockquote p:last-child{margin-bottom:0;}
+.aut{display:flex;gap:14px;align-items:center;background:var(--white);border:1px solid var(--hair-2);border-radius:18px;padding:18px 20px;margin:30px 0 10px;}
+.aut .mono{width:46px;height:46px;border-radius:14px;background:var(--rose);display:grid;place-items:center;font-family:var(--t);font-weight:700;font-size:22px;flex:none;}
+.aut .mono i{color:var(--orange);font-style:normal;}
+.aut p{font-size:14px;color:var(--muted);}
+.aut b{color:var(--ink);}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.post{background:var(--white);border:1px solid var(--hair-2);border-radius:18px;padding:22px;text-decoration:none;display:flex;flex-direction:column;gap:10px;transition:transform .35s var(--e),box-shadow .35s var(--e);}
+.post:hover{transform:translateY(-3px);box-shadow:0 22px 40px -28px rgba(72,39,25,.35);}
+.post small{font-size:12px;color:var(--soft);letter-spacing:.04em;}
+.post b{font-family:var(--t);font-size:18px;line-height:1.25;}
+.post span{font-size:14px;color:var(--muted);flex:1;}
+.post em{font-style:normal;font-size:13px;font-weight:600;color:#C94A0E;}
+.pag{display:flex;justify-content:center;gap:10px;margin:30px 0;font-size:14px;}
+.pag a,.pag span{padding:8px 14px;border-radius:100px;background:var(--white);text-decoration:none;}
+.more{padding:40px 0 10px;}
+.more h2{font-size:clamp(20px,2.4vw,26px);margin-bottom:16px;}
+.ct{background:var(--bg2);margin-top:44px;padding:48px 0 52px;}
+.ct h2{font-size:clamp(22px,2.6vw,30px);margin-bottom:10px;}
+.ct p{color:var(--muted);margin-bottom:20px;}
+footer{background:var(--bg2);padding:30px 0;border-top:1px solid var(--hair);}
+footer .wrap{max-width:1180px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:var(--muted);}
+footer a{color:var(--muted);text-decoration:none;}
+footer a:hover{color:var(--orange);}
+footer .lk{display:flex;gap:18px;flex-wrap:wrap;}
+@media (max-width:860px){.posts{grid-template-columns:1fr 1fr;}}
+@media (max-width:620px){.wrap{padding:0 20px;}.posts{grid-template-columns:1fr;}header .rt a:not(.btn){display:none;}.rte{font-size:16px;}footer .lk a{padding:6px 0;}}
+</style>
+
+<title>Tableau de bord pilotage TPE : cinq questions, un écran · Novyance</title>
+<meta name="description" content="Tableau de bord de pilotage pour TPE : cinq questions pour décider chaque semaine, alimenté par vos outils, sans saisie en double.">
+<meta property="og:title" content="Tableau de bord pilotage TPE : cinq questions, un écran">
+<meta property="og:description" content="Tableau de bord de pilotage pour TPE : cinq questions pour décider chaque semaine, alimenté par vos outils, sans saisie en double.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://novyance.fr/blogs/blog/tableau-de-bord-pilotage-tpe">
+<meta property="og:image" content="https://novyance.fr/assets/nv-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://novyance.fr/blogs/blog/tableau-de-bord-pilotage-tpe">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"Tableau de bord de pilotage pour TPE : cinq questions, un écran","description":"Tableau de bord de pilotage pour TPE : cinq questions pour décider chaque semaine, alimenté par vos outils, sans saisie en double.","datePublished":"2026-12-14T09:00:00+01:00","dateModified":"2026-12-14T09:00:00+01:00","image":"https://novyance.fr/assets/nv-og.png","mainEntityOfPage":"https://novyance.fr/blogs/blog/tableau-de-bord-pilotage-tpe","author":{"@type":"Person","name":"Aurélien Ruotte","url":"https://novyance.fr/"},"publisher":{"@type":"Organization","name":"Novyance","url":"https://novyance.fr/","logo":{"@type":"ImageObject","url":"https://novyance.fr/assets/nv-apple-touch.png"}}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://novyance.fr/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://novyance.fr/blogs/blog"},{"@type":"ListItem","position":3,"name":"Tableau de bord de pilotage pour TPE : cinq questions, un écran","item":"https://novyance.fr/blogs/blog/tableau-de-bord-pilotage-tpe"}]}
+</script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Un tableau de bord Excel suffit-il pour une TPE ?", "acceptedAnswer": {"@type": "Answer", "text": "Pour démarrer, oui, à condition de rester sur cinq chiffres. Dès que vous recopiez des données d'un outil à l'autre, il vaut mieux brancher les sources directement."}}, {"@type": "Question", "name": "Combien d'indicateurs faut-il suivre ?", "acceptedAnswer": {"@type": "Answer", "text": "Cinq à huit, pas plus. Chacun doit répondre à une décision précise."}}, {"@type": "Question", "name": "À quelle fréquence regarder son tableau de bord ?", "acceptedAnswer": {"@type": "Answer", "text": "Chaque semaine pour le cash, les retards et la charge. Chaque mois pour les marges et l'évolution du chiffre d'affaires, comme le suggère service-public.fr pour l'analyse des écarts."}}, {"@type": "Question", "name": "Faut-il un comptable pour construire un tableau de bord ?", "acceptedAnswer": {"@type": "Answer", "text": "Non pour le pilotage au quotidien. Votre expert-comptable reste utile pour la lecture des marges et des bilans, et pour valider les indicateurs financiers."}}, {"@type": "Question", "name": "Peut-on voir les données de plusieurs personnes dans le même tableau ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. C'est même le but : chacun saisit dans son outil du quotidien, et le patron voit l'ensemble sur un écran."}}]}</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="/" class="brand">novyance<span class="dot">.</span></a>
+    <div class="rt">
+      <a href="/pages/outils-metier">Outils</a>
+      <a href="/pages/site-internet">Sites</a>
+      <a href="/pages/automatisation-ia-entreprise">Automatisation et IA</a>
+      <a href="/pages/apporteurs-affaires">Apporteurs d'affaires</a>
+      <a href="/blogs/blog">Blog</a>
+      <a href="/#appel" class="btn">Parlons-en</a>
+      
+<button class="nvb" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nvm"><i></i><i></i><i></i></button>
+<nav class="nvm" id="nvm" aria-label="Menu">
+  <a href="/">Accueil</a>
+  <a href="/pages/outils-metier">Outils métier<small>Un outil construit autour de votre métier</small></a>
+  <a href="/pages/automatisation-ia-entreprise">Automatisation et IA<small>Ce qui se répète, on l'automatise</small></a>
+  <a href="/pages/outils-metier#briques">Exemples à essayer<small>Trois outils avec des données fictives</small></a>
+  <a href="/pages/outils-metier#prix">Outils sur mesure<small>À partir de 590 €, puis 89 € par mois</small></a>
+  <a href="/pages/site-internet">Sites internet<small>Dès 400 €, en ligne en 10 jours ouvrés</small></a>
+  <a href="/blogs/blog">Blog</a>
+  <div class="nvm-ct">
+    <a href="tel:+33786523681" class="nvm-tel">07 86 52 36 81</a>
+    <a href="/#appel" class="nvm-go">Parlons-en</a>
+  </div>
+</nav>
+<style>
+  .nvb{display:none;width:44px;height:44px;flex:0 0 44px;border-radius:14px;border:1px solid rgba(72,39,25,.14);background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;padding:0;margin-left:8px;}
+  .nvb i{display:block;width:18px;height:2px;border-radius:2px;background:#482719;transition:transform .25s,opacity .25s;}
+  .nvb[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg);}
+  .nvb[aria-expanded="true"] i:nth-child(2){opacity:0;}
+  .nvb[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+  .nvm{display:none;}
+  @media (max-width:860px){
+    .nvb{display:inline-flex;}
+    .nvm.open{display:block;position:fixed;top:68px;left:12px;right:12px;z-index:80;background:#fff;border:1px solid rgba(72,39,25,.08);border-radius:20px;box-shadow:0 30px 60px -30px rgba(72,39,25,.45);padding:8px;max-height:calc(100vh - 84px);max-height:calc(100dvh - 84px);overflow:auto;animation:nvm-in .2s ease both;}
+    .nvm a{display:block !important;padding:13px 16px !important;border-radius:12px;text-decoration:none;color:#482719 !important;font-weight:600;font-size:16px !important;line-height:1.3;}
+    .nvm a:active,.nvm a:hover{background:#F3F6FA;}
+    .nvm a small{display:block;font-weight:400;font-size:13px;color:rgba(72,39,25,.6);margin-top:2px;}
+    .nvm-ct{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px;border-top:1px solid rgba(72,39,25,.08);margin-top:6px;}
+    .nvm-ct a{text-align:center;border-radius:100px;padding:14px 10px !important;font-size:15px !important;}
+    .nvm-ct .nvm-tel{border:1px solid rgba(72,39,25,.14);}
+    .nvm-ct .nvm-go{background:#FF681F;}
+    @keyframes nvm-in{from{opacity:0;transform:translateY(-6px);}}
+  }
+</style>
+<script>
+  (function(){
+    var b = document.currentScript.parentNode.querySelector('.nvb'), m = document.getElementById('nvm');
+    if (!b || !m) return;
+    function poser(o){ m.classList.toggle('open', o); b.setAttribute('aria-expanded', o ? 'true' : 'false'); b.setAttribute('aria-label', o ? 'Fermer le menu' : 'Ouvrir le menu'); }
+    b.addEventListener('click', function(e){ e.stopPropagation(); poser(!m.classList.contains('open')); });
+    m.addEventListener('click', function(e){ if (e.target.closest('a')) poser(false); });
+    document.addEventListener('click', function(e){ if (m.classList.contains('open') && !m.contains(e.target)) poser(false); });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape') poser(false); });
+  })();
+</script>
+
+    </div>
+  </div>
+</header>
+
+<article class="wrap">
+  <div class="bc"><a href="/">Accueil</a> · <a href="/blogs/blog">Blog</a> · Tableau de bord de pilotage pour TPE : cinq questions, un écran</div>
+  <div class="hd">
+    <h1>Tableau de bord de pilotage pour TPE : cinq questions, un écran</h1>
+    <p class="lead">Un tableau de bord de pilotage pour TPE doit tenir sur un écran et répondre à cinq questions : cash, factures dues, devis signés, retards, charge. Voici comment le construire à partir de ce que vous utilisez déjà, sans saisie en double.</p>
+    <div class="meta"><span>Aurélien Ruotte</span><span>14/12/2026</span><span>4 min de lecture</span></div>
+  </div>
+  
+  <div class="rte"><p>Un <strong>tableau de bord de pilotage pour une TPE</strong>, ça ressemble souvent à une feuille Excel de quinze onglets que le patron remplit le dimanche soir, puis qu'il n'ouvre plus en février. Le problème n'est pas l'outil. C'est qu'on part des indicateurs au lieu de partir des décisions.</p><p>Je fais l'inverse. Je pars de ce que vous devez trancher chaque semaine, et je ne garde que les chiffres qui servent à trancher.</p><blockquote><p><strong>En bref.</strong> Un bon tableau de bord tient sur un écran et répond à cinq questions : combien de cash, qui me doit de l'argent, qu'est-ce qui est signé, qu'est-ce qui est en retard, qui est surchargé. Il se met à jour tout seul à partir de ce que vous utilisez déjà, sinon il n'est pas ouvert. Commencez petit, ajoutez un chiffre seulement quand il change une décision.</p></blockquote><h2>Ce que disent les sources officielles</h2><p>Le site <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F36048?profil=societe" target="_blank" rel="noopener">service-public.fr</a> définit le tableau de bord de gestion comme une vue synthétique, construite à partir d'indicateurs choisis à l'avance. Il cite par exemple le chiffre d'affaires par client, la marge, les frais de personnel, les délais de livraison. Il recommande aussi d'analyser les écarts avec les prévisions régulièrement, et d'associer les équipes au choix des indicateurs.</p><p>C'est juste. Mais cela laisse une question en suspens : <strong>qui alimente le tableau, et à quelle fréquence ?</strong> Dans une petite structure, la réponse est presque toujours « le patron, quand il a le temps ». Donc jamais.</p><h2>Les cinq questions du lundi matin</h2><p>Voici la base que je propose à un artisan ou à un commerçant. Chaque question appelle un seul chiffre ou une courte liste.</p><table><thead><tr><th>La question</th><th>Ce que vous voyez</th><th>La décision qui en découle</th></tr></thead><tbody><tr><td>Combien j'ai en banque, et dans trois semaines ?</td><td>Solde et prévision des entrées et sorties</td><td>Acheter, embaucher, attendre</td></tr><tr><td>Qui me doit de l'argent ?</td><td>Factures en retard, classées par ancienneté</td><td>Qui relancer aujourd'hui</td></tr><tr><td>Qu'est-ce qui est signé ?</td><td>Devis acceptés et devis en attente</td><td>Où rappeler, où ne plus insister</td></tr><tr><td>Qu'est-ce qui est en retard ?</td><td>Chantiers ou commandes qui dépassent la date promise</td><td>Qui prévenir avant qu'il appelle</td></tr><tr><td>Qui est surchargé ?</td><td>Charge de la semaine par personne</td><td>Déplacer, renforcer, refuser</td></tr></tbody></table><p><strong>Si un chiffre ne déclenche aucune décision, il n'a rien à faire sur l'écran.</strong> Le taux de rebond du site, le nombre d'abonnés, le panier moyen : intéressants un jour, inutiles un lundi matin dans un atelier.</p><h2>Pourquoi les tableaux de bord Excel meurent</h2><p>Le schéma est classique, et il a presque toujours les mêmes causes :</p><ul><li><strong>La saisie double.</strong> Il faut recopier les chiffres de la banque, du logiciel de facturation et du planning. Au bout de trois semaines, on arrête.</li><li><strong>Trop d'indicateurs.</strong> Vingt chiffres, aucun ne ressort. Le cerveau ne lit plus.</li><li><strong>Pas d'alerte.</strong> Il faut penser à ouvrir le fichier. Un vrai outil vous prévient quand une facture passe en retard.</li><li><strong>Un seul propriétaire.</strong> La personne qui a construit les formules est la seule à pouvoir les modifier.</li></ul><p>Pour la partie argent, j'ai détaillé une méthode dans mon article sur le <a href="/blogs/blog/tableau-de-bord-tresorerie-tpe">tableau de bord de trésorerie</a>. Ici, on regarde l'ensemble de l'activité.</p><h2>Les sources existent déjà, il faut les brancher</h2><p>Un tableau de bord utile se nourrit de données que vous produisez déjà :</p><ul><li>la <strong>banque</strong> pour le cash et les encaissements ;</li><li>vos <strong>devis et factures</strong> pour ce qui est signé et ce qui est dû ;</li><li>votre <strong>planning</strong> pour la charge et les retards ;</li><li>votre <strong>suivi clients</strong> pour savoir qui rappeler.</li></ul><p>Le <a href="https://www.cegid.com/fr/blog/gerer-son-entreprise-tableau-de-bord-tpe/" target="_blank" rel="noopener">blog de Cegid</a> fait le même constat côté logiciel de gestion : trésorerie, chiffre d'affaires, factures clients en retard, échéances fournisseurs et stocks forment le noyau d'un tableau de bord de TPE. L'éditeur y met ses propres outils en avant, à comparer avec le reste du marché.</p><p>Mon angle est différent : <strong>le tableau de bord n'est pas un produit à part, c'est la vue d'ensemble d'un outil qui sert déjà tous les jours.</strong> Si votre équipe saisit ses chantiers dans le planning et ses devis dans le suivi commercial, le tableau se remplit sans personne pour le faire.</p><h2>À quoi ça ressemble chez Novyance</h2><p>Dans la <a href="/pages/demo-pilotage">démo Pilotage</a>, vous voyez un écran de ce type, avec des données fictives : cash, factures à relancer, devis en attente, alertes. Il vit à côté des autres briques, <a href="/pages/demo-atelier">Atelier</a> pour le planning et <a href="/pages/demo-commercial">Commercial</a> pour le suivi des devis et des clients. Chaque entreprise choisit ses briques, il n'y a pas de pack imposé.</p><p>Le principe est détaillé sur la page <a href="/pages/application-pilotage-sur-mesure">application de pilotage sur mesure</a>. Pour le panorama complet, voyez les <a href="/pages/outils-metier">outils métier</a>. Tarif de lancement : à partir de 590 € de mise en place, puis à partir de 89 € par mois, par entreprise et non par utilisateur. Vos données restent exportables à tout moment.</p><h2>Le construire soi-même, ou le faire faire</h2><ol><li><strong>Écrivez vos cinq décisions de la semaine.</strong> Sur papier, sans penser à l'outil.</li><li><strong>Pour chacune, notez où se trouve la donnée.</strong> Banque, facturation, planning, tableur.</li><li><strong>Si deux sources sur quatre sont saisies à la main, le tableau ne tiendra pas.</strong> Il faut d'abord brancher ou centraliser.</li><li><strong>Fixez un rendez-vous.</strong> Dix minutes le lundi, devant l'écran. Sans rituel, l'outil dort.</li><li><strong>Retirez un chiffre par trimestre.</strong> Un tableau de bord se taille, il ne s'allonge pas.</li></ol><h2>Questions fréquentes</h2><h3>Un tableau de bord Excel suffit-il pour une TPE ?</h3><p>Pour démarrer, oui, à condition de rester sur cinq chiffres. Dès que vous recopiez des données d'un outil à l'autre, il vaut mieux brancher les sources directement.</p><h3>Combien d'indicateurs faut-il suivre ?</h3><p>Cinq à huit, pas plus. Chacun doit répondre à une décision précise.</p><h3>À quelle fréquence regarder son tableau de bord ?</h3><p>Chaque semaine pour le cash, les retards et la charge. Chaque mois pour les marges et l'évolution du chiffre d'affaires, comme le suggère service-public.fr pour l'analyse des écarts.</p><h3>Faut-il un comptable pour construire un tableau de bord ?</h3><p>Non pour le pilotage au quotidien. Votre expert-comptable reste utile pour la lecture des marges et des bilans, et pour valider les indicateurs financiers.</p><h3>Peut-on voir les données de plusieurs personnes dans le même tableau ?</h3><p>Oui. C'est même le but : chacun saisit dans son outil du quotidien, et le patron voit l'ensemble sur un écran.</p><h2>Regarder à quoi ça ressemble</h2><p>Le plus simple est de faire un essai avec votre métier. Je configure l'écran avec vos cinq questions, et vous jugez sur pièces. <a href="/#top">Parlez-moi de votre activité</a>, je vous réponds avec une proposition concrète.</p>
+<script data-goatcounter="https://novyance.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></div>
+  <div class="aut"><div class="mono">n<i>.</i></div><p><b>Aurélien Ruotte</b>, fondateur de Novyance à Lyon. Il construit des sites et des outils sur mesure pour les TPE et PME, et répond lui-même à chaque demande.</p></div>
+</article>
+<section class="wrap wide more"><h2>À lire aussi<span class="dot">.</span></h2><div class="posts"><a class="post" href="/blogs/blog/application-gestion-rendez-vous-artisan"><small>07/12/2026</small><b>Application de gestion de rendez-vous pour artisan : trier avant de donner un créneau</b><span>Les applications de rendez-vous sont pensées pour des commerces où le client se déplace. Un artisan, lui, roule, et ne connaît pas la durée de l&#x27;intervention</span><em>Lire l'article →</em></a><a class="post" href="/blogs/blog/logiciel-devis-facture-artisan"><small>03/12/2026</small><b>Logiciel devis facture artisan : le trajet du devis à l&#x27;encaissement</b><span>Les comparatifs de logiciels de devis et facture pour artisan listent des outils et des prix. Ils parlent peu de ce qui se passe entre le</span><em>Lire l'article →</em></a><a class="post" href="/blogs/blog/alternative-odoo-tpe"><small>30/11/2026</small><b>Alternative à Odoo pour une TPE : trois chemins, un seul critère</b><span>Odoo est un ERP pensé pour de grandes structures. Une TPE a rarement besoin de tout ça. Voici trois chemins possibles (logiciel léger, ERP libre, outil</span><em>Lire l'article →</em></a></div></section>
+<footer>
+  <div class="wrap">
+    <span>Novyance · Aurélien Ruotte · Lyon · <a href="mailto:contact@novyance.fr">contact@novyance.fr</a></span>
+    <span class="lk">
+      <a href="/pages/outils-metier">Outils métier sur mesure</a>
+      <a href="/pages/creation-site-internet-lyon">Site à Lyon</a>
+      <a href="/pages/application-pilotage-sur-mesure">Application de pilotage</a>
+      <a href="/pages/crm-sur-mesure">CRM sur mesure</a>
+      <a href="/pages/prospection-automatisee">Prospection automatisée</a>
+      <a href="/blogs/blog">Blog</a>
+      <a href="/">Accueil</a>
+      
+      <a href="/pages/cgv">CGV</a>
+      <a href="/pages/confidentialite">Confidentialité</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>
