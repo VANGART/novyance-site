@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#F3F6FA">
+
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/nv-favicon-48.png">
+<link rel="apple-touch-icon" href="/assets/nv-apple-touch.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F6FA;--bg2:#E9EEF5;--white:#FFF;--ink:#482719;--muted:rgba(72,39,25,.7);--soft:rgba(72,39,25,.6);--hair:rgba(72,39,25,.12);--hair-2:rgba(72,39,25,.07);--orange:#FF681F;--rose:#FF9EBC;--rose-s:#FFE6EE;--jaune-s:#FFF2D0;--bleu-s:#DFE7FF;--t:'Space Grotesk','DM Sans',system-ui,sans-serif;--b:'DM Sans',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;--e:cubic-bezier(.22,.61,.36,1);}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;color-scheme:only light;}
+body{background:var(--bg);color:var(--ink);font-family:var(--b);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+a{color:inherit;}
+b,strong{font-weight:600;}
+h1,h2,h3{font-family:var(--t);font-weight:700;letter-spacing:-.02em;line-height:1.12;}
+.wrap{max-width:760px;margin:0 auto;padding:0 28px;}
+.wide{max-width:1180px;}
+.dot{color:var(--orange);}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;padding:13px 22px;border-radius:100px;background:var(--orange);color:var(--ink);border:0;cursor:pointer;text-decoration:none;transition:background .3s,box-shadow .35s;}
+.btn:hover{background:#FF7A3A;box-shadow:0 12px 28px -14px rgba(255,104,31,.7);}
+header{position:sticky;top:0;z-index:50;background:rgba(243,246,250,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--hair-2);}
+header .wrap{max-width:1180px;display:flex;justify-content:space-between;align-items:center;height:62px;}
+.brand{font-family:var(--t);font-weight:700;font-size:20px;letter-spacing:-.03em;text-decoration:none;}
+header .rt{display:flex;gap:18px;align-items:center;font-size:13.5px;font-weight:500;}
+header .rt a{color:var(--muted);text-decoration:none;}
+header .rt a:hover{color:var(--ink);}
+header .rt a.btn{color:var(--ink);padding:9px 16px;font-size:13px;}
+.bc{font-size:12.5px;color:var(--soft);padding:22px 0 0;}
+.bc a{color:var(--soft);text-decoration:none;}
+.bc a:hover{color:var(--orange);}
+.hd{padding:16px 0 26px;}
+.hd h1{font-size:clamp(28px,4.2vw,44px);margin-bottom:14px;}
+.lead{font-size:18px;color:var(--muted);}
+.meta{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--soft);margin-top:14px;}
+.meta span+span::before{content:'·';margin-right:14px;}
+.cover{margin:6px 0 10px;border-radius:20px;overflow:hidden;background:var(--bg2);}
+.cover img{display:block;width:100%;height:auto;}
+.rte{padding:22px 0 10px;font-size:17px;}
+.rte h2{font-size:clamp(22px,2.5vw,27px);margin:38px 0 12px;}
+.rte h3{font-size:18px;margin:26px 0 8px;}
+.rte p{margin-bottom:16px;color:rgba(72,39,25,.82);}
+.rte p strong,.rte li strong{color:var(--ink);}
+.rte ul,.rte ol{margin:0 0 18px;padding-left:0;list-style:none;}
+.rte li{position:relative;padding-left:18px;margin-bottom:9px;color:rgba(72,39,25,.82);}
+.rte li::before{content:'';position:absolute;left:0;top:11px;width:6px;height:6px;border-radius:50%;background:var(--orange);}
+.rte a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--orange);}
+.rte img{max-width:100%;height:auto;border-radius:16px;margin:10px 0;}
+.rte table{width:100%;border-collapse:collapse;margin:8px 0 22px;font-size:15px;display:block;overflow-x:auto;}
+.rte th,.rte td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--hair);}
+.rte th{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600;}
+.rte tr:first-child td{font-weight:600;color:var(--ink);}
+.rte blockquote{background:var(--rose-s);border-radius:16px;padding:20px 22px;margin:22px 0;font-size:16px;}
+.rte blockquote p:last-child{margin-bottom:0;}
+.aut{display:flex;gap:14px;align-items:center;background:var(--white);border:1px solid var(--hair-2);border-radius:18px;padding:18px 20px;margin:30px 0 10px;}
+.aut .mono{width:46px;height:46px;border-radius:14px;background:var(--rose);display:grid;place-items:center;font-family:var(--t);font-weight:700;font-size:22px;flex:none;}
+.aut .mono i{color:var(--orange);font-style:normal;}
+.aut p{font-size:14px;color:var(--muted);}
+.aut b{color:var(--ink);}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.post{background:var(--white);border:1px solid var(--hair-2);border-radius:18px;padding:22px;text-decoration:none;display:flex;flex-direction:column;gap:10px;transition:transform .35s var(--e),box-shadow .35s var(--e);}
+.post:hover{transform:translateY(-3px);box-shadow:0 22px 40px -28px rgba(72,39,25,.35);}
+.post small{font-size:12px;color:var(--soft);letter-spacing:.04em;}
+.post b{font-family:var(--t);font-size:18px;line-height:1.25;}
+.post span{font-size:14px;color:var(--muted);flex:1;}
+.post em{font-style:normal;font-size:13px;font-weight:600;color:#C94A0E;}
+.pag{display:flex;justify-content:center;gap:10px;margin:30px 0;font-size:14px;}
+.pag a,.pag span{padding:8px 14px;border-radius:100px;background:var(--white);text-decoration:none;}
+.more{padding:40px 0 10px;}
+.more h2{font-size:clamp(20px,2.4vw,26px);margin-bottom:16px;}
+.ct{background:var(--bg2);margin-top:44px;padding:48px 0 52px;}
+.ct h2{font-size:clamp(22px,2.6vw,30px);margin-bottom:10px;}
+.ct p{color:var(--muted);margin-bottom:20px;}
+footer{background:var(--bg2);padding:30px 0;border-top:1px solid var(--hair);}
+footer .wrap{max-width:1180px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:var(--muted);}
+footer a{color:var(--muted);text-decoration:none;}
+footer a:hover{color:var(--orange);}
+footer .lk{display:flex;gap:18px;flex-wrap:wrap;}
+@media (max-width:860px){.posts{grid-template-columns:1fr 1fr;}}
+@media (max-width:620px){.wrap{padding:0 20px;}.posts{grid-template-columns:1fr;}header .rt a:not(.btn){display:none;}.rte{font-size:16px;}footer .lk a{padding:6px 0;}}
+</style>
+
+<title>Logiciel suivi clients petite entreprise : l&#x27;essentiel · Novyance</title>
+<meta name="description" content="Logiciel de suivi clients pour petite entreprise : une fiche par client, devis et paiements réunis, une liste du jour. Sans ressaisie, données exportables.">
+<meta property="og:title" content="Logiciel suivi clients petite entreprise : l&#x27;essentiel">
+<meta property="og:description" content="Logiciel de suivi clients pour petite entreprise : une fiche par client, devis et paiements réunis, une liste du jour. Sans ressaisie, données exportables.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://novyance.fr/blogs/blog/logiciel-suivi-clients-petite-entreprise">
+<meta property="og:image" content="https://novyance.fr/assets/nv-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://novyance.fr/blogs/blog/logiciel-suivi-clients-petite-entreprise">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"Logiciel de suivi clients pour petite entreprise : une fiche, une liste du jour","description":"Logiciel de suivi clients pour petite entreprise : une fiche par client, devis et paiements réunis, une liste du jour. Sans ressaisie, données exportables.","datePublished":"2026-12-17T09:00:00+01:00","dateModified":"2026-12-17T09:00:00+01:00","image":"https://novyance.fr/assets/nv-og.png","mainEntityOfPage":"https://novyance.fr/blogs/blog/logiciel-suivi-clients-petite-entreprise","author":{"@type":"Person","name":"Aurélien Ruotte","url":"https://novyance.fr/"},"publisher":{"@type":"Organization","name":"Novyance","url":"https://novyance.fr/","logo":{"@type":"ImageObject","url":"https://novyance.fr/assets/nv-apple-touch.png"}}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://novyance.fr/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://novyance.fr/blogs/blog"},{"@type":"ListItem","position":3,"name":"Logiciel de suivi clients pour petite entreprise : une fiche, une liste du jour","item":"https://novyance.fr/blogs/blog/logiciel-suivi-clients-petite-entreprise"}]}
+</script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quelle différence entre un logiciel de suivi clients et un CRM ?", "acceptedAnswer": {"@type": "Answer", "text": "Un CRM est surtout pensé pour suivre des ventes avec une équipe commerciale. Un suivi clients de petite entreprise couvre aussi les devis, les paiements et les rappels du quotidien. Les deux se recoupent, mais le second part de votre façon de travailler."}}, {"@type": "Question", "name": "Est-ce que je peux garder mon logiciel de devis et de facturation ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. L'outil lit vos devis et vos factures, il ne les remplace pas."}}, {"@type": "Question", "name": "Mon équipe n'est pas à l'aise avec les outils, ça marche quand même ?", "acceptedAnswer": {"@type": "Answer", "text": "C'est même le but. L'écran du matin est une liste courte, avec un bouton par action. La mise en place comprend une session de formation."}}, {"@type": "Question", "name": "Combien ça coûte ?", "acceptedAnswer": {"@type": "Answer", "text": "Pour un outil sur mesure, la mise en place démarre à partir de 590 €, puis à partir de 89 € par mois, maintenance comprise. Le prix est par entreprise, pas par utilisateur, et il est confirmé au devis."}}, {"@type": "Question", "name": "Est-ce que je peux récupérer mes données si j'arrête ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Vos clients, vos devis, vos factures et vos notes sont exportables à tout moment."}}, {"@type": "Question", "name": "Les mails partent-ils tout seuls ?", "acceptedAnswer": {"@type": "Answer", "text": "Non, pas au départ. Les relances et messages sont préparés en brouillon et vous les validez. L'envoi automatique ne s'active que si vous le décidez. Vous voulez savoir ce qu'un suivi clients changerait chez vous ? Décrivez votre façon de travailler en trois questions , je vous réponds sous 24 h."}}]}</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="/" class="brand">novyance<span class="dot">.</span></a>
+    <div class="rt">
+      <a href="/pages/outils-metier">Outils</a>
+      <a href="/pages/site-internet">Sites</a>
+      <a href="/pages/automatisation-ia-entreprise">Automatisation et IA</a>
+      <a href="/pages/apporteurs-affaires">Apporteurs d'affaires</a>
+      <a href="/blogs/blog">Blog</a>
+      <a href="/#appel" class="btn">Parlons-en</a>
+      
+<button class="nvb" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nvm"><i></i><i></i><i></i></button>
+<nav class="nvm" id="nvm" aria-label="Menu">
+  <a href="/">Accueil</a>
+  <a href="/pages/outils-metier">Outils métier<small>Un outil construit autour de votre métier</small></a>
+  <a href="/pages/automatisation-ia-entreprise">Automatisation et IA<small>Ce qui se répète, on l'automatise</small></a>
+  <a href="/pages/outils-metier#briques">Exemples à essayer<small>Trois outils avec des données fictives</small></a>
+  <a href="/pages/outils-metier#prix">Outils sur mesure<small>À partir de 590 €, puis 89 € par mois</small></a>
+  <a href="/pages/site-internet">Sites internet<small>Dès 400 €, en ligne en 10 jours ouvrés</small></a>
+  <a href="/blogs/blog">Blog</a>
+  <div class="nvm-ct">
+    <a href="tel:+33786523681" class="nvm-tel">07 86 52 36 81</a>
+    <a href="/#appel" class="nvm-go">Parlons-en</a>
+  </div>
+</nav>
+<style>
+  .nvb{display:none;width:44px;height:44px;flex:0 0 44px;border-radius:14px;border:1px solid rgba(72,39,25,.14);background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;padding:0;margin-left:8px;}
+  .nvb i{display:block;width:18px;height:2px;border-radius:2px;background:#482719;transition:transform .25s,opacity .25s;}
+  .nvb[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg);}
+  .nvb[aria-expanded="true"] i:nth-child(2){opacity:0;}
+  .nvb[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+  .nvm{display:none;}
+  @media (max-width:860px){
+    .nvb{display:inline-flex;}
+    .nvm.open{display:block;position:fixed;top:68px;left:12px;right:12px;z-index:80;background:#fff;border:1px solid rgba(72,39,25,.08);border-radius:20px;box-shadow:0 30px 60px -30px rgba(72,39,25,.45);padding:8px;max-height:calc(100vh - 84px);max-height:calc(100dvh - 84px);overflow:auto;animation:nvm-in .2s ease both;}
+    .nvm a{display:block !important;padding:13px 16px !important;border-radius:12px;text-decoration:none;color:#482719 !important;font-weight:600;font-size:16px !important;line-height:1.3;}
+    .nvm a:active,.nvm a:hover{background:#F3F6FA;}
+    .nvm a small{display:block;font-weight:400;font-size:13px;color:rgba(72,39,25,.6);margin-top:2px;}
+    .nvm-ct{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px;border-top:1px solid rgba(72,39,25,.08);margin-top:6px;}
+    .nvm-ct a{text-align:center;border-radius:100px;padding:14px 10px !important;font-size:15px !important;}
+    .nvm-ct .nvm-tel{border:1px solid rgba(72,39,25,.14);}
+    .nvm-ct .nvm-go{background:#FF681F;}
+    @keyframes nvm-in{from{opacity:0;transform:translateY(-6px);}}
+  }
+</style>
+<script>
+  (function(){
+    var b = document.currentScript.parentNode.querySelector('.nvb'), m = document.getElementById('nvm');
+    if (!b || !m) return;
+    function poser(o){ m.classList.toggle('open', o); b.setAttribute('aria-expanded', o ? 'true' : 'false'); b.setAttribute('aria-label', o ? 'Fermer le menu' : 'Ouvrir le menu'); }
+    b.addEventListener('click', function(e){ e.stopPropagation(); poser(!m.classList.contains('open')); });
+    m.addEventListener('click', function(e){ if (e.target.closest('a')) poser(false); });
+    document.addEventListener('click', function(e){ if (m.classList.contains('open') && !m.contains(e.target)) poser(false); });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape') poser(false); });
+  })();
+</script>
+
+    </div>
+  </div>
+</header>
+
+<article class="wrap">
+  <div class="bc"><a href="/">Accueil</a> · <a href="/blogs/blog">Blog</a> · Logiciel de suivi clients pour petite entreprise : une fiche, une liste du jour</div>
+  <div class="hd">
+    <h1>Logiciel de suivi clients pour petite entreprise : une fiche, une liste du jour</h1>
+    <p class="lead">Les comparatifs de CRM parlent de pipelines de vente. Dans une petite entreprise, le suivi clients sert à ne pas oublier un devis, retrouver un historique et savoir qui doit de l&#x27;argent. Voici ce qu&#x27;une fiche client doit contenir, et pourquoi l&#x27;outil doit lire ce qui existe déjà.</p>
+    <div class="meta"><span>Aurélien Ruotte</span><span>17/12/2026</span><span>5 min de lecture</span></div>
+  </div>
+  
+  <div class="rte"><p>Quand on cherche un <strong>logiciel de suivi clients pour une petite entreprise</strong>, on tombe sur des comparatifs de CRM : dix noms, dix tableaux de fonctions, des pipelines de vente. Ça répond à une question de commercial. Dans une entreprise de quelques personnes, la vraie question est plus simple : qu'est-ce que je sais de ce client, et qu'est-ce que je dois faire pour lui cette semaine ?</p><p>Je vous explique ce que le suivi clients doit contenir quand on n'a pas d'équipe commerciale, et comment le construire sans se noyer dans un outil.</p><blockquote><p><strong>En bref.</strong> Un bon suivi clients tient en une fiche par client et une liste du jour. La fiche rassemble ce qui existe déjà : devis, factures, échanges, paiements. La liste dit qui rappeler, qui relancer, qui remercier. Si l'outil demande de tout ressaisir, vous ne l'utiliserez pas au bout de trois semaines. Il doit donc se brancher sur ce que vous avez déjà.</p></blockquote><h2>Pourquoi les comparatifs de CRM ne vous aident pas</h2><p>Les articles qui arrivent en tête listent des logiciels très connus et comparent leurs fonctions. Ils partent d'un principe : vous avez des commerciaux, des étapes de vente, des objectifs à suivre.</p><p>Chez un artisan, un commerçant ou un petit cabinet, le suivi clients sert à autre chose :</p><ul><li><strong>Ne pas oublier un devis envoyé.</strong> Un client qui n'a pas répondu n'a pas dit non.</li><li><strong>Retrouver l'historique en dix secondes.</strong> Ce qu'on a vendu, à quel prix, ce qui a été dit au téléphone.</li><li><strong>Savoir qui doit de l'argent.</strong> Le suivi clients et le suivi des paiements sont le même sujet.</li><li><strong>Rappeler au bon moment.</strong> L'entretien annuel, la fin de garantie, la commande qui revient chaque saison.</li></ul><p>Un CRM classique sait faire une partie de ça, à condition de le remplir. C'est là que ça casse.</p><h2>Ce que contient une bonne fiche client</h2><p>Pas cinquante champs. Voici ce qui sert vraiment :</p><ol><li><strong>Les coordonnées et la personne à joindre</strong>, avec le canal préféré : téléphone, mail, message.</li><li><strong>L'historique des affaires</strong> : devis envoyés, acceptés, refusés, factures émises.</li><li><strong>L'état des paiements</strong> : ce qui est réglé, ce qui est en retard.</li><li><strong>Les échanges importants</strong> : une note courte après un appel, un mail clé.</li><li><strong>La prochaine action</strong> avec une date et un responsable.</li></ol><p><strong>Le dernier point est celui qui change tout.</strong> Une fiche sans prochaine action est un carnet d'adresses. Avec une action datée, elle devient une liste de choses à faire, et c'est ce que le patron ouvre le matin.</p><h2>Le piège de la ressaisie</h2><p>Votre devis est dans un logiciel, la facture dans un autre, les mails dans votre boîte, les rendez-vous dans un agenda. Si le suivi clients vous demande de recopier tout ça, il aura toujours un train de retard.</p><p>Le principe que je suis : <strong>l'outil lit ce qui existe, il ne le remplace pas.</strong> Les devis et les factures remontent sur la fiche. Les encaissements viennent de la banque, qui reste le seul document qui fait foi. Vous n'ajoutez à la main que ce qu'aucune machine ne sait : la note après l'appel, la prochaine action.</p><p>Vous pouvez voir ce principe dans la <a href="/pages/demo-commercial">démo Commercial</a>, avec des données fictives.</p><h2>Tableur, CRM du marché ou outil sur mesure</h2><table><thead><tr><th></th><th>Tableur</th><th>CRM du marché</th><th>Outil sur mesure</th></tr></thead><tbody><tr><td>Mise en route</td><td>Immédiate</td><td>Rapide, mais paramétrage à faire seul</td><td>Construit avec vous, avec vos étapes</td></tr><tr><td>Historique d'un client</td><td>Dispersé sur plusieurs onglets</td><td>Complet si tout est saisi</td><td>Alimenté par vos devis, factures et encaissements</td></tr><tr><td>Prochaine action</td><td>Colonne que personne ne trie</td><td>Tâches et rappels</td><td>Liste du jour par personne</td></tr><tr><td>Suivi des impayés</td><td>À la main</td><td>Souvent un module en plus</td><td>Même fiche, même écran</td></tr><tr><td>Vocabulaire</td><td>Le vôtre</td><td>Celui de l'éditeur (leads, deals)</td><td>Le vôtre</td></tr><tr><td>Pensé pour</td><td>Un début</td><td>Équipes de vente</td><td>Votre entreprise</td></tr></tbody></table><p>Le tableur est un bon début, je ne dis pas le contraire. Il devient un problème quand deux personnes l'ouvrent en même temps ou quand l'historique d'un client tient sur trois fichiers.</p><h2>Une liste du jour plutôt qu'un tableau de bord</h2><p>Chaque matin, chacun voit trois choses : les devis à relancer, les factures en retard, les clients à rappeler. <strong>Rien d'autre.</strong> Pas de graphique à interpréter.</p><p>Si vous voulez ensuite regarder plus large, le suivi clients se combine avec une <a href="/pages/application-pilotage-sur-mesure">application de pilotage sur mesure</a> : chiffre d'affaires par client, clients qui reviennent, clients qui ne commandent plus. Et si vous cherchez de nouveaux clients, la <a href="/pages/prospection-automatisee">prospection automatisée</a> alimente la même base.</p><h2>Les données de vos clients, ce que dit la CNIL</h2><p>Un fichier clients contient des données personnelles. Il y a des règles simples à respecter : ne garder que ce qui sert, ne pas conserver les fiches indéfiniment, savoir qui y a accès. La CNIL publie un <a href="https://www.cnil.fr/sites/default/files/atoms/files/guide_durees_de_conservation.pdf" target="_blank" rel="noopener">guide pratique sur les durées de conservation</a> et un <a href="https://www.cnil.fr/sites/default/files/atoms/files/referentiel_traitements-donnees-caractere-personnel_gestion-activites-commerciales.pdf" target="_blank" rel="noopener">référentiel sur la gestion des activités commerciales</a>. Je vous conseille de les parcourir avant de choisir n'importe quel outil.</p><p>Dans mes outils, <strong>vos données restent à vous et sont exportables à tout moment.</strong> Si vous arrêtez, vous repartez avec votre fichier.</p><h2>Ce que ça demande de votre côté</h2><p>Une semaine environ. On importe votre liste de clients, on relie vos devis et vos factures, on définit ensemble vos étapes dans vos mots, puis une session de formation pour l'équipe. Le suivi clients est une brique parmi d'autres dans les <a href="/pages/outils-metier">outils métier</a> que je compose selon chaque entreprise. Pour aller plus loin sur le sujet, lisez aussi la page <a href="/pages/crm-sur-mesure">CRM sur mesure</a>.</p><h2>Questions fréquentes</h2><h3>Quelle différence entre un logiciel de suivi clients et un CRM ?</h3><p>Un CRM est surtout pensé pour suivre des ventes avec une équipe commerciale. Un suivi clients de petite entreprise couvre aussi les devis, les paiements et les rappels du quotidien. Les deux se recoupent, mais le second part de votre façon de travailler.</p><h3>Est-ce que je peux garder mon logiciel de devis et de facturation ?</h3><p>Oui. L'outil lit vos devis et vos factures, il ne les remplace pas.</p><h3>Mon équipe n'est pas à l'aise avec les outils, ça marche quand même ?</h3><p>C'est même le but. L'écran du matin est une liste courte, avec un bouton par action. La mise en place comprend une session de formation.</p><h3>Combien ça coûte ?</h3><p>Pour un outil sur mesure, la mise en place démarre à partir de 590 €, puis à partir de 89 € par mois, maintenance comprise. Le prix est par entreprise, pas par utilisateur, et il est confirmé au devis.</p><h3>Est-ce que je peux récupérer mes données si j'arrête ?</h3><p>Oui. Vos clients, vos devis, vos factures et vos notes sont exportables à tout moment.</p><h3>Les mails partent-ils tout seuls ?</h3><p>Non, pas au départ. Les relances et messages sont préparés en brouillon et vous les validez. L'envoi automatique ne s'active que si vous le décidez.</p><p><strong>Vous voulez savoir ce qu'un suivi clients changerait chez vous ?</strong> <a href="/#top">Décrivez votre façon de travailler en trois questions</a>, je vous réponds sous 24 h.</p>
+<script data-goatcounter="https://novyance.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></div>
+  <div class="aut"><div class="mono">n<i>.</i></div><p><b>Aurélien Ruotte</b>, fondateur de Novyance à Lyon. Il construit des sites et des outils sur mesure pour les TPE et PME, et répond lui-même à chaque demande.</p></div>
+</article>
+<section class="wrap wide more"><h2>À lire aussi<span class="dot">.</span></h2><div class="posts"><a class="post" href="/blogs/blog/tableau-de-bord-pilotage-tpe"><small>14/12/2026</small><b>Tableau de bord de pilotage pour TPE : cinq questions, un écran</b><span>Un tableau de bord de pilotage pour TPE doit tenir sur un écran et répondre à cinq questions : cash, factures dues, devis signés, retards, charge.</span><em>Lire l'article →</em></a><a class="post" href="/blogs/blog/application-gestion-rendez-vous-artisan"><small>07/12/2026</small><b>Application de gestion de rendez-vous pour artisan : trier avant de donner un créneau</b><span>Les applications de rendez-vous sont pensées pour des commerces où le client se déplace. Un artisan, lui, roule, et ne connaît pas la durée de l&#x27;intervention</span><em>Lire l'article →</em></a><a class="post" href="/blogs/blog/logiciel-devis-facture-artisan"><small>03/12/2026</small><b>Logiciel devis facture artisan : le trajet du devis à l&#x27;encaissement</b><span>Les comparatifs de logiciels de devis et facture pour artisan listent des outils et des prix. Ils parlent peu de ce qui se passe entre le</span><em>Lire l'article →</em></a></div></section>
+<footer>
+  <div class="wrap">
+    <span>Novyance · Aurélien Ruotte · Lyon · <a href="mailto:contact@novyance.fr">contact@novyance.fr</a></span>
+    <span class="lk">
+      <a href="/pages/outils-metier">Outils métier sur mesure</a>
+      <a href="/pages/creation-site-internet-lyon">Site à Lyon</a>
+      <a href="/pages/application-pilotage-sur-mesure">Application de pilotage</a>
+      <a href="/pages/crm-sur-mesure">CRM sur mesure</a>
+      <a href="/pages/prospection-automatisee">Prospection automatisée</a>
+      <a href="/blogs/blog">Blog</a>
+      <a href="/">Accueil</a>
+      
+      <a href="/pages/cgv">CGV</a>
+      <a href="/pages/confidentialite">Confidentialité</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>
