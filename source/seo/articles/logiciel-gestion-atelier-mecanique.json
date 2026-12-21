@@ -1,0 +1,14 @@
+{
+  "statut": "rédigé 21/12, daté 2027-01-11, PAS ENVOYÉ (à envoyer)",
+  "title": "Logiciel de gestion d'atelier mécanique : suivre la voiture, pas seulement la facture",
+  "handle": "logiciel-gestion-atelier-mecanique",
+  "author": "Aurélien Ruotte",
+  "templateSuffix": "nv",
+  "isPublished": false,
+  "publishDate": "2027-01-11T09:00:00+01:00",
+  "summary": "<p>Les logiciels de garage veulent tout faire. Dans un petit atelier, le besoin est plus simple : savoir où en est chaque voiture, quelle pièce manque, quel client est prévenu. Voici comment partir de ce suivi avant de comparer les outils.</p>",
+  "metafields": [
+    {"namespace": "global", "key": "title_tag", "type": "single_line_text_field", "value": "Logiciel gestion atelier mécanique : suivre chaque voiture"},
+    {"namespace": "global", "key": "description_tag", "type": "single_line_text_field", "value": "Logiciel de gestion d'atelier mécanique pour petit garage : suivre chaque voiture, les pièces attendues et l'accord client, sans payer un outil trop large."}
+  ]
+}
