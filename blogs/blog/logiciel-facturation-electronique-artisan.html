@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#F3F6FA">
+
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/nv-favicon-48.png">
+<link rel="apple-touch-icon" href="/assets/nv-apple-touch.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F6FA;--bg2:#E9EEF5;--white:#FFF;--ink:#482719;--muted:rgba(72,39,25,.7);--soft:rgba(72,39,25,.6);--hair:rgba(72,39,25,.12);--hair-2:rgba(72,39,25,.07);--orange:#FF681F;--rose:#FF9EBC;--rose-s:#FFE6EE;--jaune-s:#FFF2D0;--bleu-s:#DFE7FF;--t:'Space Grotesk','DM Sans',system-ui,sans-serif;--b:'DM Sans',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;--e:cubic-bezier(.22,.61,.36,1);}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;color-scheme:only light;}
+body{background:var(--bg);color:var(--ink);font-family:var(--b);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+a{color:inherit;}
+b,strong{font-weight:600;}
+h1,h2,h3{font-family:var(--t);font-weight:700;letter-spacing:-.02em;line-height:1.12;}
+.wrap{max-width:760px;margin:0 auto;padding:0 28px;}
+.wide{max-width:1180px;}
+.dot{color:var(--orange);}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;padding:13px 22px;border-radius:100px;background:var(--orange);color:var(--ink);border:0;cursor:pointer;text-decoration:none;transition:background .3s,box-shadow .35s;}
+.btn:hover{background:#FF7A3A;box-shadow:0 12px 28px -14px rgba(255,104,31,.7);}
+header{position:sticky;top:0;z-index:50;background:rgba(243,246,250,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--hair-2);}
+header .wrap{max-width:1180px;display:flex;justify-content:space-between;align-items:center;height:62px;}
+.brand{font-family:var(--t);font-weight:700;font-size:20px;letter-spacing:-.03em;text-decoration:none;}
+header .rt{display:flex;gap:18px;align-items:center;font-size:13.5px;font-weight:500;}
+header .rt a{color:var(--muted);text-decoration:none;}
+header .rt a:hover{color:var(--ink);}
+header .rt a.btn{color:var(--ink);padding:9px 16px;font-size:13px;}
+.bc{font-size:12.5px;color:var(--soft);padding:22px 0 0;}
+.bc a{color:var(--soft);text-decoration:none;}
+.bc a:hover{color:var(--orange);}
+.hd{padding:16px 0 26px;}
+.hd h1{font-size:clamp(28px,4.2vw,44px);margin-bottom:14px;}
+.lead{font-size:18px;color:var(--muted);}
+.meta{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--soft);margin-top:14px;}
+.meta span+span::before{content:'·';margin-right:14px;}
+.cover{margin:6px 0 10px;border-radius:20px;overflow:hidden;background:var(--bg2);}
+.cover img{display:block;width:100%;height:auto;}
+.rte{padding:22px 0 10px;font-size:17px;}
+.rte h2{font-size:clamp(22px,2.5vw,27px);margin:38px 0 12px;}
+.rte h3{font-size:18px;margin:26px 0 8px;}
+.rte p{margin-bottom:16px;color:rgba(72,39,25,.82);}
+.rte p strong,.rte li strong{color:var(--ink);}
+.rte ul,.rte ol{margin:0 0 18px;padding-left:0;list-style:none;}
+.rte li{position:relative;padding-left:18px;margin-bottom:9px;color:rgba(72,39,25,.82);}
+.rte li::before{content:'';position:absolute;left:0;top:11px;width:6px;height:6px;border-radius:50%;background:var(--orange);}
+.rte a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--orange);}
+.rte img{max-width:100%;height:auto;border-radius:16px;margin:10px 0;}
+.rte table{width:100%;border-collapse:collapse;margin:8px 0 22px;font-size:15px;display:block;overflow-x:auto;}
+.rte th,.rte td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--hair);}
+.rte th{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600;}
+.rte tr:first-child td{font-weight:600;color:var(--ink);}
+.rte blockquote{background:var(--rose-s);border-radius:16px;padding:20px 22px;margin:22px 0;font-size:16px;}
+.rte blockquote p:last-child{margin-bottom:0;}
+.aut{display:flex;gap:14px;align-items:center;background:var(--white);border:1px solid var(--hair-2);border-radius:18px;padding:18px 20px;margin:30px 0 10px;}
+.aut .mono{width:46px;height:46px;border-radius:14px;background:var(--rose);display:grid;place-items:center;font-family:var(--t);font-weight:700;font-size:22px;flex:none;}
+.aut .mono i{color:var(--orange);font-style:normal;}
+.aut p{font-size:14px;color:var(--muted);}
+.aut b{color:var(--ink);}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.post{background:var(--white);border:1px solid var(--hair-2);border-radius:18px;padding:22px;text-decoration:none;display:flex;flex-direction:column;gap:10px;transition:transform .35s var(--e),box-shadow .35s var(--e);}
+.post:hover{transform:translateY(-3px);box-shadow:0 22px 40px -28px rgba(72,39,25,.35);}
+.post small{font-size:12px;color:var(--soft);letter-spacing:.04em;}
+.post b{font-family:var(--t);font-size:18px;line-height:1.25;}
+.post span{font-size:14px;color:var(--muted);flex:1;}
+.post em{font-style:normal;font-size:13px;font-weight:600;color:#C94A0E;}
+.pag{display:flex;justify-content:center;gap:10px;margin:30px 0;font-size:14px;}
+.pag a,.pag span{padding:8px 14px;border-radius:100px;background:var(--white);text-decoration:none;}
+.more{padding:40px 0 10px;}
+.more h2{font-size:clamp(20px,2.4vw,26px);margin-bottom:16px;}
+.ct{background:var(--bg2);margin-top:44px;padding:48px 0 52px;}
+.ct h2{font-size:clamp(22px,2.6vw,30px);margin-bottom:10px;}
+.ct p{color:var(--muted);margin-bottom:20px;}
+footer{background:var(--bg2);padding:30px 0;border-top:1px solid var(--hair);}
+footer .wrap{max-width:1180px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:var(--muted);}
+footer a{color:var(--muted);text-decoration:none;}
+footer a:hover{color:var(--orange);}
+footer .lk{display:flex;gap:18px;flex-wrap:wrap;}
+@media (max-width:860px){.posts{grid-template-columns:1fr 1fr;}}
+@media (max-width:620px){.wrap{padding:0 20px;}.posts{grid-template-columns:1fr;}header .rt a:not(.btn){display:none;}.rte{font-size:16px;}footer .lk a{padding:6px 0;}}
+</style>
+
+<title>Logiciel facturation électronique artisan : le guide · Novyance</title>
+<meta name="description" content="Facturation électronique pour artisan : plateforme agréée, fiches clients, dates à retenir et questions à poser avant de choisir ou de changer d&#x27;outil.">
+<meta property="og:title" content="Logiciel facturation électronique artisan : le guide">
+<meta property="og:description" content="Facturation électronique pour artisan : plateforme agréée, fiches clients, dates à retenir et questions à poser avant de choisir ou de changer d&#x27;outil.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://novyance.fr/blogs/blog/logiciel-facturation-electronique-artisan">
+<meta property="og:image" content="https://novyance.fr/assets/nv-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://novyance.fr/blogs/blog/logiciel-facturation-electronique-artisan">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"Logiciel de facturation électronique pour artisan : ce qu'il faut vérifier","description":"Facturation électronique pour artisan : plateforme agréée, fiches clients, dates à retenir et questions à poser avant de choisir ou de changer d'outil.","datePublished":"2026-12-21T09:00:00+01:00","dateModified":"2026-12-21T09:00:00+01:00","image":"https://novyance.fr/assets/nv-og.png","mainEntityOfPage":"https://novyance.fr/blogs/blog/logiciel-facturation-electronique-artisan","author":{"@type":"Person","name":"Aurélien Ruotte","url":"https://novyance.fr/"},"publisher":{"@type":"Organization","name":"Novyance","url":"https://novyance.fr/","logo":{"@type":"ImageObject","url":"https://novyance.fr/assets/nv-apple-touch.png"}}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://novyance.fr/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://novyance.fr/blogs/blog"},{"@type":"ListItem","position":3,"name":"Logiciel de facturation électronique pour artisan : ce qu'il faut vérifier","item":"https://novyance.fr/blogs/blog/logiciel-facturation-electronique-artisan"}]}
+</script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Est-ce que je dois changer de logiciel de facturation ?", "acceptedAnswer": {"@type": "Answer", "text": "Pas forcément. Demandez à votre éditeur s'il se branche à une plateforme agréée et à partir de quand. S'il ne le prévoit pas, il faudra en changer avant la date d'émission qui vous concerne."}}, {"@type": "Question", "name": "Un artisan en micro-entreprise est-il concerné ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, en principe. La micro-entreprise est concernée par l'obligation de recevoir, et par l'émission à la date prévue pour les petites entreprises. Confirmez la situation exacte sur impots.gouv.fr."}}, {"@type": "Question", "name": "Mes clients particuliers recevront-ils une facture électronique ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Pour eux, vous continuez comme aujourd'hui. Ce sont les ventes aux professionnels qui passent par la plateforme."}}, {"@type": "Question", "name": "Un PDF envoyé par mail reste-t-il valable ?", "acceptedAnswer": {"@type": "Answer", "text": "Entre professionnels soumis à l'obligation, non : la facture doit passer par une plateforme agréée dans un format prévu. Pour un particulier, le PDF reste possible."}}, {"@type": "Question", "name": "Combien coûte un outil sur mesure qui gère les factures ?", "acceptedAnswer": {"@type": "Answer", "text": "La mise en place démarre à partir de 590 €, puis à partir de 89 € par mois, maintenance comprise. Le prix est par entreprise, pas par utilisateur, et il est confirmé au devis. La plateforme agréée est un service à part, avec son propre tarif."}}, {"@type": "Question", "name": "Les factures partent-elles toutes seules ?", "acceptedAnswer": {"@type": "Answer", "text": "Non, pas au départ. Elles sont préparées et vous les validez. L'envoi automatique ne s'active que si vous le décidez. Vous voulez savoir si votre outil actuel suffit pour la facture électronique ? Décrivez-moi votre façon de facturer en trois questions , je vous réponds sous 24 h."}}]}</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="/" class="brand">novyance<span class="dot">.</span></a>
+    <div class="rt">
+      <a href="/pages/outils-metier">Outils</a>
+      <a href="/pages/site-internet">Sites</a>
+      <a href="/pages/automatisation-ia-entreprise">Automatisation et IA</a>
+      <a href="/pages/apporteurs-affaires">Apporteurs d'affaires</a>
+      <a href="/blogs/blog">Blog</a>
+      <a href="/#appel" class="btn">Parlons-en</a>
+      
+<button class="nvb" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nvm"><i></i><i></i><i></i></button>
+<nav class="nvm" id="nvm" aria-label="Menu">
+  <a href="/">Accueil</a>
+  <a href="/pages/outils-metier">Outils métier<small>Un outil construit autour de votre métier</small></a>
+  <a href="/pages/automatisation-ia-entreprise">Automatisation et IA<small>Ce qui se répète, on l'automatise</small></a>
+  <a href="/pages/outils-metier#briques">Exemples à essayer<small>Trois outils avec des données fictives</small></a>
+  <a href="/pages/outils-metier#prix">Outils sur mesure<small>À partir de 590 €, puis 89 € par mois</small></a>
+  <a href="/pages/site-internet">Sites internet<small>Dès 400 €, en ligne en 10 jours ouvrés</small></a>
+  <a href="/blogs/blog">Blog</a>
+  <div class="nvm-ct">
+    <a href="tel:+33786523681" class="nvm-tel">07 86 52 36 81</a>
+    <a href="/#appel" class="nvm-go">Parlons-en</a>
+  </div>
+</nav>
+<style>
+  .nvb{display:none;width:44px;height:44px;flex:0 0 44px;border-radius:14px;border:1px solid rgba(72,39,25,.14);background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;padding:0;margin-left:8px;}
+  .nvb i{display:block;width:18px;height:2px;border-radius:2px;background:#482719;transition:transform .25s,opacity .25s;}
+  .nvb[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg);}
+  .nvb[aria-expanded="true"] i:nth-child(2){opacity:0;}
+  .nvb[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+  .nvm{display:none;}
+  @media (max-width:860px){
+    .nvb{display:inline-flex;}
+    .nvm.open{display:block;position:fixed;top:68px;left:12px;right:12px;z-index:80;background:#fff;border:1px solid rgba(72,39,25,.08);border-radius:20px;box-shadow:0 30px 60px -30px rgba(72,39,25,.45);padding:8px;max-height:calc(100vh - 84px);max-height:calc(100dvh - 84px);overflow:auto;animation:nvm-in .2s ease both;}
+    .nvm a{display:block !important;padding:13px 16px !important;border-radius:12px;text-decoration:none;color:#482719 !important;font-weight:600;font-size:16px !important;line-height:1.3;}
+    .nvm a:active,.nvm a:hover{background:#F3F6FA;}
+    .nvm a small{display:block;font-weight:400;font-size:13px;color:rgba(72,39,25,.6);margin-top:2px;}
+    .nvm-ct{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px;border-top:1px solid rgba(72,39,25,.08);margin-top:6px;}
+    .nvm-ct a{text-align:center;border-radius:100px;padding:14px 10px !important;font-size:15px !important;}
+    .nvm-ct .nvm-tel{border:1px solid rgba(72,39,25,.14);}
+    .nvm-ct .nvm-go{background:#FF681F;}
+    @keyframes nvm-in{from{opacity:0;transform:translateY(-6px);}}
+  }
+</style>
+<script>
+  (function(){
+    var b = document.currentScript.parentNode.querySelector('.nvb'), m = document.getElementById('nvm');
+    if (!b || !m) return;
+    function poser(o){ m.classList.toggle('open', o); b.setAttribute('aria-expanded', o ? 'true' : 'false'); b.setAttribute('aria-label', o ? 'Fermer le menu' : 'Ouvrir le menu'); }
+    b.addEventListener('click', function(e){ e.stopPropagation(); poser(!m.classList.contains('open')); });
+    m.addEventListener('click', function(e){ if (e.target.closest('a')) poser(false); });
+    document.addEventListener('click', function(e){ if (m.classList.contains('open') && !m.contains(e.target)) poser(false); });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape') poser(false); });
+  })();
+</script>
+
+    </div>
+  </div>
+</header>
+
+<article class="wrap">
+  <div class="bc"><a href="/">Accueil</a> · <a href="/blogs/blog">Blog</a> · Logiciel de facturation électronique pour artisan : ce qu&#x27;il faut vérifier</div>
+  <div class="hd">
+    <h1>Logiciel de facturation électronique pour artisan : ce qu&#x27;il faut vérifier</h1>
+    <p class="lead">Les comparatifs listent des logiciels. Ils oublient l&#x27;essentiel : la facture électronique passe par une plateforme agréée, et vos fiches clients doivent être propres. Voici ce qui change pour un artisan, les questions à poser avant de signer, et quand un nouvel outil n&#x27;est pas nécessaire.</p>
+    <div class="meta"><span>Aurélien Ruotte</span><span>21/12/2026</span><span>5 min de lecture</span></div>
+  </div>
+  
+  <div class="rte"><p>Si vous cherchez un <strong>logiciel de facturation électronique pour artisan</strong>, vous allez tomber sur vingt comparatifs qui font la même chose : une liste de logiciels, des étoiles, un prix. Presque aucun ne vous dit ce qui compte vraiment. La facture électronique ne change pas votre logiciel de devis. Elle change le chemin que la facture parcourt pour arriver chez votre client.</p><p>Je vous explique ce qui change pour un artisan, ce qu'il faut vérifier avant de choisir, et pourquoi le bon choix n'est pas toujours un nouveau logiciel.</p><blockquote><p><strong>En bref.</strong> Selon le calendrier officiel, toutes les entreprises doivent pouvoir <strong>recevoir</strong> des factures électroniques depuis le 1er septembre 2026, et les petites entreprises doivent les <strong>émettre</strong> à partir du 1er septembre 2027. Il faut trois choses : une plateforme agréée, un logiciel qui lui envoie vos factures, et des fiches clients propres. Si votre logiciel actuel sait se brancher à une plateforme, vous n'avez peut-être rien à changer. Vérifiez les dates sur <a href="https://www.impots.gouv.fr/" target="_blank" rel="noopener">impots.gouv.fr</a>, elles peuvent évoluer.</p></blockquote><h2>Ce qui change vraiment pour un artisan</h2><p>Aujourd'hui, vous faites un devis, puis une facture, puis vous l'envoyez en PDF par mail. Demain, la facture passera par une <strong>plateforme agréée par l'administration</strong>. C'est elle qui la transmet à votre client et qui prévient l'administration.</p><p>Trois points à retenir :</p><ul><li><strong>Recevoir et émettre, ce sont deux dates différentes.</strong> Recevoir concerne tout le monde, même si vous ne facturez pas encore en électronique. Vos fournisseurs vont vous envoyer leurs factures par ce canal.</li><li><strong>Le PDF par mail ne suffira plus entre professionnels.</strong> La facture devient un fichier lisible par une machine, que la plateforme sait transmettre.</li><li><strong>Vos clients particuliers ne sont pas concernés de la même façon.</strong> Vous n'avez pas à leur envoyer de facture électronique. Mais l'administration doit être informée de ces ventes. C'est ce qu'on appelle la transmission des données de transaction.</li></ul><p>Pour le détail et les dates à jour, la source à lire est le site des <a href="https://entreprendre.service-public.gouv.fr/" target="_blank" rel="noopener">services aux entreprises</a>. Je ne vous donnerai pas ici de règle que je ne peux pas relier à une source.</p><h2>La plateforme et le logiciel, ce n'est pas la même chose</h2><p>C'est l'erreur que je vois le plus. On pense qu'il faut « acheter un logiciel de facturation électronique ». En réalité, il y a deux rôles :</p><table><thead><tr><th></th><th>Logiciel de facturation</th><th>Plateforme agréée</th></tr></thead><tbody><tr><td>Ce qu'il fait</td><td>Crée le devis et la facture</td><td>Transmet la facture et reçoit celles de vos fournisseurs</td></tr><tr><td>Qui le choisit</td><td>Vous, selon votre métier</td><td>Vous, dans la liste de l'administration</td></tr><tr><td>Exemple concret</td><td>Votre outil de devis actuel</td><td>Un service agréé, parfois proposé par l'éditeur</td></tr><tr><td>Ce qu'il faut vérifier</td><td>Qu'il sait se brancher à une plateforme</td><td>Qu'elle figure bien sur la liste officielle</td></tr></tbody></table><p><strong>Beaucoup d'éditeurs proposent les deux dans un seul abonnement.</strong> C'est pratique, mais ça vous lie à eux. Demandez toujours : « Si je pars, je récupère mes factures et mes clients ? »</p><h2>Les fiches clients : le vrai chantier</h2><p>Un logiciel peut être conforme sur le papier et bloquer en pratique parce que vos fiches clients sont incomplètes. Une facture électronique doit porter des informations précises sur le client, par exemple son numéro SIREN et son adresse de facturation. Le détail des mentions est sur impots.gouv.fr.</p><p>Chez un artisan, ces données sont souvent dispersées : un nom sur un devis, un numéro dans un mail, une adresse sur un bon de commande. Avant de changer d'outil, faites ce petit tri :</p><ol><li><strong>Listez vos clients professionnels</strong> des douze derniers mois.</li><li><strong>Vérifiez qu'ils ont chacun une raison sociale, une adresse et un SIREN</strong> dans votre fichier.</li><li><strong>Séparez les particuliers des professionnels.</strong> Ils n'auront pas le même traitement.</li><li><strong>Repérez les chantiers où le client qui paie n'est pas celui qui commande</strong> : syndic, promoteur, entreprise générale. C'est là que les erreurs arrivent.</li></ol><p>Ce tri prend une demi-journée. Il vous évitera des factures rejetées plus tard.</p><h2>Les trois cas d'artisans</h2><h3>Vous travaillez surtout pour des particuliers</h3><p>L'impact est plus léger : réception des factures fournisseurs, et transmission des données de vos ventes. Un logiciel simple branché à une plateforme suffit souvent.</p><h3>Vous travaillez avec des entreprises, des syndics, des collectivités</h3><p>Là, vos clients vont exiger la facture électronique, parce qu'ils sont tenus de la recevoir. Soignez vos fiches clients et testez l'envoi d'une première facture bien avant l'échéance.</p><h3>Vous avez plusieurs outils qui ne se parlent pas</h3><p>Le devis dans un logiciel, le planning dans un tableur, les paiements dans la banque. C'est le cas où la facture électronique fait mal : chaque ressaisie est une occasion d'erreur. <strong>Mieux vaut un outil qui relie vos devis, vos chantiers et vos factures</strong> qu'un logiciel de plus.</p><p>C'est le principe de la <a href="/pages/demo-commercial">démo Commercial</a> (données fictives) : le devis accepté devient une affaire, l'affaire une facture, et la facture reste suivie jusqu'au paiement par la banque.</p><h2>Les questions à poser avant de signer</h2><ul><li>La plateforme est-elle sur la liste officielle de l'administration ?</li><li>Puis-je envoyer ET recevoir des factures électroniques ?</li><li>Que se passe-t-il si je change de logiciel : mes factures et mes clients sont-ils exportables ?</li><li>Le prix change-t-il selon le nombre de factures ou d'utilisateurs ?</li><li>Qui me répond quand une facture est rejetée ?</li></ul><h2>Et si vous voulez un outil qui relie tout</h2><p>Une facture n'est qu'un maillon. Avant, il y a le devis et le chantier. Après, il y a le paiement et la relance. Un <a href="/pages/outils-metier">outil métier sur mesure</a> peut piloter l'ensemble et envoyer les factures vers la plateforme agréée de votre choix, sans que vous ressaisissiez quoi que ce soit. Si vous voulez aussi suivre vos clients au même endroit, regardez la page <a href="/pages/crm-sur-mesure">CRM sur mesure</a>, et pour le chiffre d'affaires par chantier, l'<a href="/pages/application-pilotage-sur-mesure">application de pilotage</a>. Et si vous n'avez pas encore de site qui vous amène des clients, il y a la page <a href="/pages/site-internet-artisan">site internet pour artisan</a>.</p><p>Chez moi, vos données restent à vous et <strong>sont exportables à tout moment</strong>.</p><h2>Questions fréquentes</h2><h3>Est-ce que je dois changer de logiciel de facturation ?</h3><p>Pas forcément. Demandez à votre éditeur s'il se branche à une plateforme agréée et à partir de quand. S'il ne le prévoit pas, il faudra en changer avant la date d'émission qui vous concerne.</p><h3>Un artisan en micro-entreprise est-il concerné ?</h3><p>Oui, en principe. La micro-entreprise est concernée par l'obligation de recevoir, et par l'émission à la date prévue pour les petites entreprises. Confirmez la situation exacte sur impots.gouv.fr.</p><h3>Mes clients particuliers recevront-ils une facture électronique ?</h3><p>Non. Pour eux, vous continuez comme aujourd'hui. Ce sont les ventes aux professionnels qui passent par la plateforme.</p><h3>Un PDF envoyé par mail reste-t-il valable ?</h3><p>Entre professionnels soumis à l'obligation, non : la facture doit passer par une plateforme agréée dans un format prévu. Pour un particulier, le PDF reste possible.</p><h3>Combien coûte un outil sur mesure qui gère les factures ?</h3><p>La mise en place démarre à partir de 590 €, puis à partir de 89 € par mois, maintenance comprise. Le prix est par entreprise, pas par utilisateur, et il est confirmé au devis. La plateforme agréée est un service à part, avec son propre tarif.</p><h3>Les factures partent-elles toutes seules ?</h3><p>Non, pas au départ. Elles sont préparées et vous les validez. L'envoi automatique ne s'active que si vous le décidez.</p><p><strong>Vous voulez savoir si votre outil actuel suffit pour la facture électronique ?</strong> <a href="/#top">Décrivez-moi votre façon de facturer en trois questions</a>, je vous réponds sous 24 h.</p>
+<script data-goatcounter="https://novyance.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></div>
+  <div class="aut"><div class="mono">n<i>.</i></div><p><b>Aurélien Ruotte</b>, fondateur de Novyance à Lyon. Il construit des sites et des outils sur mesure pour les TPE et PME, et répond lui-même à chaque demande.</p></div>
+</article>
+<section class="wrap wide more"><h2>À lire aussi<span class="dot">.</span></h2><div class="posts"><a class="post" href="/blogs/blog/logiciel-suivi-clients-petite-entreprise"><small>17/12/2026</small><b>Logiciel de suivi clients pour petite entreprise : une fiche, une liste du jour</b><span>Les comparatifs de CRM parlent de pipelines de vente. Dans une petite entreprise, le suivi clients sert à ne pas oublier un devis, retrouver un historique</span><em>Lire l'article →</em></a><a class="post" href="/blogs/blog/tableau-de-bord-pilotage-tpe"><small>14/12/2026</small><b>Tableau de bord de pilotage pour TPE : cinq questions, un écran</b><span>Un tableau de bord de pilotage pour TPE doit tenir sur un écran et répondre à cinq questions : cash, factures dues, devis signés, retards, charge.</span><em>Lire l'article →</em></a><a class="post" href="/blogs/blog/application-gestion-rendez-vous-artisan"><small>07/12/2026</small><b>Application de gestion de rendez-vous pour artisan : trier avant de donner un créneau</b><span>Les applications de rendez-vous sont pensées pour des commerces où le client se déplace. Un artisan, lui, roule, et ne connaît pas la durée de l&#x27;intervention</span><em>Lire l'article →</em></a></div></section>
+<footer>
+  <div class="wrap">
+    <span>Novyance · Aurélien Ruotte · Lyon · <a href="mailto:contact@novyance.fr">contact@novyance.fr</a></span>
+    <span class="lk">
+      <a href="/pages/outils-metier">Outils métier sur mesure</a>
+      <a href="/pages/creation-site-internet-lyon">Site à Lyon</a>
+      <a href="/pages/application-pilotage-sur-mesure">Application de pilotage</a>
+      <a href="/pages/crm-sur-mesure">CRM sur mesure</a>
+      <a href="/pages/prospection-automatisee">Prospection automatisée</a>
+      <a href="/blogs/blog">Blog</a>
+      <a href="/">Accueil</a>
+      
+      <a href="/pages/cgv">CGV</a>
+      <a href="/pages/confidentialite">Confidentialité</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>
