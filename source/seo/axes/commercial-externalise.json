@@ -1,0 +1,117 @@
+{
+ "url": "/pages/commercial-externalise",
+ "axe": "prospection",
+ "lien": "Commercial externalisé",
+ "title": "Commercial externalisé pour TPE et PME · Novyance",
+ "description": "Un commercial externalisé pour chercher vos clients quand le temps manque. Dès 490 € par mois, ou à la commission. Vous signez.",
+ "kick": "Commercial externalisé",
+ "h1": "La prospection avance, même quand vous êtes sur un chantier",
+ "lead": "Embaucher un commercial à cinq personnes, c'est un pari. On prend la partie que personne ne fait chez vous : trouver des entreprises, leur écrire, les relancer, répondre à celles qui sont intéressées. Vous gardez les rendez-vous et la signature.",
+ "pour": "Pour <b>les entreprises de 2 à 30 personnes</b> qui vendent à des professionnels et n'ont pas de commercial.",
+ "carte": {
+  "titre": "Le prix",
+  "sous": "Prospection",
+  "lignes": [
+   [
+    "Choix des entreprises à contacter",
+    "compris"
+   ],
+   [
+    "Messages écrits en votre nom, validés par vous",
+    "compris"
+   ],
+   [
+    "Relances et réponses aux intéressés",
+    "compris"
+   ],
+   [
+    "Bilan chaque mois",
+    "compris"
+   ]
+  ],
+  "total": "Au mois",
+  "prix": "dès 490 €",
+  "suite": "par mois, sans commission",
+  "note": "Ou à la commission : mise en route dès 490 €, puis 15 % HT des ventes signées avec les entreprises contactées, pendant 12 mois. TVA non applicable, article 293 B du CGI."
+ },
+ "bloc": {
+  "h2": "Ce qu'on prend, ce que vous gardez",
+  "intro": [
+   "Un commercial salarié fait tout : il cherche, il appelle, il négocie, il suit. C'est le bon choix quand vous avez assez d'affaires pour l'occuper.",
+   "Avant ce stade, le manque est presque toujours au même endroit : personne ne contacte de nouvelles entreprises. C'est cette partie qu'on fait, avec des agents IA pour chercher et écrire, et une personne pour répondre."
+  ],
+  "points": [
+   [
+    "Chercher",
+    "Des entreprises qui peuvent acheter chez vous, dans votre zone, avec une raison de les contacter."
+   ],
+   [
+    "Écrire et relancer",
+    "En votre nom, avec des messages types que vous avez validés."
+   ],
+   [
+    "Répondre",
+    "Aurélien répond aux entreprises intéressées et cale le rendez-vous."
+   ],
+   [
+    "Rendre des comptes",
+    "Un registre daté, auquel vous avez accès, et un bilan chaque mois."
+   ]
+  ]
+ },
+ "etapes": [
+  [
+   "On regarde votre offre",
+   "Ce que vous vendez, à qui, avec quelle marge."
+  ],
+  [
+   "On choisit les cibles avec vous",
+   "Vous écartez vos clients actuels et les entreprises à ne pas contacter."
+  ],
+  [
+   "Vous validez les messages types",
+   "Rien ne part avant."
+  ],
+  [
+   "Vous recevez les intéressés",
+   "Vous allez au rendez-vous, vous chiffrez, vous signez."
+  ]
+ ],
+ "oui": [
+  "La recherche des entreprises",
+  "Les messages et les relances",
+  "La réponse aux intéressés",
+  "La prise de rendez-vous",
+  "Le bilan mensuel"
+ ],
+ "non": [
+  "La négociation et la signature",
+  "Le suivi de vos clients existants",
+  "La présence sur vos salons"
+ ],
+ "faq": [
+  [
+   "C'est moins cher qu'un salarié ?",
+   "Ce n'est pas le même travail. Un salarié s'occupe aussi de vos clients et de la négociation. Ici, vous payez à partir de 490 € par mois, ou une mise en route à partir de 490 € puis 15 % HT des ventes signées avec les entreprises qu'on a contactées."
+  ],
+  [
+   "Au mois ou à la commission ?",
+   "Au mois, vous gardez toutes vos ventes et le prix ne bouge pas. À la commission, vous payez une seule mise en route, puis 15 % des ventes signées. À partir d'environ 3 300 € HT de ventes par mois, le mensuel revient moins cher."
+  ],
+  [
+   "Vous signez des contrats à ma place ?",
+   "Non. Vous fixez vos prix, vous signez et vous facturez."
+  ],
+  [
+   "Et si j'embauche un commercial plus tard ?",
+   "Tant mieux. Il reprend le registre des entreprises contactées et vous arrêtez avec un mois de préavis, après les 3 premiers mois. À la commission, notre part reste due sur les ventes signées avec les entreprises déjà contactées, dans les 12 mois après le premier contact."
+  ],
+  [
+   "A-t-on le droit d'écrire à ces entreprises ?",
+   "Oui, entre professionnels, quand le sujet concerne leur métier. Chaque message dit qui écrit et permet de refuser la suite."
+  ]
+ ],
+ "service": "Prospection commerciale externalisée",
+ "offre": "490",
+ "zone_ld": "FR"
+}

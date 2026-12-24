@@ -45,6 +45,9 @@ REDIRECTIONS = {
     "/pages/contact": "/#appel",
 }
 ASSETS = ["theme/assets", "theme-v18/assets"]  # le second écrase le premier
+# gardés dans les sources (anciens accueils) mais appelés par aucune page : jamais publiés
+NON_PUBLIES = {"nv-bot.js", "nv-resto-duo.jpg", "nv-resto-sweat.jpg", "novyance-ref-gota-2.jpg",
+               "novyance-ref-gota-2.webp", "novyance-ref-vangart-2.jpg", "novyance-ref-vangart-2.webp"}
 ENTETE_FORM = ' method="post" action="%s" data-nv-contact' % CONTACT_URL
 
 
@@ -88,7 +91,7 @@ def nettoyer(t, url):
     """Page rendue par Shopify -> HTML propre : sans scripts, métas et liens Shopify, formulaires vers Supabase."""
     def script(m):
         attrs, corps = m.group(1), m.group(2)
-        return m.group(0) if ("ld+json" in attrs or "nvb" in corps) else ""
+        return m.group(0) if ("ld+json" in attrs or "nvb" in corps or "nv-exemple" in corps) else ""
     t = re.sub(r"<script([^>]*)>(.*?)</script>", script, t, flags=re.S)
     t = re.sub(r'<link rel="ucp"[^>]*>', "", t)
     t = re.sub(r"<(?:link|meta)[^>]*(?:shopify|shopifysvc|/cdn/shopifycloud)[^>]*>", "", t)
@@ -103,7 +106,54 @@ def nettoyer(t, url):
     return t
 
 
+MENU = """<nav class="nvm" id="nvm" aria-label="Menu">
+  <a href="/">Accueil</a>
+  <a href="/pages/prospection-automatisee">Prospection<small>On cherche vos clients professionnels</small></a>
+  <a href="/pages/gestion-e-commerce">E-commerce<small>On crée et on gère votre boutique en ligne</small></a>
+  <a href="/pages/site-internet">Sites internet<small>À partir de 400 €, en ligne en 10 jours ouvrés</small></a>
+  <a href="/pages/outils-metier">Outils sur mesure<small>À partir de 590 €, puis 89 € par mois</small></a>
+  <a href="/pages/automatisation-ia-entreprise">Automatisation et IA<small>Ce qui se répète, on l'automatise</small></a>
+  <a href="/blogs/blog">Blog</a>
+  <div class="nvm-ct">
+    <a href="tel:+33786523681" class="nvm-tel">07 86 52 36 81</a>
+    <a href="/#appel" class="nvm-go">Parlons-en</a>
+  </div>
+</nav>"""
+# pied de page commun : les deux axes d'abord, puis le reste (mêmes liens sur toutes les pages)
+PIED = [("/pages/prospection-automatisee", "Agence de prospection B2B"), ("/pages/trouver-clients-climatisation", "Clients en climatisation"),
+        ("/pages/trouver-clients-entreprise-nettoyage", "Contrats de nettoyage"), ("/pages/trouver-clients-production-video", "Clients en vidéo"),
+        ("/pages/agence-prospection-b2b-lyon", "Prospection à Lyon"),
+        ("/pages/commercial-externalise", "Commercial externalisé"), ("/pages/trouver-des-revendeurs", "Trouver des revendeurs"),
+        ("/pages/gestion-e-commerce", "Gestion e-commerce"), ("/pages/agence-e-commerce-lyon", "Agence e-commerce à Lyon"),
+        ("/pages/agence-shopify-lyon", "Agence Shopify à Lyon"), ("/pages/creation-site-e-commerce", "Création de site e-commerce"),
+        ("/pages/referencement-shopify", "Référencement Shopify"), ("/pages/vendre-sur-amazon", "Vendre sur Amazon")]
+
+
+def deux_axes(t):
+    """Menu téléphone, en-tête et pied de page communs : la prospection et l'e-commerce visibles partout."""
+    t = re.sub(r'<nav class="nvm".*?</nav>', lambda m: MENU, t, count=1, flags=re.S)
+    haut = '<a href="/pages/prospection-automatisee">Prospection</a>\n      <a href="/pages/gestion-e-commerce">E-commerce</a>'
+    def entete(m):
+        h = m.group(0)
+        if "/pages/gestion-e-commerce" in h.split('<nav class="nvm"')[0]:
+            return h
+        h = re.sub(r'<a href="/">(?:Accueil|Prospection)</a>', haut, h, count=1) if re.search(r'<div class="rt">\s*<a href="/">', h) else h.replace('<div class="rt">', '<div class="rt">\n      ' + haut, 1)
+        return h
+    t = re.sub(r'<header>.*?</header>', entete, t, count=1, flags=re.S)
+    def pied(m):
+        p = m.group(0)
+        manque = [(u, l) for u, l in PIED if 'href="%s"' % u not in p]
+        if not manque:
+            return p
+        ligne = '<div class="wrap axes-pied" style="display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:flex-start;padding-bottom:18px;font-size:13px">%s</div>' % "".join(
+            '<a href="%s" style="color:inherit;text-decoration:none;padding:6px 0;min-height:32px;display:inline-flex;align-items:center">%s</a>' % (u, l) for u, l in PIED)
+        return re.sub(r'(<footer[^>]*>)', lambda k: k.group(1) + "\n  " + ligne, p, count=1)
+    return re.sub(r'<footer.*?</footer>', pied, t, count=1, flags=re.S)
+
+
 def ecrire(sortie, url, contenu):
+    if url != "/":  # l'accueil a son propre menu et son propre pied de page
+        contenu = deux_axes(contenu)
     dest = sortie / url.strip("/") / "index.html" if url != "/" else sortie / "index.html"
     # anti-spam : chaque formulaire de contact reçoit le champ piège « _gotcha » s'il n'en a pas (la fonction contact l'ignore si rempli)
     piege = '<div style="position:absolute;left:-9999px" aria-hidden="true"><label>Ne pas remplir<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>'
@@ -291,6 +341,78 @@ def pages_sites(sortie):
     return urls
 
 
+def pages_axes(sortie):
+    """Pages des deux axes (prospection, e-commerce) : gabarit page.sites + textes de seo/axes/*.json."""
+    ordre = [u for u, _ in PIED]
+    donnees = sorted((json.loads(f.read_text(encoding="utf-8")) for f in (RACINE / "seo/axes").glob("*.json")), key=lambda d: ordre.index(d["url"]))
+    e = html.escape
+    tetes = {"prospection": ("Prospection", "/pages/prospection-automatisee"), "ecommerce": ("E-commerce", "/pages/gestion-e-commerce")}
+    urls = []
+    for d in donnees:
+        url, c, b = d["url"], d["carte"], d["bloc"]
+        axe, tete = tetes[d["axe"]]
+        t = liquid(lire("theme-v18/templates/page.sites.liquid"), url)
+        carte = ('<div class="devis" aria-label="%s"><div class="devis-h"><b>%s</b><span>%s</span></div>%s<div class="total"><span>%s</span><div><b>%s</b><small>%s</small></div></div><p class="devis-p">%s</p></div>'
+                 % (e(c["titre"]), e(c["titre"]), e(c["sous"]), "".join('<div class="ligne inc"><span>%s</span><span>%s</span></div>' % (e(x), e(y)) for x, y in c["lignes"]),
+                    e(c["total"]), e(c["prix"]), e(c["suite"]), e(c["note"])))
+        fil = '<p class="fil"><a href="/">Accueil</a> · %s%s</p>' % ('' if url == tete else '<a href="%s">%s</a> · ' % (tete, e(axe)), e(d["lien"]))
+        top = ('<section class="top"><div class="wrap"><div>%s<h1><span class="kick">%s</span> %s<span class="dot">.</span></h1><p class="lead">%s</p>'
+               '<div class="acts"><a href="#devis" class="btn">Parler de mon projet</a><a href="tel:+33786523681" class="btn ghost">07 86 52 36 81</a></div><p class="pour">%s</p></div>%s</div></section>'
+               % (fil, e(d["kick"]), e(d["h1"]), e(d["lead"]), d["pour"], carte))
+        bloc = ('<section class="metier"><div class="wrap"><h2>%s<span class="dot">.</span></h2><div class="metier-g"><div class="metier-i">%s</div><ul>%s</ul></div></div></section>'
+                % (e(b["h2"]), "".join("<p>%s</p>" % e(p) for p in b["intro"]), "".join("<li><b>%s</b>%s</li>" % (e(x), e(y)) for x, y in b["points"])))
+        etapes = ('<section class="pas"><div class="wrap"><h2>Comment ça se passe<span class="dot">.</span></h2><ol>%s</ol></div></section>'
+                  % "".join("<li><b>%s</b>%s</li>" % (e(x), e(y)) for x, y in d["etapes"]))
+        perim = ('<section class="perim"><div class="wrap"><h2>Qui fait quoi<span class="dot">.</span></h2><div class="perim-g"><div><h3>On s\'en occupe</h3><ul>%s</ul></div><div class="non"><h3>%s</h3><ul>%s</ul></div></div></div></section>'
+                 % ("".join("<li>%s</li>" % e(x) for x in d["oui"]), "Ça reste chez vous" if d["axe"] == "prospection" else "À part ou chez vous", "".join("<li>%s</li>" % e(x) for x in d["non"])))
+        faq = ('<section class="faq"><div class="wrap"><h2>Les questions qu\'on nous pose<span class="dot">.</span></h2><div class="faq-l">%s</div></div></section>'
+               % "".join("<details><summary>%s</summary><p>%s</p></details>" % (e(q), e(r)) for q, r in d["faq"]))
+        def liste(debut, fin):
+            return "".join('<li><a href="%s">%s</a></li>' % (u, e(l)) for u, l in PIED[debut:fin] if u != url)
+        voisins = ('<section class="voisins"><div class="wrap"><h2>À voir aussi<span class="dot">.</span></h2><div class="voisins-g"><div><h3>Trouver des clients</h3><ul>%s</ul></div><div><h3>Vendre en ligne</h3><ul>%s<li><a href="/pages/boutique-en-ligne-commercant">Boutique en ligne pour commerçant</a></li></ul></div>'
+                   '<div><h3>Et aussi</h3><ul><li><a href="/pages/site-internet">Sites internet</a></li><li><a href="/pages/outils-metier">Outils sur mesure</a></li><li><a href="/pages/automatisation-ia-entreprise">Automatisation et IA</a></li><li><a href="/blogs/blog">Blog</a></li></ul></div></div></div></section>'
+                   % (liste(0, 7), liste(7, 13)))
+        main = top + bloc + etapes + perim + faq + voisins
+        t = re.sub(r'<section class="top">.*(?=<section class="end")', lambda m: main + "\n  ", t, count=1, flags=re.S)
+        t = re.sub(r'<h2>Votre devis, demain.*?</p>', lambda m: '<h2>Parlons-en<span class="dot">.</span></h2><p class="lead">Dites-nous en deux lignes ce que vous vendez et ce qui vous manque. Aurélien vous répond sous 24 h ouvrées.</p>', t, count=1, flags=re.S)
+        t = t.replace("Recevoir mon devis sous 24 h", "Envoyer ma demande").replace('class="g">Devis sous 24 h', 'class="g">Écrire').replace("Votre devis arrive sous 24 h, par mail.", "Aurélien vous répond sous 24 h ouvrées.")
+        t = t.replace('placeholder="Votre métier"', 'placeholder="Ce que vous vendez"').replace("En deux lignes : ce que vous faites, où, et ce que le site doit vous apporter.", "En deux lignes : votre situation, et ce que vous voulez obtenir.")
+        t = t.replace('value="Site internet"', 'value="%s"' % e(d["lien"]))
+        t = re.sub(r'<a href="#exemple">.*?</a>\s*<a href="#prix">.*?</a>', '<a href="/pages/site-internet">Sites</a>\n      <a href="/blogs/blog">Blog</a>', t, count=1, flags=re.S)
+        t = t.replace('class="btn">Demander un devis</a>', 'class="btn">Parlons-en</a>', 1)
+        t = re.sub(r"<title>.*?</title>", "<title>%s</title>" % e(d["title"]), t, count=1, flags=re.S)
+        for nom, val in (('name="description"', d["description"]), ('property="og:title"', d["title"]), ('property="og:description"', d["description"])):
+            t = re.sub(r'<meta %s content="[^"]*">' % re.escape(nom), lambda m: '<meta %s content="%s">' % (nom, e(val)), t, count=1)
+        service = {"@context": "https://schema.org", "@type": "Service", "name": d["kick"], "description": d["description"], "url": SITE + url, "serviceType": d["service"], "areaServed": d["zone_ld"],
+                   "provider": {"@type": "ProfessionalService", "@id": SITE + "/#novyance", "name": "Novyance", "url": SITE + "/", "telephone": "+33786523681",
+                                "address": {"@type": "PostalAddress", "streetAddress": "304 avenue Jean Jaurès", "addressLocality": "Lyon", "postalCode": "69007", "addressCountry": "FR"}}}
+        if d.get("offre"):
+            service["offers"] = {"@type": "Offer", "priceSpecification": {"@type": "PriceSpecification", "minPrice": d["offre"], "priceCurrency": "EUR"}}
+        chemin = [("Accueil", "/")] + ([] if url == tete else [(axe, tete)]) + [(d["lien"], url)]
+        ld = [service, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in d["faq"]]},
+              {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i, "name": n, "item": SITE + u} for i, (n, u) in enumerate(chemin, 1)]}]
+        t = re.sub(r'<script type="application/ld\+json">.*?</script>', lambda m: "\n".join('<script type="application/ld+json">%s</script>' % json.dumps(o, ensure_ascii=False) for o in ld), t, count=1, flags=re.S)
+        t = t.replace("</style>", CSS_SITES + CSS_AXES + "</style>", 1)
+        t = t.replace("</body>", '<script src="/assets/nv-contact.js" defer></script>\n</body>', 1)
+        ecrire(sortie, url, t)
+        urls.append(url)
+    return urls
+
+
+CSS_AXES = """
+.top h1{font-size:clamp(38px,5.2vw,68px)}
+.fil{font-size:14px;color:var(--muted);margin-bottom:26px}
+.fil a{text-decoration:none}
+.fil a:hover{color:var(--accent-d)}
+.pas{padding:clamp(64px,9vw,120px) 0}
+.pas ol{list-style:none;counter-reset:p;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.pas li{counter-increment:p;color:var(--muted);font-size:16px}
+.pas li:before{content:counter(p);display:block;font:700 40px/1 var(--f-display);color:var(--accent-d);margin-bottom:14px}
+.pas li b{display:block;color:var(--ink2);margin-bottom:4px}
+@media (max-width:860px){.pas ol{grid-template-columns:1fr;gap:22px}.pas li{display:grid;grid-template-columns:44px 1fr}.pas li:before{grid-row:1/3;font-size:30px;margin:0}}
+"""
+
+
 LEGALES = {
     "/pages/cgv": ("seo/legal/cgv.html", "Conditions générales de vente · Novyance",
                    "Conditions générales de vente de Novyance : prospection commerciale, sites internet, outils sur mesure. Prix, paiement, engagement, données."),
@@ -323,6 +445,7 @@ CSS_LEGAL = """
 .legal h1{font-size:clamp(36px,5vw,60px)}
 .legal .maj{color:var(--muted);margin-top:14px;font-size:15px}
 .legal h2{font-size:clamp(22px,2.4vw,28px);margin:44px 0 12px}
+.legal h3{font-size:18px;margin:26px 0 8px}
 .legal p,.legal li{color:var(--ink);max-width:70ch}
 .legal p+p{margin-top:12px}
 .legal ul{padding-left:20px;margin:10px 0 0}
@@ -352,18 +475,30 @@ CSS_SITES = """
 
 LLMS = """# Novyance
 
-> Novyance (Aurélien Ruotte, Lyon) aide les petites entreprises françaises de 2 à 30 personnes à trouver des clients et à mieux s'organiser : sites internet, outils métier sur mesure, prospection commerciale au forfait ou à la commission. Micro-entreprise, SIRET 940 553 043 00032. Contact : contact@novyance.fr, 07 86 52 36 81.
+> Novyance (Aurélien Ruotte, Lyon) a deux métiers. 1. La prospection commerciale pour les petites entreprises françaises de 2 à 30 personnes qui vendent à d'autres entreprises : des agents IA cherchent et contactent les prospects, Aurélien les pilote et répond aux entreprises intéressées. 2. L'e-commerce : création et gestion de boutiques en ligne pour les marques et les commerces. Novyance fait aussi des sites internet et des outils sur mesure. Micro-entreprise, SIRET 940 553 043 00032. Contact : contact@novyance.fr, 07 86 52 36 81.
 
 ## Offres et prix (toujours « à partir de », TVA non applicable, art. 293 B du CGI)
 
+- [Prospection commerciale externalisée](https://novyance.fr/pages/prospection-automatisee) : deux formules au choix. Au mois : à partir de 490 € par mois, mise en route comprise, sans commission. À la commission : mise en route à partir de 490 €, une fois, puis 15 % des ventes signées avec les entreprises contactées, pendant 12 mois après le premier contact. Un seul client par métier et par zone. Le client valide les messages types avant le premier envoi. Point à 3 mois, puis un mois de préavis. Exemple sur un vrai prospect sous 24 h.
 - [Site internet vitrine](https://novyance.fr/pages/site-internet) : à partir de 400 €, jusqu'à 5 pages, en ligne en 10 jours ouvrés. Puis 29 € par mois (hébergement, nom de domaine, sécurité, demandes de devis par mail) ou 49 € par mois (en plus : modifications illimitées sous 48 h ouvrées, fiche Google tenue à jour, rapport mensuel). Engagement de 6 mois.
 - [Refonte d'un site existant](https://novyance.fr/pages/refonte-site-internet) : même prix, le nom de domaine et les adresses mail sont conservés.
 - [Outils métier sur mesure](https://novyance.fr/pages/outils-metier) : à partir de 590 € de mise en place, puis 89 € par mois. Prix par entreprise, pas par utilisateur. Engagement de 3 mois.
-- [Prospection commerciale externalisée](https://novyance.fr/) : deux formules. Au forfait : mise en route incluse, à partir de 390 € par mois à compter du premier envoi, plus 5 % des ventes signées avec les entreprises contactées pendant 12 mois. Engagement de 3 mois d'envois, puis résiliable avec un mois de préavis. Inclus : une boîte d'envoi, un volume mensuel convenu, un bilan chaque mois ; pages personnalisées par prospect et appels en option. À la commission : mise en route à partir de 490 €, une fois, puis 15 % des ventes signées pendant 12 mois, sans forfait mensuel. Exemple sur un vrai prospect sous 24 h.
-- [Boutique en ligne](https://novyance.fr/pages/boutique-en-ligne-commercant) : à partir de 690 €, puis 39 € par mois.
+- [Gestion e-commerce](https://novyance.fr/pages/gestion-e-commerce) : produits, référencement, mails aux clients et bilan chaque mois. Prix au devis.
+- [Création de site e-commerce](https://novyance.fr/pages/creation-site-e-commerce) : à partir de 690 €, puis dès 39 € par mois. Environ trois semaines. Suivi : engagement de 6 mois, puis un mois de préavis.
+- [Référencement Shopify et e-commerce](https://novyance.fr/pages/referencement-shopify) : à partir de 99 € par mois.
 
 ## Pages utiles
 
+- [Agence de prospection B2B à Lyon](https://novyance.fr/pages/agence-prospection-b2b-lyon)
+- [Trouver des clients en climatisation](https://novyance.fr/pages/trouver-clients-climatisation)
+- [Trouver des contrats de nettoyage](https://novyance.fr/pages/trouver-clients-entreprise-nettoyage)
+- [Trouver des clients en production vidéo](https://novyance.fr/pages/trouver-clients-production-video)
+- [Commercial externalisé](https://novyance.fr/pages/commercial-externalise)
+- [Trouver des revendeurs pour sa marque](https://novyance.fr/pages/trouver-des-revendeurs)
+- [Agence e-commerce à Lyon](https://novyance.fr/pages/agence-e-commerce-lyon)
+- [Agence Shopify à Lyon](https://novyance.fr/pages/agence-shopify-lyon)
+- [Vendre sur Amazon](https://novyance.fr/pages/vendre-sur-amazon)
+- [Boutique en ligne pour commerçant](https://novyance.fr/pages/boutique-en-ligne-commercant)
 - [Création de site internet à Lyon](https://novyance.fr/pages/creation-site-internet-lyon)
 - [Site internet pour artisan du bâtiment](https://novyance.fr/pages/site-internet-artisan)
 - [Automatisation et IA en entreprise](https://novyance.fr/pages/automatisation-ia-entreprise)
@@ -392,6 +527,8 @@ def main():
     sortie.mkdir(parents=True, exist_ok=True)
     for dossier in ASSETS:
         for f in (RACINE / dossier).glob("*"):
+            if f.name in NON_PUBLIES:
+                continue
             (sortie / "assets").mkdir(exist_ok=True)
             shutil.copy(f, sortie / "assets" / f.name)
     shutil.copy(RACINE / "outils/nv-contact.js", sortie / "assets" / "nv-contact.js")
@@ -415,6 +552,7 @@ def main():
             '<link rel="canonical" href="%s%s"><meta http-equiv="refresh" content="0; url=%s">'
             '<script>location.replace("%s" + location.search + location.hash)</script>'
             '<p><a href="%s">Continuer vers la page</a></p>' % (SITE, cible, cible, cible, cible), encoding="utf-8")
+    urls += pages_axes(sortie)
     urls += pages_sites(sortie)
     urls += pages_legales(sortie)
     liste = articles(tout)
@@ -432,7 +570,7 @@ def main():
                                      'ul{list-style:none;padding:0;margin:32px 0;border-top:2px solid #482719}li{border-bottom:1px solid rgba(72,39,25,.14)}li a{display:block;padding:14px 0;color:#482719;text-decoration:none;font-weight:600}li a:hover{color:#C2470F}'
                                      '.t{display:inline-block;background:#FF681F;color:#fff;padding:14px 26px;border-radius:999px;text-decoration:none;font-weight:600}</style>'
                                      '<main><a class="b" href="/">novyance<i>.</i></a><h1>Cette page n\'existe pas<i>.</i></h1><p>L\'adresse a peut-être changé. Voici où aller.</p>'
-                                     '<ul><li><a href="/">Prospection commerciale</a></li><li><a href="/pages/site-internet">Sites internet dès 400 €</a></li><li><a href="/pages/outils-metier">Outils sur mesure</a></li><li><a href="/blogs/blog">Le blog</a></li></ul>'
+                                     '<ul><li><a href="/pages/prospection-automatisee">Prospection commerciale</a></li><li><a href="/pages/gestion-e-commerce">Gestion e-commerce</a></li><li><a href="/pages/site-internet">Sites internet dès 400 €</a></li><li><a href="/pages/outils-metier">Outils sur mesure</a></li><li><a href="/blogs/blog">Le blog</a></li></ul>'
                                      '<a class="t" href="tel:+33786523681">Appeler le 07 86 52 36 81</a></main>', encoding="utf-8")
     (sortie / "llms.txt").write_text(LLMS, encoding="utf-8")
     if (RACINE / "outils/CNAME-novyance").exists():

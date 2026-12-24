@@ -7,7 +7,7 @@
   "templateSuffix": "nv",
   "isPublished": false,
   "publishDate": "2026-11-26T09:00:00+01:00",
-  "summary": "<p>Les comparatifs d'outils de prospection proposent une pile de quatre ou cinq logiciels, pensée pour des équipes commerciales. Dans une TPE, c'est le patron qui prospecte. Voici un outil unique qui cible, prépare chaque message en brouillon et range les réponses au même endroit.</p>",
+  "summary": "<p>Les comparatifs d'outils de prospection proposent une pile de quatre ou cinq logiciels, pensée pour des équipes commerciales. Dans une TPE, c'est le patron qui prospecte. Voici comment tout tenir au même endroit : le ciblage, les messages et les réponses.</p>",
   "metafields": [
     {
       "namespace": "global",
@@ -19,7 +19,7 @@
       "namespace": "global",
       "key": "description_tag",
       "type": "single_line_text_field",
-      "value": "Outil de prospection automatisée pour TPE : ciblage, messages en brouillon validés, domaine d'envoi séparé et réponses rangées au même endroit."
+      "value": "Outil de prospection automatisée pour TPE : ce qu'il doit faire quand vous n'avez pas de commercial, et combien ça coûte."
     }
   ]
 }

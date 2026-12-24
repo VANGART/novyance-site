@@ -1,0 +1,130 @@
+{
+ "url": "/pages/gestion-e-commerce",
+ "axe": "ecommerce",
+ "lien": "Gestion e-commerce",
+ "title": "Gestion e-commerce et boutique en ligne · Novyance",
+ "description": "On gère votre boutique en ligne : produits, référencement, mails aux clients et bilan chaque mois. Pour les marques et les commerces qui manquent de temps.",
+ "kick": "Gestion e-commerce",
+ "h1": "Votre boutique en ligne a besoin de quelqu'un",
+ "lead": "Beaucoup de boutiques en ligne sont ouvertes, puis laissées seules. Les produits datent, personne n'écrit aux clients, Google ne les trouve pas. On s'en occupe chaque mois. Vous gardez vos produits, vos prix et vos colis.",
+ "pour": "Pour <b>les marques</b>, <b>les fabricants</b> et <b>les commerces</b> qui ont de bons produits et personne pour tenir la boutique en ligne.",
+ "carte": {
+  "titre": "Le prix",
+  "sous": "Gestion e-commerce",
+  "lignes": [
+   [
+    "Création de la boutique, si besoin",
+    "dès 690 €"
+   ],
+   [
+    "Suivi technique",
+    "dès 39 € par mois"
+   ],
+   [
+    "Visibilité et référencement",
+    "dès 99 € par mois"
+   ],
+   [
+    "Gestion complète, chaque mois",
+    "sur devis"
+   ]
+  ],
+  "total": "Votre formule",
+  "prix": "au devis",
+  "suite": "sous 24 h ouvrées",
+  "note": "L'abonnement de la plateforme et les frais de paiement restent à votre charge. Le prix de la gestion dépend du nombre de produits et du travail à faire chaque mois. Il est fixé par écrit avant de commencer. Engagement : 6 mois pour le suivi technique, 3 mois pour le référencement et la gestion, puis un mois de préavis. TVA non applicable, article 293 B du CGI."
+ },
+ "bloc": {
+  "h2": "Ce qu'on fait chaque mois",
+  "intro": [
+   "Une boutique en ligne se tient comme un magasin : on range, on change la vitrine, on parle aux clients, on regarde la caisse.",
+   "Aurélien s'occupe déjà d'une boutique Shopify et de ventes sur Amazon. On applique la même méthode de travail chez vous, avec un plan écrit et un bilan que vous pouvez lire en cinq minutes."
+  ],
+  "points": [
+   [
+    "Les produits",
+    "Nouvelles fiches, photos à leur place, prix, stock affiché, offres de saison."
+   ],
+   [
+    "Le référencement",
+    "Des pages que Google et les assistants comme ChatGPT peuvent lire et comprendre."
+   ],
+   [
+    "Les mails à vos clients",
+    "Une nouveauté, un retour en stock, une idée cadeau. On écrit seulement aux clients qui peuvent recevoir ces mails, avec un lien pour se désinscrire. Vous relisez avant l'envoi."
+   ],
+   [
+    "Les fiches Google Shopping",
+    "Vos produits envoyés à Google, et les refus corrigés."
+   ],
+   [
+    "Le bilan",
+    "Ventes, panier moyen, ce qui a été fait, ce qu'on propose pour le mois suivant."
+   ]
+  ]
+ },
+ "etapes": [
+  [
+   "On regarde votre boutique",
+   "Ou votre site actuel, si vous ne vendez pas encore en ligne. On vous dit ce qui bloque."
+  ],
+  [
+   "On note le point de départ",
+   "Vos ventes en ligne des derniers mois, pour comparer honnêtement."
+  ],
+  [
+   "On remet en état",
+   "Fiches, paiement, livraison, affichage sur téléphone, installation des pages légales que vous fournissez."
+  ],
+  [
+   "On s'en occupe chaque mois",
+   "Un travail convenu d'avance, un bilan, une proposition pour la suite."
+  ]
+ ],
+ "oui": [
+  "La mise à jour des produits",
+  "Le référencement des pages",
+  "Les mails à vos clients",
+  "Google Shopping",
+  "Un bilan chaque mois"
+ ],
+ "non": [
+  "La préparation des colis",
+  "Les réponses à vos clients",
+  "Le budget de publicité",
+  "Les séances photo"
+ ],
+ "faq": [
+  [
+   "Combien coûte la gestion d'une boutique en ligne ?",
+   "Dès 39 € par mois, on assure le suivi technique de la boutique. L'abonnement de la plateforme (Shopify, par exemple) et les frais de paiement s'ajoutent. À partir de 99 € par mois, on travaille sa visibilité dans Google. La gestion complète ajoute les produits, les mails et les offres : elle se chiffre au devis. La création d'une boutique démarre à 690 €."
+  ],
+  [
+   "Qui amène les acheteurs ?",
+   "On en parle avant de commencer, parce qu'une belle boutique sans visiteurs ne vend pas. Selon votre cas : vos clients actuels par mail, Google, vos réseaux ou de la publicité, avec un budget que vous fixez. Si on ne voit pas d'où viendraient les acheteurs, on vous le dit."
+  ],
+  [
+   "Vous garantissez des ventes ?",
+   "Non, et on se méfie de ceux qui le font. On écrit le point de départ, on fait le travail prévu et on vous montre les chiffres chaque mois."
+  ],
+  [
+   "Ma boutique n'est pas sur Shopify. C'est un problème ?",
+   "Non. On regarde ce que vous avez. Si votre outil convient, on le garde. S'il vous freine, on vous explique pourquoi et ce que coûte un changement."
+  ],
+  [
+   "La boutique m'appartient ?",
+   "Oui. La boutique, le nom de domaine, le fichier clients et les accès sont à votre nom."
+  ],
+  [
+   "Vous gérez aussi Amazon ?",
+   "On peut l'étudier avec vous. Tout ne se vend pas bien sur Amazon, on compte la marge avant de se lancer."
+  ],
+  [
+   "Il y a un engagement sur le suivi mensuel ?",
+   "Le suivi mensuel de la boutique a un engagement de six mois à partir de la mise en ligne. Ensuite, vous l'arrêtez quand vous voulez, avec un mois de préavis. La boutique et le nom de domaine vous appartiennent."
+  ]
+ ],
+ "service": "Gestion de boutique en ligne",
+ "offre": null,
+ "zone_ld": "FR"
+}

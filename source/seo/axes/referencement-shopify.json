@@ -1,0 +1,116 @@
+{
+ "url": "/pages/referencement-shopify",
+ "axe": "ecommerce",
+ "lien": "Référencement Shopify",
+ "title": "Référencement Shopify et e-commerce · Novyance",
+ "description": "Référencement de boutique Shopify : pages de collection, fiches produits, Google Shopping et réponses des IA comme ChatGPT. À partir de 99 € par mois.",
+ "kick": "Référencement Shopify",
+ "h1": "Être trouvé par quelqu'un qui veut acheter",
+ "lead": "Une boutique peut être belle et invisible. On travaille les pages que vos clients cherchent vraiment : une catégorie, un usage, une question avant l'achat. Pour Google, et pour les assistants comme ChatGPT.",
+ "pour": "Pour <b>les boutiques Shopify</b> et les autres sites e-commerce qui reçoivent peu de visites, ou seulement grâce à la publicité.",
+ "carte": {
+  "titre": "Le prix",
+  "sous": "Référencement",
+  "lignes": [
+   [
+    "Relevé des recherches utiles",
+    "compris"
+   ],
+   [
+    "Pages de collection et fiches retravaillées",
+    "compris"
+   ],
+   [
+    "Suivi dans Google",
+    "compris"
+   ],
+   [
+    "Bilan chaque mois",
+    "compris"
+   ]
+  ],
+  "total": "Chaque mois",
+  "prix": "dès 99 €",
+  "suite": "selon la taille de la boutique",
+  "note": "Le nombre de pages travaillées chaque mois est écrit au devis. Engagement de 3 mois, puis un mois de préavis. TVA non applicable, article 293 B du CGI."
+ },
+ "bloc": {
+  "h2": "Par où on commence",
+  "intro": [
+   "On ne se bat pas sur les mots que visent les grandes enseignes. On cherche des demandes précises, avec une envie d'achat derrière, où une petite marque a sa place.",
+   "Le référencement prend du temps. Les premiers mois servent à réparer et à écrire. Si vous avez besoin de ventes la semaine prochaine, ce n'est pas le bon outil."
+  ],
+  "points": [
+   [
+    "Les pages de collection",
+    "Un titre clair, un texte utile, les bons produits. Beaucoup de boutiques les laissent vides."
+   ],
+   [
+    "Les fiches produits",
+    "Des réponses aux vraies questions : composition, taille, usage, délai."
+   ],
+   [
+    "Les doublons",
+    "Un même produit peut avoir plusieurs adresses. On vérifie que la bonne est signalée à Google, qui garde le dernier mot."
+   ],
+   [
+    "Google Shopping",
+    "Vos produits envoyés à Google, avec des informations complètes."
+   ],
+   [
+    "Les réponses des IA",
+    "Des informations nettes et vérifiables, que ChatGPT ou Google peuvent reprendre en vous citant."
+   ]
+  ]
+ },
+ "etapes": [
+  [
+   "On regarde où vous en êtes",
+   "Les pages connues de Google et les recherches qui vous amènent déjà des visites."
+  ],
+  [
+   "On choisit les recherches",
+   "Une courte liste, validée avec vous."
+  ],
+  [
+   "On corrige et on écrit",
+   "Les pages qui peuvent vendre d'abord."
+  ],
+  [
+   "On mesure",
+   "Visites, recherches, ventes venues de Google, chaque mois."
+  ]
+ ],
+ "oui": [
+  "L'analyse de départ",
+  "Les corrections sur les pages",
+  "De nouveaux textes chaque mois",
+  "Le suivi dans la Search Console"
+ ],
+ "non": [
+  "La publicité Google",
+  "L'achat de liens",
+  "Une position promise"
+ ],
+ "faq": [
+  [
+   "En combien de temps voit-on un effet ?",
+   "Souvent plusieurs mois, et cela dépend de votre marché. Personne ne contrôle le classement de Google."
+  ],
+  [
+   "Vous pouvez garantir la première place ?",
+   "Non. Personne ne le peut honnêtement."
+  ],
+  [
+   "Ça marche aussi pour ChatGPT ?",
+   "On prépare vos pages pour qu'elles soient faciles à lire et à citer. Le choix final revient à l'assistant."
+  ],
+  [
+   "Ma boutique n'est pas sur Shopify.",
+   "Le travail est le même sur les autres plateformes. Dites-nous laquelle vous utilisez."
+  ]
+ ],
+ "service": "Référencement de site e-commerce",
+ "offre": "99",
+ "zone_ld": "FR"
+}

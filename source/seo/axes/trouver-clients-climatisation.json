@@ -1,0 +1,121 @@
+{
+ "url": "/pages/trouver-clients-climatisation",
+ "axe": "prospection",
+ "lien": "Clients pour climaticien",
+ "title": "Climatisation : trouver des clients professionnels · Novyance",
+ "description": "Installateur de climatisation : on cherche les bureaux et commerces à équiper ou à entretenir, on leur écrit, vous faites le devis. Dès 490 € par mois.",
+ "kick": "Trouver des clients en climatisation",
+ "h1": "Remplissez le planning avant les premières chaleurs",
+ "lead": "L'été, le téléphone sonne trop. Le reste de l'année, il faut aller chercher les chantiers. On contacte pour vous les bureaux, les commerces et les hôtels de votre zone, et on vous passe ceux qui veulent un devis.",
+ "pour": "Pour <b>les installateurs et mainteneurs en climatisation</b>, froid et pompe à chaleur qui travaillent avec des professionnels.",
+ "carte": {
+  "titre": "Le prix",
+  "sous": "Prospection climatisation",
+  "lignes": [
+   [
+    "Choix des entreprises à contacter",
+    "compris"
+   ],
+   [
+    "Messages écrits en votre nom, validés par vous",
+    "compris"
+   ],
+   [
+    "Relances et réponses aux intéressés",
+    "compris"
+   ],
+   [
+    "Bilan chaque mois",
+    "compris"
+   ]
+  ],
+  "total": "Au mois",
+  "prix": "dès 490 €",
+  "suite": "par mois, sans commission",
+  "note": "Ou à la commission : mise en route dès 490 €, puis 15 % HT des ventes signées avec les entreprises contactées, pendant 12 mois. TVA non applicable, article 293 B du CGI."
+ },
+ "bloc": {
+  "h2": "Le bon moment, c'est avant qu'il fasse chaud",
+  "intro": [
+   "Une entreprise qui appelle en juillet veut une intervention demain. Celle qu'on contacte en hiver a le temps de comparer, de décider et de vous laisser choisir la date.",
+   "L'entretien compte autant que la pose. Un équipement de 4 à 70 kW doit être entretenu tous les deux ans : c'est une vraie raison d'écrire à une entreprise, et un contrat qui revient."
+  ],
+  "points": [
+   [
+    "Ceux qui s'installent",
+    "Un déménagement, une ouverture ou des travaux : le moment où l'on parle de confort et de budget."
+   ],
+   [
+    "Ceux qui sont déjà équipés",
+    "Un contrat d'entretien à mettre en place, ou un matériel fatigué à remplacer."
+   ],
+   [
+    "Ceux qui reçoivent du public",
+    "Hôtels, restaurants, salles, boutiques : la chaleur leur fait perdre des clients."
+   ],
+   [
+    "Votre zone, pas plus",
+    "On reste là où vos équipes peuvent se déplacer."
+   ]
+  ]
+ },
+ "etapes": [
+  [
+   "Votre exemple",
+   "Vous donnez l'adresse de votre site. Sous 24 h, vous recevez une vraie entreprise de votre zone et le mail qu'elle recevrait."
+  ],
+  [
+   "Un appel de 20 minutes",
+   "Vos clients, vos marges, votre zone. Si on ne peut pas vous aider, on vous le dit."
+  ],
+  [
+   "La préparation",
+   "Environ deux semaines. Vous validez les messages types et la liste des entreprises à ne pas contacter."
+  ],
+  [
+   "Les premiers contacts",
+   "On vous transmet les entreprises qui veulent un devis ou une visite."
+  ]
+ ],
+ "oui": [
+  "Le choix des entreprises",
+  "Les messages et les relances",
+  "Les réponses aux intéressés",
+  "Un registre daté des entreprises contactées",
+  "Un bilan chaque mois"
+ ],
+ "non": [
+  "Le rendez-vous, le devis et la signature",
+  "La fixation de vos prix",
+  "La facturation de votre client"
+ ],
+ "faq": [
+  [
+   "Vous cherchez aussi des particuliers ?",
+   "Non. On écrit seulement à des professionnels : bureaux, commerces, hôtels, syndics, ateliers."
+  ],
+  [
+   "Quand faut-il commencer ?",
+   "En hiver ou au début du printemps, pour poser avant l'été. Les contrats d'entretien se cherchent toute l'année."
+  ],
+  [
+   "L'entretien est-il vraiment obligatoire ?",
+   "Oui, tous les deux ans pour les systèmes de 4 à 70 kW. Les petits appareils de moins de 4 kW ne sont pas concernés."
+  ],
+  [
+   "Au mois ou à la commission ?",
+   "Au mois, à partir de 490 €, vous gardez toutes vos ventes et la mise en route est comprise. À la commission, vous payez une mise en route à partir de 490 €, puis 15 % HT des ventes signées avec les entreprises contactées, pendant 12 mois. À partir d'environ 3 300 € HT de ventes par mois, le mensuel revient moins cher."
+  ],
+  [
+   "Vous travaillez pour mon concurrent ?",
+   "Non. On prend un seul client par métier et par zone."
+  ],
+  [
+   "Combien de clients vais-je avoir ?",
+   "Personne ne peut vous donner ce chiffre d'avance. On fixe un volume de contacts, on mesure les réponses et on vous montre les résultats chaque mois."
+  ]
+ ],
+ "service": "Prospection commerciale pour entreprises de climatisation",
+ "offre": "490",
+ "zone_ld": "FR"
+}

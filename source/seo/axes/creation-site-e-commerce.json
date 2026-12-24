@@ -1,0 +1,119 @@
+{
+ "url": "/pages/creation-site-e-commerce",
+ "axe": "ecommerce",
+ "lien": "Création de site e-commerce",
+ "title": "Création de site e-commerce : prix dès 690 € · Novyance",
+ "description": "Combien coûte un site e-commerce ? Chez Novyance, création à partir de 690 €, puis dès 39 € par mois. Ce qui est compris, ce qui s'ajoute, les délais.",
+ "kick": "Création de site e-commerce",
+ "h1": "Une boutique en ligne simple, au prix écrit d'avance",
+ "lead": "Vous voulez vendre vos produits en ligne sans vous lancer dans un projet de six mois. On construit une boutique claire, avec vos meilleurs produits, le paiement et la livraison réglés. Comptez environ trois semaines.",
+ "pour": "Pour <b>les fabricants</b>, <b>les artisans</b>, <b>les commerces</b> et <b>les jeunes marques</b> qui vendent leurs propres produits.",
+ "carte": {
+  "titre": "Le prix",
+  "sous": "Boutique en ligne",
+  "lignes": [
+   [
+    "Boutique adaptée au téléphone",
+    "compris"
+   ],
+   [
+    "Vos premiers produits mis en ligne avec vous",
+    "compris"
+   ],
+   [
+    "Paiement, livraison ou retrait",
+    "compris"
+   ],
+   [
+    "Une heure de prise en main",
+    "compris"
+   ]
+  ],
+  "total": "Création",
+  "prix": "dès 690 €",
+  "suite": "puis dès 39 € par mois",
+  "note": "L'abonnement de la plateforme et les frais de paiement restent à votre charge, on vous les annonce avant. Suivi : engagement de 6 mois, puis un mois de préavis. TVA non applicable, article 293 B du CGI."
+ },
+ "bloc": {
+  "h2": "Ce qui fait le prix d'un site e-commerce",
+  "intro": [
+   "Le prix dépend surtout du nombre de produits, des variantes et de ce qu'il faut relier : caisse, stock, transporteur.",
+   "Une petite boutique n'a pas besoin de tout le jour de l'ouverture. On commence par ce qui vend, on ajoute le reste quand il y a une raison."
+  ],
+  "points": [
+   [
+    "Le nombre de produits",
+    "Dix références avec de bonnes photos se mettent en ligne vite. Trois cents, avec tailles et couleurs, demandent un vrai travail de préparation."
+   ],
+   [
+    "Les textes et les photos",
+    "On écrit les fiches avec vous. Les photos sont les vôtres, ou celles d'un photographe."
+   ],
+   [
+    "Les liaisons",
+    "Relier la boutique à votre caisse ou à votre stock se chiffre à part."
+   ],
+   [
+    "Les coûts de chaque mois",
+    "L'abonnement de la plateforme, les frais de paiement et notre suivi, dès 39 €."
+   ]
+  ]
+ },
+ "etapes": [
+  [
+   "On liste vos produits",
+   "Lesquels vendre en ligne, à quel prix, avec quels frais de port."
+  ],
+  [
+   "Devis ferme",
+   "Le prix est écrit avant de commencer."
+  ],
+  [
+   "On construit",
+   "Vous voyez la boutique avancer et vous corrigez."
+  ],
+  [
+   "On teste et on ouvre",
+   "Une vraie commande, un vrai paiement, un vrai remboursement."
+  ]
+ ],
+ "oui": [
+  "Une boutique adaptée au téléphone",
+  "Le paiement en ligne",
+  "La livraison ou le retrait",
+  "Les fiches des premiers produits",
+  "Une heure de prise en main"
+ ],
+ "non": [
+  "Un très grand catalogue",
+  "Une liaison avec votre caisse",
+  "Les photos professionnelles",
+  "La publicité",
+  "La rédaction juridique de vos conditions de vente"
+ ],
+ "faq": [
+  [
+   "Combien coûte un site e-commerce ?",
+   "À partir de 690 € chez nous, puis dès 39 € par mois. L'abonnement de la plateforme et les frais de paiement s'ajoutent. Un gros catalogue ou des liaisons avec d'autres logiciels font monter le prix, c'est écrit au devis."
+  ],
+  [
+   "Vous refaites un site e-commerce existant ?",
+   "Oui. On garde votre nom de domaine et on renvoie les anciennes adresses vers les nouvelles, pour que Google retrouve vos pages. Le classement peut bouger pendant quelques semaines."
+  ],
+  [
+   "Je vends quelques produits. Une boutique est-elle utile ?",
+   "Parfois un site vitrine avec un bouton d'appel suffit, à partir de 400 €, puis dès 29 € par mois. On vous le dira."
+  ],
+  [
+   "Et après l'ouverture ?",
+   "Vous pouvez la tenir seul, ou nous confier la gestion chaque mois."
+  ],
+  [
+   "Il y a un engagement sur le suivi mensuel ?",
+   "Le suivi mensuel de la boutique a un engagement de six mois à partir de la mise en ligne. Ensuite, vous l'arrêtez quand vous voulez, avec un mois de préavis. La boutique et le nom de domaine vous appartiennent."
+  ]
+ ],
+ "service": "Création de site e-commerce",
+ "offre": "690",
+ "zone_ld": "FR"
+}

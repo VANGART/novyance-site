@@ -1,0 +1,24 @@
+{
+ "title": "Nettoyage de bureaux : comment trouver des contrats réguliers ?",
+ "handle": "trouver-contrats-nettoyage-bureaux",
+ "author": "Aurélien Ruotte",
+ "templateSuffix": "nv",
+ "isPublished": false,
+ "summary": "<p>Les remises en état dépannent, les contrats réguliers font vivre l'entreprise. Quels bureaux contacter, à quel moment, et avec quel message.</p>",
+ "body_html_file": "seo/articles/trouver-contrats-nettoyage-bureaux.html",
+ "metafields": [
+  {
+   "namespace": "global",
+   "key": "title_tag",
+   "type": "single_line_text_field",
+   "value": "Trouver des contrats de nettoyage de bureaux"
+  },
+  {
+   "namespace": "global",
+   "key": "description_tag",
+   "type": "single_line_text_field",
+   "value": "Quelles entreprises contacter, à quel moment et avec quel message pour décrocher des contrats de nettoyage de bureaux réguliers près de vos sites."
+  }
+ ],
+ "publishDate": "2026-12-28T09:00:00+01:00"
+}

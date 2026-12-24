@@ -1,0 +1,24 @@
+{
+ "title": "Climatisation : comment trouver des contrats d'entretien ?",
+ "handle": "trouver-contrats-entretien-climatisation",
+ "author": "Aurélien Ruotte",
+ "templateSuffix": "nv",
+ "isPublished": false,
+ "summary": "<p>L'été, tout le monde appelle. Le reste de l'année, ce sont les contrats d'entretien qui remplissent le planning. À qui écrire, quand, et quoi dire.</p>",
+ "body_html_file": "seo/articles/trouver-contrats-entretien-climatisation.html",
+ "metafields": [
+  {
+   "namespace": "global",
+   "key": "title_tag",
+   "type": "single_line_text_field",
+   "value": "Trouver des contrats d'entretien de climatisation"
+  },
+  {
+   "namespace": "global",
+   "key": "description_tag",
+   "type": "single_line_text_field",
+   "value": "Entretien obligatoire, bon moment, bons interlocuteurs : comment un installateur de climatisation trouve des contrats d'entretien avec des entreprises."
+  }
+ ],
+ "publishDate": "2026-12-24T09:05:00+01:00"
+}

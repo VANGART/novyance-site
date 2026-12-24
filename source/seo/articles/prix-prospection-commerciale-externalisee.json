@@ -1,0 +1,24 @@
+{
+ "title": "Prospection externalisée : payer au mois ou à la commission ?",
+ "handle": "prix-prospection-commerciale-externalisee",
+ "author": "Aurélien Ruotte",
+ "templateSuffix": "nv",
+ "isPublished": false,
+ "summary": "<p>Forfait mensuel, commission ou paiement au rendez-vous : ce que chaque formule change pour vous, et le calcul à faire avant de signer.</p>",
+ "body_html_file": "seo/articles/prix-prospection-commerciale-externalisee.html",
+ "metafields": [
+  {
+   "namespace": "global",
+   "key": "title_tag",
+   "type": "single_line_text_field",
+   "value": "Prix de la prospection commerciale externalisée"
+  },
+  {
+   "namespace": "global",
+   "key": "description_tag",
+   "type": "single_line_text_field",
+   "value": "Forfait mensuel, commission, rendez-vous payé : comment comparer les prix de la prospection externalisée, avec le calcul à faire avant de signer."
+  }
+ ],
+ "publishDate": "2026-12-24T09:00:00+01:00"
+}

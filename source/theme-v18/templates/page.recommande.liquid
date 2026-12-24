@@ -12,11 +12,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="only light">
 <meta name="theme-color" content="#F3F6FA">
-<title>On vous a recommandé Novyance · prospection au forfait ou à la commission</title>
-<meta name="description" content="On prospecte pour les entreprises qui vendent aux pros, au forfait ou à la commission. Une part de notre rémunération dépend de vos ventes.">
+<title>On vous a recommandé Novyance · des clients, grâce à nos agents IA</title>
+<meta name="description" content="Nos agents IA cherchent des clients pour les entreprises qui vendent aux pros, Aurélien répond aux intéressés. Au mois ou à la commission, au choix.">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:title" content="On vous a recommandé Novyance">
-<meta property="og:description" content="Des clients en plus. Une part de notre rémunération dépend de vos ventes.">
+<meta property="og:description" content="Des clients, grâce à nos agents IA. Au mois ou à la commission, au choix.">
 <meta property="og:image" content="{{ 'nv-og.png' | asset_url | prepend: 'https:' }}">
 <link rel="icon" type="image/png" sizes="48x48" href="{{ 'nv-favicon-48.png' | asset_url }}">
 <link rel="apple-touch-icon" href="{{ 'nv-apple-touch.png' | asset_url }}">
@@ -43,8 +43,8 @@
   <section class="hero">
     <div class="wrap">
       <p class="badge" id="badge" hidden>Vous venez de la part de <b id="b-qui"></b></p>
-      <h1 id="titre">Des clients en plus, et une part de notre rémunération dépend de vos ventes<span class="dot">.</span></h1>
-      <p class="lead">Je m'appelle Aurélien Ruotte, à Lyon. On prospecte pour les entreprises qui vendent aux pros : on repère celles qui ont une raison d'acheter maintenant, on leur écrit en votre nom avec un échantillon de votre travail, et on relance. Deux formules : un forfait mensuel avec 5 % des ventes signées, ou 15 % des ventes signées sans aucun mensuel.</p>
+      <h1 id="titre">Des clients, grâce à nos agents IA<span class="dot">.</span></h1>
+      <p class="lead">Je m'appelle Aurélien Ruotte, à Lyon. Mes agents cherchent des entreprises qui peuvent acheter chez vous et leur écrivent en votre nom. Vous validez les messages types avant le premier envoi, et je réponds aux intéressés. Mise en route à partir de 490 €, puis 15 % des ventes signées pendant 12 mois.</p>
       <div class="actions"><a class="btn" href="#demande">Recevoir mon exemple</a><a class="btn ghost" href="tel:+33786523681">07 86 52 36 81</a></div>
     </div>
   </section>
@@ -53,10 +53,10 @@
     <div class="wrap">
       <h2>Ce qu'on fait pour vous</h2>
       <ul class="briques">
-        <li><b>On choisit les entreprises une par une</b> : celles qui ouvrent, recrutent, exposent ou fêtent un anniversaire, et qui ont donc une raison d'acheter cette semaine.</li>
-        <li><b>On leur écrit en votre nom</b>, depuis une adresse de votre domaine, avec un échantillon de votre travail à leur nom.</li>
+        <li><b>On choisit les entreprises une par une</b> : celles qui peuvent vraiment acheter chez vous.</li>
+        <li><b>On leur écrit en votre nom</b>, avec un échantillon de votre travail à leur nom quand votre métier s'y prête.</li>
         <li><b>On relance, on répond, on pose les rendez-vous</b> dans votre agenda. Vous allez aux rendez-vous et vous signez.</li>
-        <li><b>Vous suivez tout</b> dans un tableau de bord : chaque entreprise contactée, chaque réponse, chaque vente.</li>
+        <li><b>Vous suivez tout</b> : un registre daté des entreprises contactées, et un bilan chaque mois.</li>
       </ul>
       <p class="sub">Tout est détaillé sur <a href="/">novyance.fr</a>.</p>
     </div>
@@ -66,11 +66,11 @@
     <div class="wrap">
       <h2>Comment ça se passe</h2>
       <ol class="etapes">
-        <li><b>Un exemple sous 24 heures, offert.</b><span>Un vrai prospect choisi pour vous, le mail qu'on lui enverrait et l'échantillon qu'on lui joindrait.</span></li>
-        <li><b>Un appel de 20 minutes.</b><span>On regarde vos clients actuels, vos marges et la zone à couvrir, et on choisit ensemble la formule.</span></li>
-        <li><b>Deux semaines de préparation, puis les premiers envois.</b><span>Une adresse sur votre domaine, chauffée pendant 15 jours si elle est neuve.</span></li>
+        <li><b>Un exemple sous 24 heures.</b><span>Un vrai prospect choisi pour vous, le mail qu'on lui enverrait et l'échantillon qu'on lui joindrait.</span></li>
+        <li><b>Un appel de 20 minutes.</b><span>On regarde vos clients actuels, vos marges et la zone à couvrir.</span></li>
+        <li><b>La préparation, puis les premiers contacts.</b><span>Comptez environ deux semaines, moins si tout est déjà en place.</span></li>
       </ol>
-      <p class="sub">Au forfait : mise en route incluse, à partir de 390 € par mois et 5 % des ventes signées, 3 mois d'envois puis un mois de préavis. À la commission : mise en route à partir de 490 €, puis 15 % des ventes signées, sans mensuel. Un seul client par métier et par zone. TVA non applicable, art. 293 B du CGI.</p>
+      <p class="sub">À partir de 490 € par mois sans commission, ou 490 € une fois puis 15 % des ventes signées avec les entreprises contactées, pendant 12 mois. Un seul client par métier et par zone. Prix confirmé au devis. TVA non applicable, art. 293 B du CGI.</p>
     </div>
   </section>
 
@@ -101,7 +101,7 @@
 <script>
 (function(){
   var API = "https://sqxlavinbiryvmblmtse.supabase.co/functions/v1/parrainage";
-  function appel(corps){ return fetch(API, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(corps) }).then(function(r){ return r.json().then(function(j){ if (!r.ok) throw new Error(j.erreur || "erreur"); return j; }); }); }
+  function appel(corps){ return fetch(API, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(corps) }).then(function(r){ return r.json().then(function(j){ if (!r.ok) { var x = new Error(j.erreur || ""); x.serveur = !!j.erreur; throw x; } return j; }); }); }
   var code = (new URLSearchParams(location.search).get("r") || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
   try { if (code) localStorage.setItem("nv-ref", code); else code = localStorage.getItem("nv-ref") || ""; } catch (e) {}
   if (code) {
@@ -122,7 +122,7 @@
     var b = f.querySelector("button"); b.disabled = true; m.textContent = "Envoi…";
     appel({ action: "demande", code: code, contact: v("d-contact"), societe: v("d-soc"), email: v("d-email"), telephone: v("d-tel"), besoin: v("d-besoin"), hp: v("d-hp") })
       .then(function(){ f.innerHTML = '<p class="ok"><b>Merci, c\'est bien reçu.</b> On vous rappelle dans la journée ouvrée pour préparer votre exemple.</p>'; })
-      .catch(function(err){ m.textContent = err.message; b.disabled = false; });
+      .catch(function(err){ m.textContent = err.serveur ? err.message : "La demande n'est pas partie. Écrivez à contact@novyance.fr ou appelez le 07 86 52 36 81."; b.disabled = false; });
   });
 })();
 </script>

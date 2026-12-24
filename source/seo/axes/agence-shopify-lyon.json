@@ -1,0 +1,124 @@
+{
+ "url": "/pages/agence-shopify-lyon",
+ "axe": "ecommerce",
+ "lien": "Agence Shopify à Lyon",
+ "title": "Agence Shopify à Lyon, création dès 690 € · Novyance",
+ "description": "Création, reprise et gestion de boutiques Shopify à Lyon. Boutique dès 690 €, puis dès 39 € par mois. Fiches produits, thème, référencement, réglages.",
+ "kick": "Agence Shopify à Lyon",
+ "h1": "Shopify, réglé par quelqu'un qui s'en sert",
+ "lead": "Shopify s'ouvre en une soirée. Le reste demande plus de travail : un thème lisible, des fiches qui répondent aux questions, une livraison bien réglée, des pages que Google trouve. On s'en charge, avec vous ou à votre place.",
+ "pour": "Pour <b>les commerces et les marques</b> qui démarrent sur Shopify, ou dont la boutique est ouverte mais vend peu.",
+ "carte": {
+  "titre": "Le prix",
+  "sous": "Boutique en ligne",
+  "lignes": [
+   [
+    "Boutique adaptée au téléphone",
+    "compris"
+   ],
+   [
+    "Vos premiers produits mis en ligne avec vous",
+    "compris"
+   ],
+   [
+    "Paiement, livraison ou retrait",
+    "compris"
+   ],
+   [
+    "Une heure de prise en main",
+    "compris"
+   ]
+  ],
+  "total": "Création",
+  "prix": "dès 690 €",
+  "suite": "puis dès 39 € par mois",
+  "note": "L'abonnement de la plateforme et les frais de paiement restent à votre charge, on vous les annonce avant. Suivi : engagement de 6 mois, puis un mois de préavis. TVA non applicable, article 293 B du CGI."
+ },
+ "bloc": {
+  "h2": "Ce qu'on règle le plus souvent",
+  "intro": [
+   "Quand une boutique Shopify vend peu, la cause est rarement Shopify. On trouve des photos sombres, des frais de port découverts au dernier moment, des fiches de deux lignes.",
+   "On regarde la boutique comme un client, sur un téléphone, du premier clic jusqu'au paiement. Puis on corrige dans l'ordre d'importance."
+  ],
+  "points": [
+   [
+    "Le thème",
+    "On part d'un thème solide et on l'adapte à votre marque, sans empiler les applications payantes."
+   ],
+   [
+    "Les fiches produits",
+    "À quoi ça sert, pour qui, quelle taille, quel délai. Écrit avec vos mots."
+   ],
+   [
+    "La livraison et le paiement",
+    "Des tarifs clairs, affichés avant le panier."
+   ],
+   [
+    "Les pages de collection",
+    "C'est souvent par elles qu'on arrive de Google. On leur donne un vrai texte."
+   ],
+   [
+    "Les applications",
+    "On garde celles qui servent. Chaque application payante s'ajoute à votre facture du mois."
+   ]
+  ]
+ },
+ "etapes": [
+  [
+   "On ouvre votre boutique ensemble",
+   "20 minutes au téléphone, écran partagé si besoin."
+  ],
+  [
+   "Vous recevez un devis",
+   "Ce qu'on fait, dans quel ordre, à quel prix."
+  ],
+  [
+   "On travaille sur une copie du thème",
+   "Votre boutique reste en ligne pendant ce temps. Les changements sur les produits se font avec votre accord."
+  ],
+  [
+   "Vous validez, puis on publie",
+   "Et on teste une vraie commande."
+  ]
+ ],
+ "oui": [
+  "L'installation ou la reprise du thème",
+  "Les réglages de paiement et de livraison",
+  "Les premiers produits mis en ligne",
+  "Les titres et descriptions pour Google"
+ ],
+ "non": [
+  "L'abonnement Shopify",
+  "Les applications payantes",
+  "Les photos de vos produits",
+  "La rédaction juridique de vos conditions de vente"
+ ],
+ "faq": [
+  [
+   "Combien coûte une boutique Shopify ?",
+   "Chez nous, la création démarre à 690 €, puis dès 39 € par mois de suivi. L'abonnement Shopify et les frais de paiement s'ajoutent. Vous les payez directement à Shopify, ou à votre prestataire de paiement si vous en choisissez un autre. Dans ce cas, Shopify peut ajouter ses propres frais."
+  ],
+  [
+   "Vous reprenez une boutique existante ?",
+   "Oui. Il nous faut un accès à part, que vous créez et que vous pouvez retirer à tout moment. Ne nous envoyez jamais votre mot de passe."
+  ],
+  [
+   "Je pourrai modifier ma boutique seul ?",
+   "Oui. Une heure de prise en main est comprise."
+  ],
+  [
+   "Shopify ou WooCommerce ?",
+   "Shopify demande moins d'entretien et coûte un abonnement. WooCommerce laisse plus de liberté mais il faut payer un hébergement et s'occuper des mises à jour. Pour un petit commerce sans technicien, on conseille le plus souvent Shopify."
+  ],
+  [
+   "Il y a un engagement sur le suivi mensuel ?",
+   "Le suivi mensuel de la boutique a un engagement de six mois à partir de la mise en ligne. Ensuite, vous l'arrêtez quand vous voulez, avec un mois de préavis. La boutique et le nom de domaine vous appartiennent."
+  ]
+ ],
+ "service": "Création et gestion de boutique Shopify",
+ "offre": "690",
+ "zone_ld": {
+  "@type": "City",
+  "name": "Lyon"
+ }
+}

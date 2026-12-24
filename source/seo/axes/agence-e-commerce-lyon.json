@@ -1,0 +1,120 @@
+{
+ "url": "/pages/agence-e-commerce-lyon",
+ "axe": "ecommerce",
+ "lien": "Agence e-commerce à Lyon",
+ "title": "Agence e-commerce à Lyon pour petites marques · Novyance",
+ "description": "Agence e-commerce à Lyon pour les commerces et les petites marques : création de boutique dès 690 €, référencement, gestion chaque mois. Un seul interlocuteur.",
+ "kick": "Agence e-commerce à Lyon",
+ "h1": "Une petite agence pour les boutiques à taille humaine",
+ "lead": "Les grandes agences aiment les grands catalogues. Nous, on travaille avec des commerces, des artisans et des marques qui préparent encore leurs colis eux-mêmes. On crée la boutique, on la fait connaître, on s'en occupe.",
+ "pour": "Pour <b>les commerçants lyonnais</b>, <b>les artisans</b>, <b>les épiceries fines</b>, les caves et les jeunes marques.",
+ "carte": {
+  "titre": "Le prix",
+  "sous": "Gestion e-commerce",
+  "lignes": [
+   [
+    "Création de la boutique, si besoin",
+    "dès 690 €"
+   ],
+   [
+    "Suivi technique",
+    "dès 39 € par mois"
+   ],
+   [
+    "Visibilité et référencement",
+    "dès 99 € par mois"
+   ],
+   [
+    "Gestion complète, chaque mois",
+    "sur devis"
+   ]
+  ],
+  "total": "Votre formule",
+  "prix": "au devis",
+  "suite": "sous 24 h ouvrées",
+  "note": "L'abonnement de la plateforme et les frais de paiement restent à votre charge. Le prix de la gestion dépend du nombre de produits et du travail à faire chaque mois. Il est fixé par écrit avant de commencer. Engagement : 6 mois pour le suivi technique, 3 mois pour le référencement et la gestion, puis un mois de préavis. TVA non applicable, article 293 B du CGI."
+ },
+ "bloc": {
+  "h2": "Ce qu'une boutique lyonnaise peut vendre en ligne",
+  "intro": [
+   "Vous avez déjà des clients qui passent la porte. La boutique en ligne sert d'abord à ceux-là : commander avant de passer, offrir à distance, racheter sans se déplacer.",
+   "Ensuite viennent ceux qui ne vous connaissent pas encore, à Lyon ou ailleurs. C'est le travail du référencement et des mails."
+  ],
+  "points": [
+   [
+    "Le retrait en boutique",
+    "Le client paie en ligne et passe chercher sa commande. Aucun colis à préparer."
+   ],
+   [
+    "Les coffrets et les cadeaux",
+    "Fête des Lumières, Noël, fête des mères : on prépare les offres avant la date."
+   ],
+   [
+    "Les commandes d'entreprises",
+    "Une page pour les comités d'entreprise et les cadeaux clients."
+   ],
+   [
+    "L'envoi en France",
+    "Seulement pour ce qui voyage bien et garde une marge après le port."
+   ]
+  ]
+ },
+ "etapes": [
+  [
+   "On passe vous voir",
+   "À Lyon ou autour, ou par téléphone si c'est plus simple."
+  ],
+  [
+   "On choisit quoi vendre",
+   "Dix produits bien présentés valent mieux que deux cents oubliés."
+  ],
+  [
+   "On ouvre la boutique",
+   "Comptez environ trois semaines après réception de tous les éléments."
+  ],
+  [
+   "On la fait vivre",
+   "Seul, avec une heure de prise en main, ou avec nous chaque mois."
+  ]
+ ],
+ "oui": [
+  "La création ou la reprise de la boutique",
+  "Les fiches produits, écrites avec vous",
+  "Le lien avec votre fiche Google",
+  "La gestion mensuelle, si vous la prenez"
+ ],
+ "non": [
+  "Les photos professionnelles",
+  "La publicité",
+  "La préparation des commandes",
+  "La rédaction juridique de vos conditions de vente"
+ ],
+ "faq": [
+  [
+   "Vous êtes où à Lyon ?",
+   "304 avenue Jean Jaurès, dans le 7e. On se déplace chez vous dans la métropole."
+  ],
+  [
+   "Je n'ai pas de site. Par quoi commencer ?",
+   "Par une boutique simple avec vos meilleurs produits. Si vendre en ligne n'a pas de sens pour vous, on vous proposera un site vitrine à partir de 400 €, puis dès 29 € par mois."
+  ],
+  [
+   "Vous reprenez un site fait par une autre agence ?",
+   "Oui, si vous avez les accès. On commence par regarder ce qui marche déjà."
+  ],
+  [
+   "Quel est le délai ?",
+   "Environ trois semaines pour une boutique neuve, une fois les produits et les prix réunis."
+  ],
+  [
+   "Il y a un engagement sur le suivi mensuel ?",
+   "Le suivi mensuel de la boutique a un engagement de six mois à partir de la mise en ligne. Ensuite, vous l'arrêtez quand vous voulez, avec un mois de préavis. La boutique et le nom de domaine vous appartiennent."
+  ]
+ ],
+ "service": "Agence e-commerce",
+ "offre": "690",
+ "zone_ld": {
+  "@type": "City",
+  "name": "Lyon"
+ }
+}

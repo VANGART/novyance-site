@@ -1,0 +1,121 @@
+{
+ "url": "/pages/trouver-clients-production-video",
+ "axe": "prospection",
+ "lien": "Clients pour société de vidéo",
+ "title": "Production vidéo : trouver des clients · Novyance",
+ "description": "Vidéaste ou société de production : on cherche les marques et agences qui ont un film à faire, on leur montre votre travail. Dès 490 € par mois.",
+ "kick": "Trouver des clients en vidéo",
+ "h1": "Vos films sont bons. Encore faut-il que les marques les voient",
+ "lead": "Entre deux tournages, personne ne prospecte. On cherche pour vous les marques et les agences qui ont un lancement, un salon ou un anniversaire à filmer, et on leur montre le bon extrait de votre travail.",
+ "pour": "Pour <b>les sociétés de production</b>, <b>les studios</b> et <b>les vidéastes</b> qui travaillent avec des entreprises.",
+ "carte": {
+  "titre": "Le prix",
+  "sous": "Prospection vidéo",
+  "lignes": [
+   [
+    "Choix des entreprises à contacter",
+    "compris"
+   ],
+   [
+    "Messages écrits en votre nom, validés par vous",
+    "compris"
+   ],
+   [
+    "Relances et réponses aux intéressés",
+    "compris"
+   ],
+   [
+    "Bilan chaque mois",
+    "compris"
+   ]
+  ],
+  "total": "Au mois",
+  "prix": "dès 490 €",
+  "suite": "par mois, sans commission",
+  "note": "Ou à la commission : mise en route dès 490 €, puis 15 % HT des ventes signées avec les entreprises contactées, pendant 12 mois. TVA non applicable, article 293 B du CGI."
+ },
+ "bloc": {
+  "h2": "Un film se vend avec une idée, pas avec un tarif",
+  "intro": [
+   "Une marque reçoit beaucoup de démos. Elle regarde celle qui lui parle d'un projet précis : son produit, son événement, son équipe.",
+   "On part de ce qu'elle prépare, on choisit dans vos films celui qui s'en approche, et on propose un échange court."
+  ],
+  "points": [
+   [
+    "Les marques qui lancent quelque chose",
+    "Un produit, une boutique, une campagne : il faudra des images."
+   ],
+   [
+    "Les entreprises qui recrutent ou fêtent une date",
+    "Film d'équipe, anniversaire, inauguration."
+   ],
+   [
+    "Les agences",
+    "Elles ont les clients et cherchent des équipes de tournage fiables."
+   ],
+   [
+    "Votre style d'abord",
+    "On n'écrit pas à une entreprise dont l'univers est loin du vôtre."
+   ]
+  ]
+ },
+ "etapes": [
+  [
+   "Votre exemple",
+   "Vous donnez l'adresse de votre site. Sous 24 h, vous recevez une vraie entreprise à contacter et le mail qu'elle recevrait."
+  ],
+  [
+   "Un appel de 20 minutes",
+   "Vos clients, vos marges, votre zone. Si on ne peut pas vous aider, on vous le dit."
+  ],
+  [
+   "La préparation",
+   "Environ deux semaines. Vous validez les messages types et la liste des entreprises à ne pas contacter."
+  ],
+  [
+   "Les premiers contacts",
+   "On vous transmet les marques et les agences qui veulent en parler."
+  ]
+ ],
+ "oui": [
+  "Le choix des entreprises",
+  "Les messages et les relances",
+  "Les réponses aux intéressés",
+  "Un registre daté des entreprises contactées",
+  "Un bilan chaque mois"
+ ],
+ "non": [
+  "Le rendez-vous, le devis et la signature",
+  "La fixation de vos prix",
+  "La facturation de votre client"
+ ],
+ "faq": [
+  [
+   "Il faut une bande démo ?",
+   "Quelques films bien choisis suffisent. On montre celui qui ressemble au projet de l'entreprise contactée."
+  ],
+  [
+   "Vous travaillez avec des indépendants ?",
+   "Oui, si vous travaillez pour des entreprises et si vous avez la place de prendre de nouveaux projets."
+  ],
+  [
+   "Vous faites les devis ?",
+   "Non. Vous échangez avec le client, vous chiffrez et vous signez."
+  ],
+  [
+   "Au mois ou à la commission ?",
+   "Au mois, à partir de 490 €, vous gardez toutes vos ventes et la mise en route est comprise. À la commission, vous payez une mise en route à partir de 490 €, puis 15 % HT des ventes signées avec les entreprises contactées, pendant 12 mois. À partir d'environ 3 300 € HT de ventes par mois, le mensuel revient moins cher."
+  ],
+  [
+   "Vous travaillez pour mon concurrent ?",
+   "Non. On prend un seul client par métier et par zone."
+  ],
+  [
+   "Combien de clients vais-je avoir ?",
+   "Personne ne peut vous donner ce chiffre d'avance. On fixe un volume de contacts, on mesure les réponses et on vous montre les résultats chaque mois."
+  ]
+ ],
+ "service": "Prospection commerciale pour sociétés de production vidéo",
+ "offre": "490",
+ "zone_ld": "FR"
+}

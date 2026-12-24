@@ -1,0 +1,121 @@
+{
+ "url": "/pages/vendre-sur-amazon",
+ "axe": "ecommerce",
+ "lien": "Vendre sur Amazon",
+ "title": "Vendre sur Amazon : gestion de compte vendeur · Novyance",
+ "description": "Vendre vos produits sur Amazon : calcul de marge, fiches, stock et suivi du compte vendeur. On vous dit d'abord si ça vaut le coup.",
+ "kick": "Vendre sur Amazon",
+ "h1": "Amazon, seulement si votre marge le permet",
+ "lead": "Amazon apporte des clients et prend sa part. Avant de vous inscrire, on compte ce qu'il vous reste sur chaque vente. Si le calcul est bon, on ouvre le compte avec vous, on prépare les fiches et on suit les ventes.",
+ "pour": "Pour <b>les marques et les fabricants</b> qui vendent leurs propres produits et veulent essayer Amazon, ou reprendre un compte laissé de côté.",
+ "carte": {
+  "titre": "Le calcul",
+  "sous": "Avant de se lancer",
+  "lignes": [
+   [
+    "Votre prix de vente",
+    "ce que paie le client"
+   ],
+   [
+    "L'abonnement vendeur Amazon",
+    "selon la formule"
+   ],
+   [
+    "La commission d'Amazon",
+    "selon la catégorie"
+   ],
+   [
+    "L'expédition et le stockage",
+    "par vous ou par Amazon"
+   ],
+   [
+    "La publicité et les retours",
+    "à prévoir"
+   ]
+  ],
+  "total": "Notre travail",
+  "prix": "au devis",
+  "suite": "après le calcul de marge",
+  "note": "On fait le calcul avec vos vrais chiffres avant de vous proposer quoi que ce soit. Engagement de 3 mois, puis un mois de préavis. TVA non applicable, article 293 B du CGI."
+ },
+ "bloc": {
+  "h2": "Ce qui compte sur une fiche Amazon",
+  "intro": [
+   "Sur Amazon, votre produit est à côté de dix autres. Le client compare la photo, le prix, les avis et la date de livraison, puis il choisit.",
+   "Aurélien s'occupe déjà de ventes sur Amazon à côté d'une boutique Shopify. On connaît le quotidien : une fiche refusée, un stock qui descend, un titre à corriger."
+  ],
+  "points": [
+   [
+    "La photo principale",
+    "Le produit, net, sur fond blanc, lisible sur un téléphone."
+   ],
+   [
+    "Le titre et les points clés",
+    "Ce que c'est, pour qui, combien il y en a dans la boîte."
+   ],
+   [
+    "Le stock",
+    "Une rupture fait perdre des ventes et de la visibilité. On surveille le niveau."
+   ],
+   [
+    "Les règles",
+    "Certaines catégories demandent des documents. On vérifie avant d'envoyer du stock."
+   ],
+   [
+    "Votre boutique à vous",
+    "Sur Amazon, le client reste celui d'Amazon. On garde donc votre propre site à côté."
+   ]
+  ]
+ },
+ "etapes": [
+  [
+   "On calcule la marge",
+   "Produit par produit. Certains n'ont rien à faire sur Amazon."
+  ],
+  [
+   "On prépare le compte",
+   "À votre nom, avec vos papiers et votre compte bancaire. Vous remplissez ces informations vous-même."
+  ],
+  [
+   "On publie quelques fiches",
+   "Peu de produits au début, bien présentés."
+  ],
+  [
+   "On suit",
+   "Ventes, stock, avis, frais. Et on arrête ce qui ne gagne pas d'argent."
+  ]
+ ],
+ "oui": [
+  "Le calcul de marge",
+  "Les fiches et les textes",
+  "Le suivi du stock et des ventes",
+  "Un bilan lisible"
+ ],
+ "non": [
+  "Les frais d'Amazon",
+  "Le budget de publicité",
+  "Les photos",
+  "L'envoi du stock"
+ ],
+ "faq": [
+  [
+   "Est-ce rentable de vendre sur Amazon ?",
+   "Ça dépend de votre marge, du poids du produit et du nombre de concurrents. On fait le calcul avant de commencer, et la réponse est parfois non."
+  ],
+  [
+   "Il vaut mieux Amazon ou ma propre boutique ?",
+   "Votre boutique vous laisse la relation avec le client. Amazon vous apporte des acheteurs qui ne vous connaissent pas. Beaucoup de marques utilisent les deux."
+  ],
+  [
+   "Je peux laisser Amazon expédier ?",
+   "Oui, vous envoyez du stock dans ses entrepôts. C'est pratique, et il y a des frais à compter."
+  ],
+  [
+   "Vous reprenez un compte existant ?",
+   "Oui, avec un accès utilisateur que vous créez et que vous pouvez retirer."
+  ]
+ ],
+ "service": "Gestion de compte vendeur Amazon",
+ "offre": null,
+ "zone_ld": "FR"
+}

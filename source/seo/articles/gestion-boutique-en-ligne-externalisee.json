@@ -1,0 +1,24 @@
+{
+ "title": "Boutique en ligne : que faut-il faire chaque mois pour qu'elle vende ?",
+ "handle": "gestion-boutique-en-ligne-externalisee",
+ "author": "Aurélien Ruotte",
+ "templateSuffix": "nv",
+ "isPublished": false,
+ "summary": "<p>Une boutique ouverte puis laissée seule ne vend pas. La liste simple de ce qu'elle demande chaque mois, et ce que vous pouvez confier.</p>",
+ "body_html_file": "seo/articles/gestion-boutique-en-ligne-externalisee.html",
+ "metafields": [
+  {
+   "namespace": "global",
+   "key": "title_tag",
+   "type": "single_line_text_field",
+   "value": "Gestion de boutique en ligne : quoi faire chaque mois"
+  },
+  {
+   "namespace": "global",
+   "key": "description_tag",
+   "type": "single_line_text_field",
+   "value": "Fiches produits, offres, mails, mesures : la liste simple de ce qu'une boutique en ligne demande chaque mois, et ce qu'on peut confier à quelqu'un."
+  }
+ ],
+ "publishDate": "2026-12-31T09:00:00+01:00"
+}

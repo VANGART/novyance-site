@@ -1,0 +1,121 @@
+{
+ "url": "/pages/trouver-clients-entreprise-nettoyage",
+ "axe": "prospection",
+ "lien": "Clients pour entreprise de nettoyage",
+ "title": "Entreprise de nettoyage : trouver des contrats · Novyance",
+ "description": "Entreprise de nettoyage : on cherche les bureaux, commerces et syndics de votre zone, on leur écrit, vous faites la visite et le devis. Dès 490 € par mois.",
+ "kick": "Trouver des contrats de nettoyage",
+ "h1": "Des bureaux à nettoyer chaque semaine, pas un chantier de temps en temps",
+ "lead": "Un contrat régulier vaut mieux que dix remises en état. On contacte pour vous les entreprises de votre zone, on répond à celles qui veulent changer ou comparer, et vous allez faire la visite.",
+ "pour": "Pour <b>les entreprises de propreté</b> qui veulent des bureaux, des commerces, des cabinets et des immeubles.",
+ "carte": {
+  "titre": "Le prix",
+  "sous": "Prospection nettoyage",
+  "lignes": [
+   [
+    "Choix des entreprises à contacter",
+    "compris"
+   ],
+   [
+    "Messages écrits en votre nom, validés par vous",
+    "compris"
+   ],
+   [
+    "Relances et réponses aux intéressés",
+    "compris"
+   ],
+   [
+    "Bilan chaque mois",
+    "compris"
+   ]
+  ],
+  "total": "Au mois",
+  "prix": "dès 490 €",
+  "suite": "par mois, sans commission",
+  "note": "Ou à la commission : mise en route dès 490 €, puis 15 % HT des ventes signées avec les entreprises contactées, pendant 12 mois. TVA non applicable, article 293 B du CGI."
+ },
+ "bloc": {
+  "h2": "Pourquoi une entreprise change de prestataire",
+  "intro": [
+   "Rarement pour le prix seul. Elle déménage, elle s'agrandit, son prestataire ne répond plus, ou personne n'a revu le contrat depuis des années.",
+   "On cherche ces moments-là. Le message parle de ses locaux et propose une visite, pas une plaquette."
+  ],
+  "points": [
+   [
+    "Ceux qui emménagent",
+    "De nouveaux bureaux, et personne encore pour les nettoyer."
+   ],
+   [
+    "Ceux qui grandissent",
+    "Plus de monde, plus de surface : l'ancien contrat ne suffit plus."
+   ],
+   [
+    "Ceux qui gèrent des immeubles",
+    "Syndics et gestionnaires, avec plusieurs adresses à la clé."
+   ],
+   [
+    "Des tournées qui se tiennent",
+    "On cherche près de vos sites actuels, pour limiter les trajets de vos équipes."
+   ]
+  ]
+ },
+ "etapes": [
+  [
+   "Votre exemple",
+   "Vous donnez l'adresse de votre site. Sous 24 h, vous recevez une vraie entreprise de votre zone et le mail qu'elle recevrait."
+  ],
+  [
+   "Un appel de 20 minutes",
+   "Vos clients, vos marges, votre zone. Si on ne peut pas vous aider, on vous le dit."
+  ],
+  [
+   "La préparation",
+   "Environ deux semaines. Vous validez les messages types et la liste des entreprises à ne pas contacter."
+  ],
+  [
+   "Les premiers contacts",
+   "On vous transmet les entreprises qui acceptent une visite ou demandent un devis."
+  ]
+ ],
+ "oui": [
+  "Le choix des entreprises",
+  "Les messages et les relances",
+  "Les réponses aux intéressés",
+  "Un registre daté des entreprises contactées",
+  "Un bilan chaque mois"
+ ],
+ "non": [
+  "Le rendez-vous, le devis et la signature",
+  "La fixation de vos prix",
+  "La facturation de votre client"
+ ],
+ "faq": [
+  [
+   "Et si l'entreprise a déjà un prestataire ?",
+   "C'est le cas de beaucoup. On propose alors une visite et un second devis, pour le jour où le contrat se renégocie."
+  ],
+  [
+   "Que devient le personnel déjà sur place ?",
+   "La convention collective de la propreté prévoit une garantie d'emploi pour les salariés affectés au marché, sous conditions. Vérifiez ce point avant de chiffrer."
+  ],
+  [
+   "Vous cherchez aussi des particuliers ?",
+   "Non. On écrit seulement à des professionnels."
+  ],
+  [
+   "Au mois ou à la commission ?",
+   "Au mois, à partir de 490 €, vous gardez toutes vos ventes et la mise en route est comprise. À la commission, vous payez une mise en route à partir de 490 €, puis 15 % HT des ventes signées avec les entreprises contactées, pendant 12 mois. À partir d'environ 3 300 € HT de ventes par mois, le mensuel revient moins cher."
+  ],
+  [
+   "Vous travaillez pour mon concurrent ?",
+   "Non. On prend un seul client par métier et par zone."
+  ],
+  [
+   "Combien de clients vais-je avoir ?",
+   "Personne ne peut vous donner ce chiffre d'avance. On fixe un volume de contacts, on mesure les réponses et on vous montre les résultats chaque mois."
+  ]
+ ],
+ "service": "Prospection commerciale pour entreprises de nettoyage",
+ "offre": "490",
+ "zone_ld": "FR"
+}

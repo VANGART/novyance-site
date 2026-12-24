@@ -1,0 +1,116 @@
+{
+ "url": "/pages/trouver-des-revendeurs",
+ "axe": "prospection",
+ "lien": "Trouver des revendeurs",
+ "title": "Trouver des revendeurs pour votre marque · Novyance",
+ "description": "Vous fabriquez un bon produit et cherchez des boutiques pour le vendre ? On trouve les revendeurs, on leur écrit, vous recevez les demandes de tarif.",
+ "kick": "Trouver des revendeurs",
+ "h1": "Votre produit mérite plus de vitrines",
+ "lead": "Épiceries fines, concept stores, instituts, fleuristes, boutiques de musée : des commerces vendent déjà des produits proches des vôtres. On les trouve, on leur présente votre marque, et on vous passe ceux qui demandent vos tarifs.",
+ "pour": "Pour <b>les marques de thé, de café et d'épicerie</b>, <b>les cosmétiques</b>, <b>les bougies</b>, <b>la vaisselle</b> et tous les fabricants qui vendent en boutique.",
+ "carte": {
+  "titre": "Le prix",
+  "sous": "Recherche de revendeurs",
+  "lignes": [
+   [
+    "Choix des boutiques qui vous vont",
+    "compris"
+   ],
+   [
+    "Messages à votre nom, validés par vous",
+    "compris"
+   ],
+   [
+    "Relances et réponses",
+    "compris"
+   ],
+   [
+    "Bilan chaque mois",
+    "compris"
+   ]
+  ],
+  "total": "Au mois",
+  "prix": "dès 490 €",
+  "suite": "par mois, sans commission",
+  "note": "Ou à la commission : mise en route dès 490 €, puis 15 % HT des commandes passées par les boutiques contactées, pendant 12 mois. TVA non applicable, article 293 B du CGI."
+ },
+ "bloc": {
+  "h2": "Comment on choisit une boutique",
+  "intro": [
+   "Une bonne boutique pour vous vend déjà des produits du même univers, au même niveau de prix, à une clientèle qui vous ressemble. Elle n'est pas trop près d'un de vos revendeurs actuels.",
+   "On vérifie ces points un par un, sur le site de la boutique. Vous relisez la première liste avant l'envoi."
+  ],
+  "points": [
+   [
+    "Vos points de vente actuels sont protégés",
+    "Vous donnez la liste, on n'écrit ni à eux ni à leurs voisins directs."
+   ],
+   [
+    "Un message court",
+    "Votre produit, pourquoi il irait dans cette boutique, et la question : voulez-vous les tarifs ?"
+   ],
+   [
+    "Vos conditions, telles que vous les fixez",
+    "Prix de gros, minimum de commande, délais, échantillons."
+   ],
+   [
+    "Les boutiques intéressées, tout de suite",
+    "On vous transmet le contact, vous envoyez le tarif et vous prenez la commande."
+   ]
+  ]
+ },
+ "etapes": [
+  [
+   "Trois boutiques pour voir",
+   "Donnez l'adresse de votre site : on vous montre des boutiques qui pourraient vous vendre."
+  ],
+  [
+   "Vos conditions",
+   "Prix de gros, minimum, livraison. Si votre marge ne tient pas en boutique, on vous le dit."
+  ],
+  [
+   "La liste et les messages",
+   "Vous validez les deux avant le premier envoi."
+  ],
+  [
+   "Les demandes de tarif",
+   "Elles vous arrivent au fur et à mesure, avec un bilan chaque mois."
+  ]
+ ],
+ "oui": [
+  "La recherche des boutiques",
+  "Les messages et les relances",
+  "La transmission des demandes",
+  "Le registre des boutiques contactées"
+ ],
+ "non": [
+  "Vos échantillons et leur envoi",
+  "La préparation des commandes",
+  "Vos conditions de vente"
+ ],
+ "faq": [
+  [
+   "Je suis déjà sur une place de marché de gros. À quoi ça sert ?",
+   "Sur une place de marché, la boutique doit vous trouver parmi beaucoup d'autres. Ici, on va vers elle avec un message sur votre marque. Les deux peuvent marcher ensemble."
+  ],
+  [
+   "Combien de boutiques vont commander ?",
+   "Personne ne peut le dire d'avance. On fixe un volume de contacts, on mesure les réponses et on vous montre tout chaque mois."
+  ],
+  [
+   "Que faut-il avoir prêt ?",
+   "Un tarif de gros, un minimum de commande, de bonnes photos et du stock."
+  ],
+  [
+   "Et la vente en ligne ?",
+   "C'est notre deuxième métier : on peut aussi créer et gérer votre boutique en ligne."
+  ],
+  [
+   "A-t-on le droit d'écrire à ces entreprises ?",
+   "Oui, entre professionnels, quand le sujet concerne leur métier. Chaque message dit qui écrit et permet de refuser la suite."
+  ]
+ ],
+ "service": "Recherche de revendeurs et de points de vente",
+ "offre": "490",
+ "zone_ld": "FR"
+}
