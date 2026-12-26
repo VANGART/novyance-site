@@ -129,7 +129,7 @@ PIED = [("/pages/prospection-automatisee", "Agence de prospection B2B"), ("/page
         ("/pages/gestion-e-commerce", "Gestion e-commerce"), ("/pages/agence-e-commerce-lyon", "Agence e-commerce à Lyon"),
         ("/pages/agence-shopify-lyon", "Agence Shopify à Lyon"), ("/pages/creation-site-e-commerce", "Création de site e-commerce"),
         ("/pages/referencement-shopify", "Référencement Shopify"), ("/pages/vendre-sur-amazon", "Vendre sur Amazon"),
-        ("/pages/a-propos", "Qui est Novyance")]
+        ("/pages/a-propos", "Qui est Novyance"), ("/pages/logiciel-traiteur", "Logiciel pour traiteur")]
 
 
 def deux_axes(t):
@@ -352,7 +352,7 @@ def pages_axes(sortie):
     ordre = [u for u, _ in PIED]
     donnees = sorted((json.loads(f.read_text(encoding="utf-8")) for f in (RACINE / "seo/axes").glob("*.json")), key=lambda d: ordre.index(d["url"]))
     e = html.escape
-    tetes = {"prospection": ("Prospection", "/pages/prospection-automatisee"), "ecommerce": ("E-commerce", "/pages/gestion-e-commerce")}
+    tetes = {"prospection": ("Prospection", "/pages/prospection-automatisee"), "ecommerce": ("E-commerce", "/pages/gestion-e-commerce"), "outils": ("Outils sur mesure", "/pages/outils-metier")}
     urls = []
     for d in donnees:
         url, c, b = d["url"], d["carte"], d["bloc"]
@@ -376,9 +376,10 @@ def pages_axes(sortie):
         def liste(debut, fin):
             return "".join('<li><a href="%s">%s</a></li>' % (u, e(l)) for u, l in PIED[debut:fin] if u != url)
         voisins = ('<section class="voisins"><div class="wrap"><h2>À voir aussi<span class="dot">.</span></h2><div class="voisins-g"><div><h3>Trouver des clients</h3><ul>%s</ul></div><div><h3>Vendre en ligne</h3><ul>%s<li><a href="/pages/boutique-en-ligne-commercant">Boutique en ligne pour commerçant</a></li></ul></div>'
-                   '<div><h3>Et aussi</h3><ul><li><a href="/pages/site-internet">Sites internet</a></li><li><a href="/pages/outils-metier">Outils sur mesure</a></li><li><a href="/pages/automatisation-ia-entreprise">Automatisation et IA</a></li><li><a href="/blogs/blog">Blog</a></li></ul></div></div></div></section>'
-                   % (liste(0, 7), liste(7, 13)))
-        main = top + bloc + etapes + perim + faq + voisins
+                   '<div><h3>Et aussi</h3><ul><li><a href="/pages/site-internet">Sites internet</a></li><li><a href="/pages/outils-metier">Outils sur mesure</a></li>%s<li><a href="/pages/automatisation-ia-entreprise">Automatisation et IA</a></li><li><a href="/blogs/blog">Blog</a></li></ul></div></div></div></section>'
+                   % (liste(0, 7), liste(7, 13), liste(14, 15)))
+        demo = lire(d["demo"]) if d.get("demo") else ""
+        main = top + demo + bloc + etapes + perim + faq + voisins
         t = re.sub(r'<section class="top">.*(?=<section class="end")', lambda m: main + "\n  ", t, count=1, flags=re.S)
         t = re.sub(r'<h2>Votre devis, demain.*?</p>', lambda m: '<h2>Parlons-en<span class="dot">.</span></h2><p class="lead">Dites-nous en deux lignes ce que vous vendez et ce qui vous manque. Aurélien vous répond sous 24 h ouvrées.</p>', t, count=1, flags=re.S)
         t = t.replace("Recevoir mon devis sous 24 h", "Envoyer ma demande").replace('class="g">Devis sous 24 h', 'class="g">Écrire').replace("Votre devis arrive sous 24 h, par mail.", "Aurélien vous répond sous 24 h ouvrées.")
@@ -398,11 +399,37 @@ def pages_axes(sortie):
         ld = [service, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in d["faq"]]},
               {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i, "name": n, "item": SITE + u} for i, (n, u) in enumerate(chemin, 1)]}]
         t = re.sub(r'<script type="application/ld\+json">.*?</script>', lambda m: "\n".join('<script type="application/ld+json">%s</script>' % json.dumps(o, ensure_ascii=False) for o in ld), t, count=1, flags=re.S)
-        t = t.replace("</style>", CSS_SITES + CSS_AXES + "</style>", 1)
+        t = t.replace("</style>", CSS_SITES + CSS_AXES + (CSS_DEMO if demo else "") + "</style>", 1)
         t = t.replace("</body>", '<script src="/assets/nv-contact.js" defer></script>\n</body>', 1)
         ecrire(sortie, url, t)
         urls.append(url)
     return urls
+
+
+CSS_DEMO = """
+.essai{padding:clamp(56px,8vw,104px) 0 0}
+.essai .lead{margin-top:18px}
+.fiche{margin-top:32px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:clamp(20px,3vw,36px)}
+.fiche-h{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.fiche-h b{display:block;font:700 22px/1.25 var(--f-display);color:var(--ink2)}
+.fiche-h span{color:var(--muted);font-size:15px}
+.couv{display:flex;align-items:center;gap:16px}
+.couv p{margin:0;text-align:center;min-width:96px}
+.couv output{display:block;font:700 48px/1 var(--f-display);color:var(--ink2);font-variant-numeric:tabular-nums}
+.couv button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--ink2);background:none;color:var(--ink2);font-size:24px;line-height:1;cursor:pointer}
+.couv button:hover{background:var(--ink2);color:#fff}
+.fiche input{width:100%;margin:26px 0 30px;accent-color:var(--accent-d);height:28px}
+.fiche-g{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,48px)}
+.fiche h3{font-size:17px;margin-bottom:8px}
+.fiche dl{display:grid;grid-template-columns:1fr auto;margin:0;border-top:2px solid var(--ink2)}
+.fiche dt,.fiche dd{margin:0;padding:11px 0;border-bottom:1px solid var(--line)}
+.fiche dt{color:var(--muted)}
+.fiche dd{text-align:right;font-weight:600;color:var(--ink2);font-variant-numeric:tabular-nums}
+.fiche dd.bouge{color:var(--accent-d)}
+.fiche-e{margin:24px 0 0;font-weight:600;color:var(--ink2)}
+.essai .fictif{margin-top:14px;font-size:14px;color:var(--muted)}
+@media (max-width:860px){.fiche-g{grid-template-columns:1fr}}
+"""
 
 
 CSS_AXES = """
@@ -515,6 +542,7 @@ LLMS = """# Novyance
 - [Boutique en ligne pour commerçant](https://novyance.fr/pages/boutique-en-ligne-commercant)
 - [Création de site internet à Lyon](https://novyance.fr/pages/creation-site-internet-lyon)
 - [Site internet pour artisan du bâtiment](https://novyance.fr/pages/site-internet-artisan)
+- [Logiciel pour traiteur sur mesure](https://novyance.fr/pages/logiciel-traiteur)
 - [Automatisation et IA en entreprise](https://novyance.fr/pages/automatisation-ia-entreprise)
 - [Devenir apporteur d'affaires](https://novyance.fr/pages/apporteurs-affaires)
 - [Qui est derrière Novyance](https://novyance.fr/pages/a-propos)

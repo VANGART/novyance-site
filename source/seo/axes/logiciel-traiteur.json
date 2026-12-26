@@ -1,0 +1,72 @@
+{
+ "url": "/pages/logiciel-traiteur",
+ "axe": "outils",
+ "lien": "Logiciel pour traiteur",
+ "title": "Logiciel traiteur sur mesure : devis et quantités · Novyance",
+ "description": "Un logiciel traiteur construit sur vos recettes : devis, quantités, achats, équipe et acomptes sur une seule fiche. Dès 590 €, puis 89 € par mois.",
+ "kick": "Logiciel pour traiteur",
+ "h1": "80 couverts, puis 95. Tout suit",
+ "lead": "Le client rappelle trois jours avant : quinze invités de plus. Vous changez un chiffre, et le devis, les quantités, les achats et l'équipe se mettent à jour. On construit ce logiciel autour de vos recettes et de votre façon de travailler.",
+ "pour": "Pour <b>les traiteurs de 2 à 15 personnes</b> qui jonglent entre Excel, le carnet et le téléphone.",
+ "carte": {
+  "titre": "Le prix",
+  "sous": "Pour toute l'entreprise",
+  "lignes": [
+   ["Vos recettes et vos portions reprises", "compris"],
+   ["Formation de l'équipe", "compris"],
+   ["Hébergement et sauvegardes", "compris"],
+   ["Mise en place", "dès 590 €"]
+  ],
+  "total": "Puis chaque mois",
+  "prix": "dès 89 €",
+  "suite": "par entreprise, pas par personne",
+  "note": "Prix de départ jusqu'à 5 personnes, au devis au-delà. L'abonnement démarre quand l'outil est ouvert. 3 mois, puis un mois de préavis. TVA non applicable, article 293 B du CGI."
+ },
+ "demo": "seo/demos/traiteur.html",
+ "bloc": {
+  "h2": "Une seule fiche par événement",
+  "intro": [
+   "Un traiteur ne vend pas un plat, il vend un événement. Et un événement bouge jusqu'à la veille.",
+   "Les erreurs viennent souvent de la recopie : le devis dans un fichier, les achats sur une feuille, les allergies dans un message. Ici, tout le monde lit la même fiche."
+  ],
+  "points": [
+   ["Le devis", "Vos menus, vos prix, vos options. Une fois signé, il devient la fiche de l'événement, sans rien ressaisir."],
+   ["Les quantités et les achats", "Le nombre de couverts change, les quantités et la liste de courses se recalculent."],
+   ["Les allergies et les régimes", "Notés une fois, visibles sur la fiche de la cuisine."],
+   ["L'équipe et les extras", "Qui prépare, qui livre, qui sert, à quelle heure. Lisible sur téléphone."],
+   ["Les acomptes et les soldes", "Qui a payé, qui doit encore quoi, et pour quand."],
+   ["Le matériel", "Ce qui part, ce qui revient, ce qui manque."]
+  ]
+ },
+ "etapes": [
+  ["On regarde un vrai événement", "Trente minutes au téléphone, offertes. Vous nous racontez comment vous en préparez un, du premier appel au retour du matériel."],
+  ["Vous recevez un devis ferme", "On écrit ce que l'outil fera, son prix et son délai. Vous choisissez les fonctions utiles."],
+  ["On construit la première version", "La fiche événement et le calcul des quantités d'abord, en une à deux semaines, avec vos recettes les plus vendues."],
+  ["On ajuste avec votre équipe", "Vous l'essayez sur de vrais événements. On corrige ce qui gêne, puis on ajoute la suite."]
+ ],
+ "oui": [
+  "La reprise de vos recettes les plus vendues",
+  "La construction de l'outil",
+  "La formation de l'équipe",
+  "L'hébergement et les sauvegardes",
+  "Les corrections"
+ ],
+ "non": [
+  "La comptabilité et la caisse",
+  "La facturation électronique",
+  "Le contrôle des allergènes de vos recettes",
+  "Les nouvelles fonctions, au devis"
+ ],
+ "faq": [
+  ["Combien coûte un logiciel traiteur sur mesure ?", "À partir de 590 € pour la mise en place, puis à partir de 89 € par mois, jusqu'à 5 personnes. Au-delà, le prix est fixé au devis. C'est un prix par entreprise : vos extras ne font pas monter la facture."],
+  ["Pourquoi ne pas prendre un logiciel traiteur du marché ?", "Si l'un d'eux colle à votre façon de travailler, prenez-le, et on vous le dira. Le sur mesure est utile quand vous payez des modules que vous n'ouvrez pas, ou quand vous gardez un fichier Excel à côté parce que le logiciel ne suit pas."],
+  ["Est-ce un ERP pour traiteur ?", "Non, c'est plus léger. Un ERP couvre toute l'entreprise, de la comptabilité au stock. Nous construisons seulement ce qui vous sert pour préparer et suivre vos événements."],
+  ["Peut-on reprendre mes fichiers Excel ?", "Oui. On reprend vos recettes les plus vendues et vos événements à venir. Les anciens peuvent rester dans vos fichiers."],
+  ["Est-ce que ça marche sur téléphone ?", "Oui. L'outil s'ouvre dans le navigateur, sur téléphone, tablette ou ordinateur. Il faut une connexion internet. Avant de partir sur un lieu mal couvert, vous pouvez imprimer la fiche."],
+  ["Et la facture ?", "L'outil suit vos devis, vos acomptes et vos soldes. La facture officielle reste dans votre logiciel de facturation ou chez votre comptable. On regarde avec vous si les deux peuvent être reliés."],
+  ["Et si j'arrête ?", "Après les 3 premiers mois, vous arrêtez quand vous voulez avec un mois de préavis. Vous récupérez vos recettes, vos clients et vos événements dans un fichier lisible par Excel."]
+ ],
+ "service": "Logiciel de gestion sur mesure pour traiteur",
+ "offre": "590",
+ "zone_ld": "FR"
+}

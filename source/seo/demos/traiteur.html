@@ -1,0 +1,15 @@
+<section class="essai" id="essai"><div class="wrap"><h2>Essayez : changez les couverts<span class="dot">.</span></h2>
+<p class="lead">Le client avait signé pour 80 personnes. Faites bouger le nombre et regardez la fiche.</p>
+<div class="fiche"><div class="fiche-h"><div><b>Mariage, samedi 12 juin</b><span>Dîner assis · 3 allergies aux fruits à coque</span></div>
+<div class="couv"><button type="button" data-pas="-5" aria-label="5 couverts de moins">−</button><p><output id="tr-n" for="tr-r">80</output><span>couverts</span></p><button type="button" data-pas="5" aria-label="5 couverts de plus">+</button></div></div>
+<input id="tr-r" type="range" min="40" max="160" step="5" value="80" aria-label="Nombre de couverts">
+<div class="fiche-g"><div><h3>À acheter</h3><dl><dt>Pièces cocktail</dt><dd data-k="pieces">640</dd><dt>Filet de volaille</dt><dd data-k="volaille">14,4 kg</dd><dt>Gratin dauphinois</dt><dd data-k="gratin">16 kg</dd><dt>Fromage</dt><dd data-k="fromage">4 kg</dd></dl></div>
+<div><h3>Pour le service</h3><dl><dt>Serveurs</dt><dd data-k="serveurs">4</dd><dt>Tables de 8</dt><dd data-k="tables">10</dd><dt>Assiettes</dt><dd data-k="assiettes">320</dd><dt>Verres</dt><dd data-k="verres">240</dd></dl></div>
+<div><h3>L'argent</h3><dl><dt>Total du devis</dt><dd data-k="total">4 960 €</dd><dt>Acompte reçu</dt><dd>1 488 €</dd><dt>Reste à payer</dt><dd data-k="solde">3 472 €</dd></dl></div></div>
+<p class="fiche-e" id="tr-e" aria-live="polite">Fiche conforme au devis signé.</p></div>
+<p class="fictif">Exemple fictif, avec des portions et des prix inventés. Chez vous, ce sont vos recettes et vos tarifs.</p></div></section>
+<script>(function(){var r=document.getElementById('tr-r'),q=function(k){return document.querySelector('.fiche [data-k="'+k+'"]')},f=function(x){return x.toLocaleString('fr-FR',{maximumFractionDigits:1})};
+function maj(){var n=+r.value,t=n*62,v={pieces:f(n*8),volaille:f(n*.18)+' kg',gratin:f(n*.2)+' kg',fromage:f(n*.05)+' kg',serveurs:Math.ceil(n/20),tables:Math.ceil(n/8),assiettes:f(n*4),verres:f(n*3),total:f(t)+' €',solde:f(t-1488)+' €'};
+document.getElementById('tr-n').textContent=n;for(var k in v){var c=q(k);c.textContent=v[k];c.classList.toggle('bouge',n!==80)}
+var d=n-80;document.getElementById('tr-e').textContent=d?(d>0?d+' couverts de plus':-d+' couverts de moins')+' que le devis signé : avenant à envoyer au client.':'Fiche conforme au devis signé.'}
+r.addEventListener('input',maj);document.querySelectorAll('.couv button').forEach(function(b){b.addEventListener('click',function(){r.value=+r.value+ +b.dataset.pas;maj()})})})()</script>
