@@ -1,0 +1,208 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#F3F6FA">
+
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/nv-favicon-48.png">
+<link rel="apple-touch-icon" href="/assets/nv-apple-touch.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F6FA;--bg2:#E9EEF5;--white:#FFF;--ink:#482719;--muted:rgba(72,39,25,.7);--soft:rgba(72,39,25,.6);--hair:rgba(72,39,25,.12);--hair-2:rgba(72,39,25,.07);--orange:#FF681F;--rose:#FF9EBC;--rose-s:#FFE6EE;--jaune-s:#FFF2D0;--bleu-s:#DFE7FF;--t:'Space Grotesk','DM Sans',system-ui,sans-serif;--b:'DM Sans',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;--e:cubic-bezier(.22,.61,.36,1);}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;color-scheme:only light;}
+body{background:var(--bg);color:var(--ink);font-family:var(--b);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+a{color:inherit;}
+b,strong{font-weight:600;}
+h1,h2,h3{font-family:var(--t);font-weight:700;letter-spacing:-.02em;line-height:1.12;}
+.wrap{max-width:760px;margin:0 auto;padding:0 28px;}
+.wide{max-width:1180px;}
+.dot{color:var(--orange);}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;padding:13px 22px;border-radius:100px;background:var(--orange);color:var(--ink);border:0;cursor:pointer;text-decoration:none;transition:background .3s,box-shadow .35s;}
+.btn:hover{background:#FF7A3A;box-shadow:0 12px 28px -14px rgba(255,104,31,.7);}
+header{position:sticky;top:0;z-index:50;background:rgba(243,246,250,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--hair-2);}
+header .wrap{max-width:1180px;display:flex;justify-content:space-between;align-items:center;height:62px;}
+.brand{font-family:var(--t);font-weight:700;font-size:20px;letter-spacing:-.03em;text-decoration:none;}
+header .rt{display:flex;gap:18px;align-items:center;font-size:13.5px;font-weight:500;}
+header .rt a{color:var(--muted);text-decoration:none;}
+header .rt a:hover{color:var(--ink);}
+header .rt a.btn{color:var(--ink);padding:9px 16px;font-size:13px;}
+.bc{font-size:12.5px;color:var(--soft);padding:22px 0 0;}
+.bc a{color:var(--soft);text-decoration:none;}
+.bc a:hover{color:var(--orange);}
+.hd{padding:16px 0 26px;}
+.hd h1{font-size:clamp(28px,4.2vw,44px);margin-bottom:14px;}
+.lead{font-size:18px;color:var(--muted);}
+.meta{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--soft);margin-top:14px;}
+.meta span+span::before{content:'·';margin-right:14px;}
+.cover{margin:6px 0 10px;border-radius:20px;overflow:hidden;background:var(--bg2);}
+.cover img{display:block;width:100%;height:auto;}
+.rte{padding:22px 0 10px;font-size:17px;}
+.rte h2{font-size:clamp(22px,2.5vw,27px);margin:38px 0 12px;}
+.rte h3{font-size:18px;margin:26px 0 8px;}
+.rte p{margin-bottom:16px;color:rgba(72,39,25,.82);}
+.rte p strong,.rte li strong{color:var(--ink);}
+.rte ul,.rte ol{margin:0 0 18px;padding-left:0;list-style:none;}
+.rte li{position:relative;padding-left:18px;margin-bottom:9px;color:rgba(72,39,25,.82);}
+.rte li::before{content:'';position:absolute;left:0;top:11px;width:6px;height:6px;border-radius:50%;background:var(--orange);}
+.rte a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--orange);}
+.rte img{max-width:100%;height:auto;border-radius:16px;margin:10px 0;}
+.rte table{width:100%;border-collapse:collapse;margin:8px 0 22px;font-size:15px;display:block;overflow-x:auto;}
+.rte th,.rte td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--hair);}
+.rte th{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600;}
+.rte tr:first-child td{font-weight:600;color:var(--ink);}
+.rte blockquote{background:var(--rose-s);border-radius:16px;padding:20px 22px;margin:22px 0;font-size:16px;}
+.rte blockquote p:last-child{margin-bottom:0;}
+.aut{display:flex;gap:14px;align-items:center;background:var(--white);border:1px solid var(--hair-2);border-radius:18px;padding:18px 20px;margin:30px 0 10px;}
+.aut .mono{width:46px;height:46px;border-radius:14px;background:var(--rose);display:grid;place-items:center;font-family:var(--t);font-weight:700;font-size:22px;flex:none;}
+.aut .mono i{color:var(--orange);font-style:normal;}
+.aut p{font-size:14px;color:var(--muted);}
+.aut b{color:var(--ink);}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.post{background:var(--white);border:1px solid var(--hair-2);border-radius:18px;padding:22px;text-decoration:none;display:flex;flex-direction:column;gap:10px;transition:transform .35s var(--e),box-shadow .35s var(--e);}
+.post:hover{transform:translateY(-3px);box-shadow:0 22px 40px -28px rgba(72,39,25,.35);}
+.post small{font-size:12px;color:var(--soft);letter-spacing:.04em;}
+.post b{font-family:var(--t);font-size:18px;line-height:1.25;}
+.post span{font-size:14px;color:var(--muted);flex:1;}
+.post em{font-style:normal;font-size:13px;font-weight:600;color:#C94A0E;}
+.pag{display:flex;justify-content:center;gap:10px;margin:30px 0;font-size:14px;}
+.pag a,.pag span{padding:8px 14px;border-radius:100px;background:var(--white);text-decoration:none;}
+.more{padding:40px 0 10px;}
+.more h2{font-size:clamp(20px,2.4vw,26px);margin-bottom:16px;}
+.ct{background:var(--bg2);margin-top:44px;padding:48px 0 52px;}
+.ct h2{font-size:clamp(22px,2.6vw,30px);margin-bottom:10px;}
+.ct p{color:var(--muted);margin-bottom:20px;}
+footer{background:var(--bg2);padding:30px 0;border-top:1px solid var(--hair);}
+footer .wrap{max-width:1180px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:var(--muted);}
+footer a{color:var(--muted);text-decoration:none;}
+footer a:hover{color:var(--orange);}
+footer .lk{display:flex;gap:18px;flex-wrap:wrap;}
+@media (max-width:860px){.posts{grid-template-columns:1fr 1fr;}}
+@media (max-width:620px){.wrap{padding:0 20px;}.posts{grid-template-columns:1fr;}header .rt a:not(.btn){display:none;}.rte{font-size:16px;}footer .lk a{padding:6px 0;}}
+</style>
+
+<title>Trouver des revendeurs pour sa marque · Novyance</title>
+<meta name="description" content="Prix de gros, choix des boutiques, premier message, conditions de vente : ce qu&#x27;il faut préparer pour trouver des revendeurs, dans l&#x27;ordre.">
+<meta property="og:title" content="Trouver des revendeurs pour sa marque">
+<meta property="og:description" content="Prix de gros, choix des boutiques, premier message, conditions de vente : ce qu&#x27;il faut préparer pour trouver des revendeurs, dans l&#x27;ordre.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://novyance.fr/blogs/blog/trouver-des-revendeurs-pour-sa-marque">
+<meta property="og:image" content="https://novyance.fr/assets/nv-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://novyance.fr/blogs/blog/trouver-des-revendeurs-pour-sa-marque">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"Trouver des revendeurs pour sa marque : par où commencer","description":"Prix de gros, choix des boutiques, premier message, conditions de vente : ce qu'il faut préparer pour trouver des revendeurs, dans l'ordre.","datePublished":"2026-12-26T09:05:00+01:00","dateModified":"2026-12-26T09:05:00+01:00","image":"https://novyance.fr/assets/nv-og.png","mainEntityOfPage":"https://novyance.fr/blogs/blog/trouver-des-revendeurs-pour-sa-marque","author":{"@type":"Person","name":"Aurélien Ruotte","url":"https://novyance.fr/pages/a-propos"},"publisher":{"@type":"Organization","name":"Novyance","url":"https://novyance.fr/","logo":{"@type":"ImageObject","url":"https://novyance.fr/assets/nv-apple-touch.png"}}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://novyance.fr/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://novyance.fr/blogs/blog"},{"@type":"ListItem","position":3,"name":"Trouver des revendeurs pour sa marque : par où commencer","item":"https://novyance.fr/blogs/blog/trouver-des-revendeurs-pour-sa-marque"}]}
+</script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Faut-il passer par une place de marché de gros ?", "acceptedAnswer": {"@type": "Answer", "text": "Elle vous donne de la visibilité et prend une commission. Comparez cette commission à votre marge avant de vous inscrire. Vous pouvez faire les deux : être présent sur la place de marché et écrire aux boutiques qui vous plaisent."}}, {"@type": "Question", "name": "Le dépôt-vente, bonne idée ?", "acceptedAnswer": {"@type": "Answer", "text": "Pour un premier essai, parfois. Mais votre stock dort chez quelqu'un d'autre et vous n'êtes payé qu'à la vente. Fixez une durée courte, par écrit."}}, {"@type": "Question", "name": "Faut-il promettre l'exclusivité ?", "acceptedAnswer": {"@type": "Answer", "text": "Sur une rue ou un quartier, cela se discute. Pour une ville entière, attendez de voir les commandes."}}, {"@type": "Question", "name": "Que faire si la boutique répond « pas maintenant » ?", "acceptedAnswer": {"@type": "Answer", "text": "Demandez quand elle prépare sa prochaine saison, notez la date et revenez à ce moment-là. Si vous préférez confier la recherche, voir la page trouver des revendeurs . Et si votre boutique en ligne a besoin d'un coup de main en parallèle, voir la gestion e-commerce ."}}]}</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="/" class="brand">novyance<span class="dot">.</span></a>
+    <div class="rt">
+      <a href="/pages/prospection-automatisee">Prospection</a>
+      <a href="/pages/gestion-e-commerce">E-commerce</a>
+      <a href="/pages/outils-metier">Outils</a>
+      <a href="/pages/site-internet">Sites</a>
+      <a href="/pages/automatisation-ia-entreprise">Automatisation et IA</a>
+      <a href="/pages/apporteurs-affaires">Apporteurs d'affaires</a>
+      <a href="/blogs/blog">Blog</a>
+      <a href="/#appel" class="btn">Parlons-en</a>
+      
+<button class="nvb" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nvm"><i></i><i></i><i></i></button>
+<nav class="nvm" id="nvm" aria-label="Menu">
+  <a href="/">Accueil</a>
+  <a href="/pages/prospection-automatisee">Prospection<small>On cherche vos clients professionnels</small></a>
+  <a href="/pages/gestion-e-commerce">E-commerce<small>On crée et on gère votre boutique en ligne</small></a>
+  <a href="/pages/site-internet">Sites internet<small>À partir de 400 €, en ligne en 10 jours ouvrés</small></a>
+  <a href="/pages/outils-metier">Outils sur mesure<small>À partir de 590 €, puis 89 € par mois</small></a>
+  <a href="/pages/automatisation-ia-entreprise">Automatisation et IA<small>Ce qui se répète, on l'automatise</small></a>
+  <a href="/blogs/blog">Blog</a>
+  <div class="nvm-ct">
+    <a href="tel:+33786523681" class="nvm-tel">07 86 52 36 81</a>
+    <a href="/#appel" class="nvm-go">Parlons-en</a>
+  </div>
+</nav>
+<style>
+  .nvb{display:none;width:44px;height:44px;flex:0 0 44px;border-radius:14px;border:1px solid rgba(72,39,25,.14);background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;padding:0;margin-left:8px;}
+  .nvb i{display:block;width:18px;height:2px;border-radius:2px;background:#482719;transition:transform .25s,opacity .25s;}
+  .nvb[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg);}
+  .nvb[aria-expanded="true"] i:nth-child(2){opacity:0;}
+  .nvb[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+  .nvm{display:none;}
+  @media (max-width:860px){
+    .nvb{display:inline-flex;}
+    .nvm.open{display:block;position:fixed;top:68px;left:12px;right:12px;z-index:80;background:#fff;border:1px solid rgba(72,39,25,.08);border-radius:20px;box-shadow:0 30px 60px -30px rgba(72,39,25,.45);padding:8px;max-height:calc(100vh - 84px);max-height:calc(100dvh - 84px);overflow:auto;animation:nvm-in .2s ease both;}
+    .nvm a{display:block !important;padding:13px 16px !important;border-radius:12px;text-decoration:none;color:#482719 !important;font-weight:600;font-size:16px !important;line-height:1.3;}
+    .nvm a:active,.nvm a:hover{background:#F3F6FA;}
+    .nvm a small{display:block;font-weight:400;font-size:13px;color:rgba(72,39,25,.6);margin-top:2px;}
+    .nvm-ct{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px;border-top:1px solid rgba(72,39,25,.08);margin-top:6px;}
+    .nvm-ct a{text-align:center;border-radius:100px;padding:14px 10px !important;font-size:15px !important;}
+    .nvm-ct .nvm-tel{border:1px solid rgba(72,39,25,.14);}
+    .nvm-ct .nvm-go{background:#FF681F;}
+    @keyframes nvm-in{from{opacity:0;transform:translateY(-6px);}}
+  }
+</style>
+<script>
+  (function(){
+    var b = document.currentScript.parentNode.querySelector('.nvb'), m = document.getElementById('nvm');
+    if (!b || !m) return;
+    function poser(o){ m.classList.toggle('open', o); b.setAttribute('aria-expanded', o ? 'true' : 'false'); b.setAttribute('aria-label', o ? 'Fermer le menu' : 'Ouvrir le menu'); }
+    b.addEventListener('click', function(e){ e.stopPropagation(); poser(!m.classList.contains('open')); });
+    m.addEventListener('click', function(e){ if (e.target.closest('a')) poser(false); });
+    document.addEventListener('click', function(e){ if (m.classList.contains('open') && !m.contains(e.target)) poser(false); });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape') poser(false); });
+  })();
+</script>
+
+    </div>
+  </div>
+</header>
+
+<article class="wrap">
+  <div class="bc"><a href="/">Accueil</a> · <a href="/blogs/blog">Blog</a> · Trouver des revendeurs pour sa marque : par où commencer</div>
+  <div class="hd">
+    <h1>Trouver des revendeurs pour sa marque : par où commencer</h1>
+    <p class="lead">Prix de gros, choix des boutiques, premier message : ce qu&#x27;il faut préparer pour faire entrer votre marque en boutique.</p>
+    <div class="meta"><span>Aurélien Ruotte</span><span>26/12/2026</span><span>3 min de lecture</span></div>
+  </div>
+  
+  <div class="rte"><p>Vous avez un bon produit et vous voulez <strong>trouver des revendeurs pour votre marque</strong>. Beaucoup de fabricants commencent par écrire à cent boutiques. C'est la dernière étape. Voici ce qui vient avant.</p><blockquote><p><strong>En bref.</strong> Vérifiez d'abord que votre marge supporte un prix de gros. Écrivez vos conditions sur une page. Choisissez ensuite des boutiques qui vendent déjà des produits voisins, et écrivez à chacune pour une raison précise.</p></blockquote><h2>1. Le prix de gros doit tenir</h2><p>La boutique achète votre produit, puis ajoute sa marge et la TVA. Partez du prix que le client final accepte de payer et remontez jusqu'à vous.</p><p>Un exemple, avec des chiffres ronds. Une bougie se vend 30 € en boutique, TVA de 20 % comprise, soit 25 € HT. Si la boutique la paie 12,50 € HT, elle double son prix d'achat. <strong>Il vous reste 12,50 € pour la fabrication, l'emballage, l'envoi et votre marge.</strong> Si ça ne passe pas, revoyez le produit ou le prix avant de chercher des revendeurs.</p><p>Vous vendez aussi en ligne ? Regardez l'écart. Une boutique n'aime pas découvrir votre produit moins cher sur votre propre site.</p><h2>2. Vos conditions, sur une page</h2><table><tr><th>Ce qu'elle va demander</th><th>Ce que vous devez savoir répondre</th></tr><tr><td>Le tarif</td><td>Prix de gros HT et prix de vente conseillé, produit par produit</td></tr><tr><td>Le minimum</td><td>Un premier montant assez bas pour essayer</td></tr><tr><td>La livraison</td><td>Délai, frais de port, montant à partir duquel ils sont offerts</td></tr><tr><td>Le paiement</td><td>À la commande ou après, et sous combien de jours</td></tr><tr><td>Le réassort</td><td>Comment recommander, et en combien de temps ça arrive</td></tr></table><p>Entre professionnels, les conditions générales de vente ne sont pas obligatoires. Si vous en avez, vous devez les donner au client professionnel qui les demande. La fiche de <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F33527" rel="noopener" target="_blank">Service Public</a> liste ce qu'elles doivent contenir. Pour le paiement, le délai convenu ne dépasse pas, sauf exceptions, <a href="https://www.service-public.gouv.fr/entreprendre/vosdroits/F23211" rel="noopener" target="_blank">60 jours après la facture</a>.</p><p><strong>Un point à connaître :</strong> vous pouvez conseiller un prix de vente, pas imposer un prix minimum à la boutique. <a href="https://blog.avocats.deloitte.fr/liberte-tarifaire-et-imposition-du-prix-minimal-de-revente-les-necessaires-rappels/" rel="noopener" target="_blank">Le code de commerce l'interdit</a>, sauf cas particuliers comme le livre.</p><h2>3. Choisir les boutiques une par une</h2><ul><li>Elle vend déjà des produits du même univers, à un prix proche.</li><li>Elle n'a pas déjà trois marques comme la vôtre.</li><li>Elle n'est pas dans la rue d'un de vos revendeurs actuels.</li><li>Elle est ouverte et active. Regardez ses dernières publications.</li></ul><p>Pensez aux adresses moins évidentes : boutiques de musée, hôtels, fleuristes, salons de thé, instituts. <strong>Vingt boutiques bien choisies valent mieux que deux cents prises dans un annuaire.</strong></p><h2>4. Le premier message</h2><p>Quatre phrases suffisent. Ce que vous fabriquez. Pourquoi vous pensez à cette boutique, avec un détail vrai. Ce que vous proposez. Une question simple : « Voulez-vous recevoir nos tarifs ? »</p><p>N'envoyez pas le catalogue de quarante pages. Une photo du produit en situation et un lien font le travail. Si personne ne répond, relancez une ou deux fois, puis laissez tranquille.</p><h2>5. La deuxième commande compte plus que la première</h2><p>La première commande est un essai. Prenez des nouvelles après quelques semaines : qu'est-ce qui part, qu'est-ce qui reste, que disent les clients ? Vous saurez quoi changer, et la boutique saura que vous êtes là.</p><h2>Questions fréquentes</h2><h3>Faut-il passer par une place de marché de gros ?</h3><p>Elle vous donne de la visibilité et prend une commission. Comparez cette commission à votre marge avant de vous inscrire. Vous pouvez faire les deux : être présent sur la place de marché et écrire aux boutiques qui vous plaisent.</p><h3>Le dépôt-vente, bonne idée ?</h3><p>Pour un premier essai, parfois. Mais votre stock dort chez quelqu'un d'autre et vous n'êtes payé qu'à la vente. Fixez une durée courte, par écrit.</p><h3>Faut-il promettre l'exclusivité ?</h3><p>Sur une rue ou un quartier, cela se discute. Pour une ville entière, attendez de voir les commandes.</p><h3>Que faire si la boutique répond « pas maintenant » ?</h3><p>Demandez quand elle prépare sa prochaine saison, notez la date et revenez à ce moment-là.</p><p>Si vous préférez confier la recherche, voir la page <a href="/pages/trouver-des-revendeurs">trouver des revendeurs</a>. Et si votre boutique en ligne a besoin d'un coup de main en parallèle, voir la <a href="/pages/gestion-e-commerce">gestion e-commerce</a>.</p></div>
+  <div class="aut"><div class="mono">n<i>.</i></div><p><b><a href="/pages/a-propos">Aurélien Ruotte</a></b>, fondateur de Novyance à Lyon. Il cherche des clients pour les petites entreprises, gère des boutiques en ligne et répond lui-même à chaque demande.</p></div>
+</article>
+<section class="wrap wide more"><h2>À lire aussi<span class="dot">.</span></h2><div class="posts"><a class="post" href="/blogs/blog/trouver-des-clients-petite-entreprise"><small>26/12/2026</small><b>Trouver des clients quand on est une petite entreprise</b><span>Entreprises, particuliers, boutiques : par où commencer selon ce que vous vendez, et le rythme à tenir.</span><em>Lire l'article →</em></a><a class="post" href="/blogs/blog/trouver-contrats-entretien-climatisation"><small>24/12/2026</small><b>Climatisation : comment trouver des contrats d&#x27;entretien ?</b><span>L&#x27;été, tout le monde appelle. Le reste de l&#x27;année, ce sont les contrats d&#x27;entretien qui remplissent le planning. À qui écrire, quand, et quoi dire.</span><em>Lire l'article →</em></a><a class="post" href="/blogs/blog/externaliser-prospection-commerciale-tpe"><small>26/12/2026</small><b>Externaliser sa prospection commerciale quand on est une TPE</b><span>Embaucher, le faire soi-même ou confier : comment choisir quand on est une petite équipe, et ce qu&#x27;il faut garder chez soi.</span><em>Lire l'article →</em></a></div></section>
+<footer>
+  <div class="wrap axes-pied" style="display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:flex-start;padding-bottom:18px;font-size:13px"><a href="/pages/prospection-automatisee" style="color:inherit;text-decoration:none;padding:6px 0;min-height:32px;display:inline-flex;align-items:center">Agence de prospection B2B</a><a href="/pages/agence-prospection-b2b-lyon" style="color:inherit;text-decoration:none;padding:6px 0;min-height:32px;display:inline-flex;align-items:center">Prospection à Lyon</a><a href="/pages/commercial-externalise" style="color:inherit;text-decoration:none;padding:6px 0;min-height:32px;display:inline-flex;align-items:center">Commercial externalisé</a><a href="/pages/trouver-des-revendeurs" style="color:inherit;text-decoration:none;padding:6px 0;min-height:32px;display:inline-flex;align-items:center">Trouver des revendeurs</a><a href="/pages/trouver-clients-climatisation" style="color:inherit;text-decoration:none;padding:6px 0;min-height:32px;display:inline-flex;align-items:center">Clients en climatisation</a><a href="/pages/trouver-clients-entreprise-nettoyage" style="color:inherit;text-decoration:none;padding:6px 0;min-height:32px;display:inline-flex;align-items:center">Contrats de nettoyage</a><a href="/pages/trouver-clients-production-video" style="color:inherit;text-decoration:none;padding:6px 0;min-height:32px;display:inline-flex;align-items:center">Clients en vidéo</a><a href="/pages/gestion-e-commerce" style="color:inherit;text-decoration:none;padding:6px 0;min-height:32px;display:inline-flex;align-items:center">Gestion e-commerce</a><a href="/pages/agence-e-commerce-lyon" style="color:inherit;text-decoration:none;padding:6px 0;min-height:32px;display:inline-flex;align-items:center">Agence e-commerce à Lyon</a><a href="/pages/agence-shopify-lyon" style="color:inherit;text-decoration:none;padding:6px 0;min-height:32px;display:inline-flex;align-items:center">Agence Shopify à Lyon</a><a href="/pages/creation-site-e-commerce" style="color:inherit;text-decoration:none;padding:6px 0;min-height:32px;display:inline-flex;align-items:center">Création de site e-commerce</a><a href="/pages/referencement-shopify" style="color:inherit;text-decoration:none;padding:6px 0;min-height:32px;display:inline-flex;align-items:center">Référencement Shopify</a><a href="/pages/vendre-sur-amazon" style="color:inherit;text-decoration:none;padding:6px 0;min-height:32px;display:inline-flex;align-items:center">Vendre sur Amazon</a><a href="/pages/a-propos" style="color:inherit;text-decoration:none;padding:6px 0;min-height:32px;display:inline-flex;align-items:center">Qui est Novyance</a></div>
+  <div class="wrap">
+    <span>Novyance · Aurélien Ruotte · Lyon · <a href="mailto:contact@novyance.fr">contact@novyance.fr</a></span>
+    <span class="lk">
+      <a href="/pages/outils-metier">Outils métier sur mesure</a>
+      <a href="/pages/creation-site-internet-lyon">Site à Lyon</a>
+      <a href="/pages/application-pilotage-sur-mesure">Application de pilotage</a>
+      <a href="/pages/crm-sur-mesure">CRM sur mesure</a>
+      <a href="/pages/prospection-automatisee">Prospection automatisée</a>
+      <a href="/blogs/blog">Blog</a>
+      <a href="/">Accueil</a>
+      
+      <a href="/pages/cgv">CGV</a>
+      <a href="/pages/confidentialite">Confidentialité</a>
+    </span>
+  </div>
+</footer>
+
+<script data-goatcounter="https://novyance.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
