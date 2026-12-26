@@ -3,7 +3,7 @@
  "axe": "ecommerce",
  "lien": "Gestion e-commerce",
  "title": "Gestion e-commerce et boutique en ligne · Novyance",
- "description": "Votre boutique en ligne gérée clé en main : produits, référencement, mails et bilan, sans limite de volume. Dès 290 € par mois + 10 % des ventes en ligne.",
+ "description": "Votre boutique en ligne gérée clé en main : produits, référencement, mails et bilan. Dès 290 € par mois + un pourcentage de la marge, fixé au devis.",
  "kick": "Gestion e-commerce",
  "h1": "Votre boutique en ligne a besoin de quelqu'un",
  "lead": "Beaucoup de boutiques en ligne sont ouvertes, puis laissées seules. Les produits datent, personne n'écrit aux clients, Google ne les trouve pas. On s'en occupe chaque mois. Vous gardez vos produits, vos prix et vos colis.",
@@ -31,8 +31,8 @@
   ],
   "total": "Chaque mois",
   "prix": "dès 290 €",
-  "suite": "+ 10 % des ventes en ligne",
-  "note": "Sans limite d'heures ni de produits. 10 % HT des commandes payées en ligne, hors livraison et retours. Pas encore de boutique ? Création dès 690 €. L'abonnement de la plateforme et les frais de paiement restent à votre charge. 3 mois, puis un mois de préavis. TVA non applicable, article 293 B du CGI."
+  "suite": "+ % de la marge, au devis",
+  "note": "Sans limite d'heures ni de produits. Le pourcentage de la marge dépend de vos produits et s'écrit au devis. Pas encore de boutique ? Création dès 690 €. L'abonnement de la plateforme et les frais de paiement restent à votre charge. 3 mois, puis un mois de préavis. TVA non applicable, article 293 B du CGI."
  },
  "bloc": {
   "h2": "Ce qu'on fait chaque mois",
@@ -97,14 +97,14 @@
  "faq": [
   [
    "Combien coûte la gestion d'une boutique en ligne ?",
-   "À partir de 290 € par mois, plus 10 % HT des ventes en ligne. Tout est compris, sans limite d'heures ni de produits : fiches, offres, référencement, mails aux clients, Google Shopping, suivi technique et bilan. L'abonnement de la plateforme (Shopify, par exemple) et les frais de paiement s'ajoutent. Si vous n'avez pas de boutique, la création démarre à 690 €."
+   "À partir de 290 € par mois, plus un pourcentage de votre marge sur les ventes en ligne, fixé au devis. Tout est compris, sans limite d'heures ni de produits : fiches, offres, référencement, mails aux clients, Google Shopping, suivi technique et bilan. L'abonnement de la plateforme (Shopify, par exemple) et les frais de paiement s'ajoutent. Si vous n'avez pas de boutique, la création démarre à 690 €."
   ],
   [
-   "Comment comptez-vous les 10 % ?",
-   "On relève chaque mois les commandes payées en ligne, sans la TVA, la livraison ni les retours. Vous voyez le même tableau que nous. Vos ventes en magasin et sur les marchés ne comptent pas."
+   "Comment calculez-vous la marge ?",
+   "Le prix de vente hors taxes, moins ce que le produit vous coûte à l'achat ou à la fabrication. On note ces coûts et le pourcentage au devis, produit par produit ou par famille. Ensuite, on prend les commandes payées en ligne, sans la livraison ni les retours. Vos ventes en magasin et sur les marchés ne comptent pas."
   ],
   [
-   "Ma boutique vend déjà. Je paie 10 % sur tout ?",
+   "Ma boutique vend déjà. Le pourcentage porte sur tout ?",
    "On en parle avant de signer. Si vous avez déjà des ventes régulières, on note votre point de départ et on fixe avec vous, par écrit, les ventes qui comptent."
   ],
   [
