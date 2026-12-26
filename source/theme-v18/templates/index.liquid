@@ -31,7 +31,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"WebSite","@id":"https://novyance.fr/#site","name":"Novyance","url":"https://novyance.fr/","inLanguage":"fr-FR","publisher":{"@id":"https://novyance.fr/#novyance"}},
-{"@type":"ProfessionalService","name":"Novyance","url":"https://novyance.fr/","email":"contact@novyance.fr","telephone":"+33786523681","@id":"https://novyance.fr/#novyance","address":{"@type":"PostalAddress","streetAddress":"304 avenue Jean Jaurès","addressLocality":"Lyon","postalCode":"69007","addressCountry":"FR"},"logo":{{ 'nv-apple-touch.png' | asset_url | prepend: 'https:' | json }},"image":{{ 'nv-og.png' | asset_url | prepend: 'https:' | json }},"makesOffer":[{"@type":"Offer","name":"Prospection commerciale externalisée","description":"Au mois, mise en route comprise, sans commission : à partir de 490 €, ou à partir de 690 € pour contacter plus d'entreprises. 3 mois puis un mois de préavis. Ou à la commission : mise en route à partir de 490 €, une fois, puis 15 % des ventes signées (montant HT) avec les entreprises contactées, pendant 12 mois après le premier contact. Prix confirmé au devis, TVA non applicable (art. 293 B du CGI)."},{"@type":"Offer","name":"Gestion e-commerce","url":"https://novyance.fr/pages/gestion-e-commerce","description":"Création de boutique en ligne à partir de 690 €, puis dès 39 € par mois. Visibilité à partir de 99 € par mois. Gestion complète au devis."},{"@type":"Offer","name":"Sites et outils sur mesure","description":"Sites internet et outils métier sur mesure."}],"identifier":{"@type":"PropertyValue","propertyID":"SIRET","value":"94055304300032"},"founder":{"@type":"Person","name":"Aurélien Ruotte","jobTitle":"Fondateur de Novyance"},"description":"Agence lyonnaise à deux métiers : prospection commerciale externalisée pour TPE et PME, création et gestion de boutiques en ligne pour les marques et les commerces.","areaServed":"FR","priceRange":"Prospection : à partir de 490 € par mois sans commission, ou 490 € puis 15 % des ventes signées"},
+{"@type":"ProfessionalService","name":"Novyance","url":"https://novyance.fr/","email":"contact@novyance.fr","telephone":"+33786523681","@id":"https://novyance.fr/#novyance","address":{"@type":"PostalAddress","streetAddress":"304 avenue Jean Jaurès","addressLocality":"Lyon","postalCode":"69007","addressCountry":"FR"},"logo":{{ 'nv-apple-touch.png' | asset_url | prepend: 'https:' | json }},"image":{{ 'nv-og.png' | asset_url | prepend: 'https:' | json }},"makesOffer":[{"@type":"Offer","name":"Prospection commerciale externalisée","description":"Au mois, mise en route comprise, sans commission : à partir de 490 €. 3 mois puis un mois de préavis. Ou à la commission : mise en route à partir de 490 €, une fois, puis 15 % des ventes signées (montant HT) avec les entreprises contactées, pendant 12 mois après le premier contact. Prix confirmé au devis, TVA non applicable (art. 293 B du CGI)."},{"@type":"Offer","name":"Gestion e-commerce","url":"https://novyance.fr/pages/gestion-e-commerce","description":"Création de boutique en ligne à partir de 690 €, puis dès 39 € par mois. Visibilité à partir de 99 € par mois. Gestion complète au devis."},{"@type":"Offer","name":"Sites et outils sur mesure","description":"Sites internet et outils métier sur mesure."}],"identifier":{"@type":"PropertyValue","propertyID":"SIRET","value":"94055304300032"},"founder":{"@type":"Person","name":"Aurélien Ruotte","jobTitle":"Fondateur de Novyance"},"description":"Agence lyonnaise à deux métiers : prospection commerciale externalisée pour TPE et PME, création et gestion de boutiques en ligne pour les marques et les commerces.","areaServed":"FR","priceRange":"Prospection : à partir de 490 € par mois sans commission, ou 490 € puis 15 % des ventes signées"},
 {"@type":"FAQPage","mainEntity":[
 {"@type": "Question", "name": "Combien coûte la gestion d'une boutique en ligne ?", "acceptedAnswer": {"@type": "Answer", "text": "La création démarre à 690 €, puis dès 39 € par mois. La visibilité démarre à 99 € par mois. La gestion complète se chiffre au devis, selon vos produits et le travail à faire chaque mois."}},
 {"@type":"Question","name":"C'est un robot qui écrit à mes prospects ?","acceptedAnswer":{"@type":"Answer","text":"Un agent IA prépare et envoie les messages. Vous validez les messages types avant le premier envoi. Aurélien répond aux intéressés."}},
@@ -210,11 +210,10 @@ header.top .btn{min-height:42px;padding:0 18px;font-size:14px}
 .calcul{margin-top:24px;font-size:18px;max-width:64ch}
 .index li a{text-decoration:none}
 .index li a:hover{color:var(--accent-d)}
-.formules.trio{grid-template-columns:repeat(3,1fr)}
-.formules.trio .formule{padding:clamp(22px,2.4vw,32px)}
-.formules.trio .prix b{font-size:clamp(38px,3.8vw,52px)}
-.formules.trio .formule:not(.forte){margin-top:22px}
-@media (max-width:860px){.formules,.formules.trio{grid-template-columns:1fr}.formules.trio .formule:not(.forte){margin-top:0}}
+.formule.offre{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.formule.offre ul{margin:0}
+.formule.offre .btn{margin-top:28px}
+@media (max-width:860px){.formules,.formule.offre{grid-template-columns:1fr}}
 @media (max-width:760px){
   section{padding-block:52px}.sec-head{margin-bottom:28px}
   .ecrit .scene{padding-block:52px!important}.raisons{gap:16px;margin-top:24px}
@@ -436,7 +435,7 @@ dialog .x{position:absolute;top:14px;right:16px;border:0;background:none;font-si
           <p>Vous n'avez pas de commercial ? Nos agents IA repèrent les entreprises à contacter et leur écrivent en votre nom. Aurélien répond aux intéressées.</p>
           {% form 'contact', id: 'f-demo', class: 'hero-form' %}<input type="hidden" name="contact[Demande]" value="Exemple sous 24 h (haut de page)"><label for="d-site" hidden>Adresse de votre site</label><input id="d-site" name="contact[Site]" placeholder="votre-site.fr" autocomplete="url" inputmode="url" required><label for="d-mail" hidden>Votre email</label><input id="d-mail" type="email" name="contact[email]" placeholder="vous@votre-site.fr" autocomplete="email" required><button class="btn" type="submit">Recevoir mon exemple sous 24 h</button><div class="hp" aria-hidden="true"><label for="f-demo-hp">Ne pas remplir</label><input type="text" id="f-demo-hp" name="_gotcha" tabindex="-1" autocomplete="off"></div>{% if form.errors %}<div class="ok-msg err">Une erreur s'est produite. Vérifiez votre adresse email, ou écrivez à contact@novyance.fr.</div>{% endif %}{% endform %}
           <p class="hero-note">Un vrai prospect, le mail qu'il recevrait et vos premières cibles. Demandé maintenant, votre exemple arrive avant <b data-limite-texte>demain</b>.</p>
-          <p class="hero-note">Envie de payer selon vos ventes ? C'est possible, après une mise en route à partir de 490 €. Ou un prix fixe, dès 490 € par mois. <a href="#tarif">Voir les formules</a></p>
+          <p class="hero-note">Envie de payer selon vos ventes ? C'est possible, après une mise en route à partir de 490 €. Ou un forfait clé en main, dès 490 € par mois. <a href="#tarif">Voir l'offre</a></p>
           <div id="ok1" class="demo-out" hidden><p><b>C'est noté.</b> Votre exemple arrive par mail sous 24 h : un vrai prospect, le mail qu'il recevrait et vos premières cibles. Pensez à regarder dans vos indésirables.</p></div>
         </div>
         <div class="porte sombre">
@@ -579,34 +578,19 @@ Hélène, Domaine de Morvalle</div>
   <section id="tarif">
     <div class="wrap">
       <div class="sec-head">
-        <h2>Un prix simple pour trouver des clients</h2>
-        <p class="lead">On cherche les entreprises, on leur écrit, on les relance et on répond aux intéressées. Vous choisissez comment payer.</p>
+        <h2>Une offre, clé en main</h2>
+        <p class="lead">On s'occupe de chercher vos clients, du premier nom au rendez-vous. Vous signez, et vos ventes restent à vous.</p>
       </div>
-      <div class="formules trio">
-        <div class="formule">
-          
-          <h3>Selon vos ventes</h3>
-          <p class="prix">À partir de<br><b>490 €</b> une fois</p>
-          <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Puis 15 % HT des ventes signées avec les entreprises contactées</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Pendant 12 mois après le premier contact</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Notre part se règle quand votre client vous a payé</li></ul>
-          <a class="btn ghost" href="#haut">Recevoir mon exemple</a>
-        </div>
-        <div class="formule forte">
-          <p class="etiq">Notre conseil</p>
-          <h3>Au mois</h3>
+      <div class="formule forte offre">
+        <div>
+          <h3>La prospection, clé en main</h3>
           <p class="prix">À partir de<br><b>490 €</b> par mois</p>
-          <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Aucune commission : vos ventes restent à vous</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Mise en route comprise</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Le même montant chaque mois</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Un bilan écrit chaque mois</li></ul>
           <a class="btn" href="#haut">Recevoir mon exemple</a>
         </div>
-        <div class="formule">
-          
-          <h3>Au mois renforcé</h3>
-          <p class="prix">À partir de<br><b>690 €</b> par mois</p>
-          <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Tout ce que comprend le forfait à 490 €</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Plus d'entreprises contactées chaque mois</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Deux types de clients recherchés en même temps</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Un point par téléphone chaque mois</li></ul>
-          <a class="btn ghost" href="#haut">Recevoir mon exemple</a>
-        </div>
+        <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>On choisit les entreprises à contacter</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>On écrit en votre nom, vous validez les messages types</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>On relance et on répond aux intéressées</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>On vous transmet les rendez-vous</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Un bilan écrit chaque mois</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Mise en route comprise, aucune commission</li></ul>
       </div>
-      <p class="calcul"><b>Le calcul.</b> À partir d'environ 3 300 € HT de ventes par mois, le forfait à 490 € vous revient moins cher que les 15 %.</p>
-      <p class="fine">Pour toutes les formules : 3 mois, puis un mois de préavis. Un seul client par métier et par zone. Volume de contacts écrit dans l'accord. Prix confirmé au devis. TVA non applicable, art. 293 B du CGI.</p>
+      <p class="calcul"><b>Vous préférez payer selon vos ventes ?</b> C'est possible : à partir de 490 € une fois, puis 15 % HT des ventes signées avec les entreprises contactées, pendant 12 mois après le premier contact. À partir d'environ 3 300 € HT de ventes par mois, le forfait revient moins cher.</p>
+      <p class="fine">Dans les deux cas : 3 mois, puis un mois de préavis. Un seul client par métier et par zone. Volume de contacts écrit dans l'accord. Prix confirmé au devis. TVA non applicable, art. 293 B du CGI.</p>
     </div>
   </section>
 
