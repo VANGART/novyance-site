@@ -1,0 +1,24 @@
+{
+ "title": "Combien coûte la gestion d'une boutique en ligne ?",
+ "handle": "prix-gestion-boutique-en-ligne",
+ "author": "Aurélien Ruotte",
+ "templateSuffix": "nv",
+ "isPublished": false,
+ "summary": "<p>Suivi technique, référencement, gestion complète : ce que recouvre chaque prix, et comment comparer deux devis.</p>",
+ "body_html_file": "seo/articles/prix-gestion-boutique-en-ligne.html",
+ "metafields": [
+  {
+   "namespace": "global",
+   "key": "title_tag",
+   "type": "single_line_text_field",
+   "value": "Prix de la gestion d'une boutique en ligne"
+  },
+  {
+   "namespace": "global",
+   "key": "description_tag",
+   "type": "single_line_text_field",
+   "value": "Suivi technique, référencement, gestion complète : ce que paie une petite boutique en ligne chaque mois, et comment comparer deux devis."
+  }
+ ],
+ "publishDate": "2026-12-31T09:00:00+01:00"
+}

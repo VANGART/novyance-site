@@ -1,0 +1,24 @@
+{
+ "title": "Trouver des clients quand on est une petite entreprise",
+ "handle": "trouver-des-clients-petite-entreprise",
+ "author": "Aurélien Ruotte",
+ "templateSuffix": "nv",
+ "isPublished": false,
+ "summary": "<p>Entreprises, particuliers, boutiques : par où commencer selon ce que vous vendez, et le rythme à tenir.</p>",
+ "body_html_file": "seo/articles/trouver-des-clients-petite-entreprise.html",
+ "metafields": [
+  {
+   "namespace": "global",
+   "key": "title_tag",
+   "type": "single_line_text_field",
+   "value": "Trouver des clients : guide pour petite entreprise"
+  },
+  {
+   "namespace": "global",
+   "key": "description_tag",
+   "type": "single_line_text_field",
+   "value": "Trouver des clients quand on est une petite entreprise : par où commencer selon que vous vendez à des entreprises, à des particuliers ou à des boutiques."
+  }
+ ],
+ "publishDate": "2026-12-26T09:10:00+01:00"
+}

@@ -1,0 +1,24 @@
+{
+ "title": "Trouver des revendeurs pour sa marque : par où commencer",
+ "handle": "trouver-des-revendeurs-pour-sa-marque",
+ "author": "Aurélien Ruotte",
+ "templateSuffix": "nv",
+ "isPublished": false,
+ "summary": "<p>Prix de gros, choix des boutiques, premier message : ce qu'il faut préparer pour faire entrer votre marque en boutique.</p>",
+ "body_html_file": "seo/articles/trouver-des-revendeurs-pour-sa-marque.html",
+ "metafields": [
+  {
+   "namespace": "global",
+   "key": "title_tag",
+   "type": "single_line_text_field",
+   "value": "Trouver des revendeurs pour sa marque"
+  },
+  {
+   "namespace": "global",
+   "key": "description_tag",
+   "type": "single_line_text_field",
+   "value": "Prix de gros, choix des boutiques, premier message, conditions de vente : ce qu'il faut préparer pour trouver des revendeurs, dans l'ordre."
+  }
+ ],
+ "publishDate": "2026-12-26T09:05:00+01:00"
+}

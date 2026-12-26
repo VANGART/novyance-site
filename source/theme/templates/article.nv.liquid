@@ -18,7 +18,7 @@
 <meta name="twitter:card" content="summary_large_image">{% endif %}
 <link rel="canonical" href="{{ shop.url }}{{ article.url }}">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ article.title | json }},"description":{{ desc | json }},"datePublished":{{ article.published_at | date: '%Y-%m-%dT%H:%M:%S%z' | json }},"dateModified":{{ article.updated_at | date: '%Y-%m-%dT%H:%M:%S%z' | json }},"image":{% if article.image %}{{ article.image | image_url: width: 1200 | prepend: 'https:' | json }}{% else %}{{ 'nv-og.png' | asset_url | prepend: 'https:' | json }}{% endif %},"mainEntityOfPage":{{ shop.url | append: article.url | json }},"author":{"@type":"Person","name":"Aurélien Ruotte","url":"https://novyance.fr/"},"publisher":{"@type":"Organization","name":"Novyance","url":"https://novyance.fr/","logo":{"@type":"ImageObject","url":{{ 'nv-apple-touch.png' | asset_url | prepend: 'https:' | json }}}}}
+{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ article.title | json }},"description":{{ desc | json }},"datePublished":{{ article.published_at | date: '%Y-%m-%dT%H:%M:%S%z' | json }},"dateModified":{{ article.updated_at | date: '%Y-%m-%dT%H:%M:%S%z' | json }},"image":{% if article.image %}{{ article.image | image_url: width: 1200 | prepend: 'https:' | json }}{% else %}{{ 'nv-og.png' | asset_url | prepend: 'https:' | json }}{% endif %},"mainEntityOfPage":{{ shop.url | append: article.url | json }},"author":{"@type":"Person","name":"Aurélien Ruotte","url":"https://novyance.fr/pages/a-propos"},"publisher":{"@type":"Organization","name":"Novyance","url":"https://novyance.fr/","logo":{"@type":"ImageObject","url":{{ 'nv-apple-touch.png' | asset_url | prepend: 'https:' | json }}}}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://novyance.fr/"},{"@type":"ListItem","position":2,"name":"Blog","item":{{ shop.url | append: blog.url | json }}},{"@type":"ListItem","position":3,"name":{{ article.title | json }},"item":{{ shop.url | append: article.url | json }}}]}
@@ -36,7 +36,7 @@
   </div>
   {% if article.image %}<div class="cover"><img src="{{ article.image | image_url: width: 1400 }}" alt="{{ article.image.alt | default: article.title | escape }}" width="{{ article.image.width }}" height="{{ article.image.height }}"></div>{% endif %}
   <div class="rte">{{ article.content }}</div>
-  <div class="aut"><div class="mono">n<i>.</i></div><p><b>Aurélien Ruotte</b>, fondateur de Novyance à Lyon. Il construit des sites et des outils sur mesure pour les TPE et PME, et répond lui-même à chaque demande.</p></div>
+  <div class="aut"><div class="mono">n<i>.</i></div><p><b><a href="/pages/a-propos">Aurélien Ruotte</a></b>, fondateur de Novyance à Lyon. Il cherche des clients pour les petites entreprises, gère des boutiques en ligne et répond lui-même à chaque demande.</p></div>
 </article>
 {%- assign rel = 0 -%}
 {%- capture relhtml -%}{% for a in blog.articles limit: 4 %}{% unless a.id == article.id or rel >= 3 %}{% assign rel = rel | plus: 1 %}<a class="post" href="{{ a.url }}"><small>{{ a.published_at | date: '%d/%m/%Y' }}</small><b>{{ a.title }}</b><span>{{ a.excerpt_or_content | strip_html | truncatewords: 20 }}</span><em>Lire →</em></a>{% endunless %}{% endfor %}{%- endcapture -%}

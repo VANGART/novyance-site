@@ -16,6 +16,8 @@ SITE = "https://novyance.fr"
 CONTACT_URL = "https://sqxlavinbiryvmblmtse.supabase.co/functions/v1/contact"
 # Mesure d'audience GoatCounter (sans cookies, sans bandeau) : code du site créé sur goatcounter.com. Vide = rien n'est ajouté.
 GOATCOUNTER = "novyance"
+# Clé IndexNow (publique par principe) : prouve à Bing que les adresses signalées viennent bien du site.
+INDEXNOW = "7c1e94b0d2f64a3f9b58e0a6c3d7125e"
 PARIS = datetime.timezone(datetime.timedelta(hours=1))
 
 # gabarit -> adresse (mêmes adresses que sur Shopify, pour ne rien casser)
@@ -120,13 +122,14 @@ MENU = """<nav class="nvm" id="nvm" aria-label="Menu">
   </div>
 </nav>"""
 # pied de page commun : les deux axes d'abord, puis le reste (mêmes liens sur toutes les pages)
-PIED = [("/pages/prospection-automatisee", "Agence de prospection B2B"), ("/pages/trouver-clients-climatisation", "Clients en climatisation"),
-        ("/pages/trouver-clients-entreprise-nettoyage", "Contrats de nettoyage"), ("/pages/trouver-clients-production-video", "Clients en vidéo"),
-        ("/pages/agence-prospection-b2b-lyon", "Prospection à Lyon"),
+PIED = [("/pages/prospection-automatisee", "Agence de prospection B2B"), ("/pages/agence-prospection-b2b-lyon", "Prospection à Lyon"),
         ("/pages/commercial-externalise", "Commercial externalisé"), ("/pages/trouver-des-revendeurs", "Trouver des revendeurs"),
+        ("/pages/trouver-clients-climatisation", "Clients en climatisation"), ("/pages/trouver-clients-entreprise-nettoyage", "Contrats de nettoyage"),
+        ("/pages/trouver-clients-production-video", "Clients en vidéo"),
         ("/pages/gestion-e-commerce", "Gestion e-commerce"), ("/pages/agence-e-commerce-lyon", "Agence e-commerce à Lyon"),
         ("/pages/agence-shopify-lyon", "Agence Shopify à Lyon"), ("/pages/creation-site-e-commerce", "Création de site e-commerce"),
-        ("/pages/referencement-shopify", "Référencement Shopify"), ("/pages/vendre-sur-amazon", "Vendre sur Amazon")]
+        ("/pages/referencement-shopify", "Référencement Shopify"), ("/pages/vendre-sur-amazon", "Vendre sur Amazon"),
+        ("/pages/a-propos", "Qui est Novyance")]
 
 
 def deux_axes(t):
@@ -249,7 +252,10 @@ def faq_article(corps):
 
 
 def autres(a, tous):
-    reste = [b for b in tous if b["handle"] != a["handle"]][:3]
+    # les plus proches par les mots du titre et de l'adresse, puis les plus récents
+    mots = lambda b: {m[:7] for m in re.findall(r"\w{5,}", (b["titre"] + " " + b["handle"].replace("-", " ")).lower())}
+    ici = mots(a)
+    reste = sorted((b for b in tous if b["handle"] != a["handle"]), key=lambda b: -len(ici & mots(b)))[:3]
     if not reste:
         return ""
     cartes = "".join('<a class="post" href="/blogs/blog/%s"><small>%s</small><b>%s</b><span>%s</span><em>Lire l\'article →</em></a>'
@@ -414,11 +420,18 @@ CSS_AXES = """
 
 
 LEGALES = {
+    "/pages/a-propos": ("seo/legal/a-propos.html", "Qui est derrière Novyance, à Lyon · Aurélien Ruotte",
+                        "Novyance, c'est Aurélien Ruotte, à Lyon 7e : prospection commerciale et e-commerce pour les petites entreprises. Qui fait quoi, et comment nous joindre."),
     "/pages/cgv": ("seo/legal/cgv.html", "Conditions générales de vente · Novyance",
                    "Conditions générales de vente de Novyance : prospection commerciale, sites internet, outils sur mesure. Prix, paiement, engagement, données."),
     "/pages/confidentialite": ("seo/legal/confidentialite.html", "Politique de confidentialité · Novyance",
                                "Quelles données Novyance collecte, pourquoi, combien de temps, qui y a accès, et comment exercer vos droits."),
 }
+
+
+LD_APROPOS = {"@context": "https://schema.org", "@type": "AboutPage", "url": SITE + "/pages/a-propos", "inLanguage": "fr-FR",
+              "mainEntity": {"@type": "Person", "name": "Aurélien Ruotte", "jobTitle": "Fondateur de Novyance", "url": SITE + "/pages/a-propos",
+                             "worksFor": {"@type": "ProfessionalService", "@id": SITE + "/#novyance", "name": "Novyance", "url": SITE + "/"}}}
 
 
 def pages_legales(sortie):
@@ -430,7 +443,8 @@ def pages_legales(sortie):
         t = re.sub(r"<title>.*?</title>", "<title>%s</title>" % html.escape(titre), t, count=1, flags=re.S)
         for nom, val in (('name="description"', desc), ('property="og:title"', titre), ('property="og:description"', desc)):
             t = re.sub(r'<meta %s content="[^"]*">' % re.escape(nom), '<meta %s content="%s">' % (nom, html.escape(val)), t, count=1)
-        t = re.sub(r'<script type="application/ld\+json">.*?</script>', "", t, count=1, flags=re.S)
+        ld = '<script type="application/ld+json">%s</script>' % json.dumps(LD_APROPOS, ensure_ascii=False) if url == "/pages/a-propos" else ""
+        t = re.sub(r'<script type="application/ld\+json">.*?</script>', lambda m: ld, t, count=1, flags=re.S)
         t = re.sub(r'<div class="mbar".*?</script>', "", t, count=1, flags=re.S)
         t = re.sub(r'href="#(exemple|prix|devis)"', r'href="/pages/site-internet#\1"', t)
         t = t.replace("</style>", CSS_LEGAL + "</style>", 1)
@@ -479,7 +493,7 @@ LLMS = """# Novyance
 
 ## Offres et prix (toujours « à partir de », TVA non applicable, art. 293 B du CGI)
 
-- [Prospection commerciale externalisée](https://novyance.fr/pages/prospection-automatisee) : deux formules au choix. Au mois : à partir de 490 € par mois, mise en route comprise, sans commission. À la commission : mise en route à partir de 490 €, une fois, puis 15 % des ventes signées avec les entreprises contactées, pendant 12 mois après le premier contact. Un seul client par métier et par zone. Le client valide les messages types avant le premier envoi. Point à 3 mois, puis un mois de préavis. Exemple sur un vrai prospect sous 24 h.
+- [Prospection commerciale externalisée](https://novyance.fr/pages/prospection-automatisee) : au mois ou à la commission. Au mois, mise en route comprise, sans commission : à partir de 490 €, ou à partir de 690 € pour contacter plus d'entreprises. Tous les métiers qui vendent à des entreprises. À la commission : mise en route à partir de 490 €, une fois, puis 15 % des ventes signées avec les entreprises contactées, pendant 12 mois après le premier contact. Un seul client par métier et par zone. Le client valide les messages types avant le premier envoi. Point à 3 mois, puis un mois de préavis. Exemple sur un vrai prospect sous 24 h.
 - [Site internet vitrine](https://novyance.fr/pages/site-internet) : à partir de 400 €, jusqu'à 5 pages, en ligne en 10 jours ouvrés. Puis 29 € par mois (hébergement, nom de domaine, sécurité, demandes de devis par mail) ou 49 € par mois (en plus : modifications illimitées sous 48 h ouvrées, fiche Google tenue à jour, rapport mensuel). Engagement de 6 mois.
 - [Refonte d'un site existant](https://novyance.fr/pages/refonte-site-internet) : même prix, le nom de domaine et les adresses mail sont conservés.
 - [Outils métier sur mesure](https://novyance.fr/pages/outils-metier) : à partir de 590 € de mise en place, puis 89 € par mois. Prix par entreprise, pas par utilisateur. Engagement de 3 mois.
@@ -503,14 +517,15 @@ LLMS = """# Novyance
 - [Site internet pour artisan du bâtiment](https://novyance.fr/pages/site-internet-artisan)
 - [Automatisation et IA en entreprise](https://novyance.fr/pages/automatisation-ia-entreprise)
 - [Devenir apporteur d'affaires](https://novyance.fr/pages/apporteurs-affaires)
+- [Qui est derrière Novyance](https://novyance.fr/pages/a-propos)
 - [Blog](https://novyance.fr/blogs/blog)
 - [Conditions générales de vente](https://novyance.fr/pages/cgv)
 """
 
 
-def plan_du_site(urls):
-    jour = datetime.date.today().isoformat()
-    corps = "".join("<url><loc>%s%s</loc><lastmod>%s</lastmod></url>" % (SITE, u, jour) for u in urls)
+def plan_du_site(urls, dates):
+    # Date seulement quand on connaît la vraie (articles) : une date du jour partout est fausse et Google l'ignore.
+    corps = "".join("<url><loc>%s%s</loc>%s</url>" % (SITE, u, "<lastmod>%s</lastmod>" % dates[u] if u in dates else "") for u in urls)
     return '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">%s</urlset>' % corps
 
 
@@ -561,8 +576,8 @@ def main():
     for a in liste:
         ecrire(sortie, "/blogs/blog/" + a["handle"], page_article(a, liste))
         urls.append("/blogs/blog/" + a["handle"])
-    (sortie / "sitemap.xml").write_text(plan_du_site(urls), encoding="utf-8")
-    (sortie / "robots.txt").write_text("User-agent: *\nAllow: /\nDisallow: /pages/exemple\nDisallow: /pages/recommande\nSitemap: %s/sitemap.xml\n" % SITE, encoding="utf-8")
+    (sortie / "sitemap.xml").write_text(plan_du_site(urls, {"/blogs/blog/" + a["handle"]: a["date"].date().isoformat() for a in liste}), encoding="utf-8")
+    (sortie / "robots.txt").write_text("User-agent: *\nAllow: /\nDisallow: /pages/exemple\nDisallow: /pages/recommande\nDisallow: /source/\nSitemap: %s/sitemap.xml\n" % SITE, encoding="utf-8")
     (sortie / "404.html").write_text('<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><link rel="icon" href="/assets/nv-favicon-48.png"><title>Page introuvable · Novyance</title>'
                                      '<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">'
                                      '<style>body{margin:0;background:#F3F6FA;color:#482719;font:18px/1.6 "DM Sans",system-ui,sans-serif}main{max-width:640px;margin:0 auto;padding:14vh 24px}'
@@ -573,12 +588,15 @@ def main():
                                      '<ul><li><a href="/pages/prospection-automatisee">Prospection commerciale</a></li><li><a href="/pages/gestion-e-commerce">Gestion e-commerce</a></li><li><a href="/pages/site-internet">Sites internet dès 400 €</a></li><li><a href="/pages/outils-metier">Outils sur mesure</a></li><li><a href="/blogs/blog">Le blog</a></li></ul>'
                                      '<a class="t" href="tel:+33786523681">Appeler le 07 86 52 36 81</a></main>', encoding="utf-8")
     (sortie / "llms.txt").write_text(LLMS, encoding="utf-8")
+    (sortie / (INDEXNOW + ".txt")).write_text(INDEXNOW, encoding="utf-8")
     if (RACINE / "outils/CNAME-novyance").exists():
         shutil.copy(RACINE / "outils/CNAME-novyance", sortie / "CNAME")
     (sortie / ".nojekyll").write_text("", encoding="utf-8")
     if GOATCOUNTER:  # mesure d'audience sur toutes les pages (accueil, blog, 404, copies .html)
         balise = '<script data-goatcounter="https://%s.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>' % GOATCOUNTER
         for p in sortie.rglob("*.html"):
+            if "source" in p.relative_to(sortie).parts:  # ne pas modifier les sources
+                continue
             t = p.read_text(encoding="utf-8")
             if "gc.zgo.at" not in t:
                 p.write_text(t.replace("</body>", balise + "\n</body>", 1) if "</body>" in t else t + balise, encoding="utf-8")

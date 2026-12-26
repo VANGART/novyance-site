@@ -1,0 +1,24 @@
+{
+ "title": "Être recommandé par ChatGPT quand on est une petite entreprise",
+ "handle": "etre-recommande-par-chatgpt-petite-entreprise",
+ "author": "Aurélien Ruotte",
+ "templateSuffix": "nv",
+ "isPublished": false,
+ "summary": "<p>Les réglages à vérifier, les pages à écrire et les preuves à réunir pour qu'un assistant puisse vous citer.</p>",
+ "body_html_file": "seo/articles/etre-recommande-par-chatgpt-petite-entreprise.html",
+ "metafields": [
+  {
+   "namespace": "global",
+   "key": "title_tag",
+   "type": "single_line_text_field",
+   "value": "Être recommandé par ChatGPT : le guide TPE"
+  },
+  {
+   "namespace": "global",
+   "key": "description_tag",
+   "type": "single_line_text_field",
+   "value": "Ce qu'une petite entreprise peut faire pour apparaître dans les réponses de ChatGPT et de Google : les réglages, les pages, les preuves."
+  }
+ ],
+ "publishDate": "2027-01-04T09:00:00+01:00"
+}
