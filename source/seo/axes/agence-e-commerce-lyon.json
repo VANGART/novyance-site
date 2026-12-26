@@ -10,29 +10,29 @@
  "pour": "Pour <b>les commerçants lyonnais</b>, <b>les artisans</b>, <b>les épiceries fines</b>, les caves et les jeunes marques.",
  "carte": {
   "titre": "Le prix",
-  "sous": "Gestion e-commerce",
+  "sous": "Boutique clé en main",
   "lignes": [
    [
-    "Création de la boutique, si besoin",
-    "dès 690 €"
+    "Tous vos produits et vos offres",
+    "compris"
    ],
    [
-    "Suivi technique",
-    "dès 39 € par mois"
+    "Référencement et Google Shopping",
+    "compris"
    ],
    [
-    "Visibilité et référencement",
-    "dès 99 € par mois"
+    "Mails à vos clients",
+    "compris"
    ],
    [
-    "Gestion complète, chaque mois",
-    "sur devis"
+    "Suivi technique et bilan",
+    "compris"
    ]
   ],
-  "total": "Votre formule",
-  "prix": "au devis",
-  "suite": "sous 24 h ouvrées",
-  "note": "L'abonnement de la plateforme et les frais de paiement restent à votre charge. Le prix de la gestion dépend du nombre de produits et du travail à faire chaque mois. Il est fixé par écrit avant de commencer. Engagement : 6 mois pour le suivi technique, 3 mois pour le référencement et la gestion, puis un mois de préavis. TVA non applicable, article 293 B du CGI."
+  "total": "Chaque mois",
+  "prix": "dès 290 €",
+  "suite": "+ 10 % des ventes en ligne",
+  "note": "Sans limite d'heures ni de produits. 10 % HT des commandes payées en ligne, hors livraison et retours. Pas encore de boutique ? Création dès 690 €. L'abonnement de la plateforme et les frais de paiement restent à votre charge. 3 mois, puis un mois de préavis. TVA non applicable, article 293 B du CGI."
  },
  "bloc": {
   "h2": "Ce qu'une boutique lyonnaise peut vendre en ligne",

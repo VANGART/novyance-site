@@ -31,9 +31,9 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"WebSite","@id":"https://novyance.fr/#site","name":"Novyance","url":"https://novyance.fr/","inLanguage":"fr-FR","publisher":{"@id":"https://novyance.fr/#novyance"}},
-{"@type":"ProfessionalService","name":"Novyance","url":"https://novyance.fr/","email":"contact@novyance.fr","telephone":"+33786523681","@id":"https://novyance.fr/#novyance","address":{"@type":"PostalAddress","streetAddress":"304 avenue Jean Jaurès","addressLocality":"Lyon","postalCode":"69007","addressCountry":"FR"},"logo":{{ 'nv-apple-touch.png' | asset_url | prepend: 'https:' | json }},"image":{{ 'nv-og.png' | asset_url | prepend: 'https:' | json }},"makesOffer":[{"@type":"Offer","name":"Prospection commerciale externalisée","description":"Au mois, mise en route comprise, sans commission : à partir de 490 €. 3 mois puis un mois de préavis. Ou à la commission : mise en route à partir de 490 €, une fois, puis 15 % des ventes signées (montant HT) avec les entreprises contactées, pendant 12 mois après le premier contact. Prix confirmé au devis, TVA non applicable (art. 293 B du CGI)."},{"@type":"Offer","name":"Gestion e-commerce","url":"https://novyance.fr/pages/gestion-e-commerce","description":"Création de boutique en ligne à partir de 690 €, puis dès 39 € par mois. Visibilité à partir de 99 € par mois. Gestion complète au devis."},{"@type":"Offer","name":"Sites et outils sur mesure","description":"Sites internet et outils métier sur mesure."}],"identifier":{"@type":"PropertyValue","propertyID":"SIRET","value":"94055304300032"},"founder":{"@type":"Person","name":"Aurélien Ruotte","jobTitle":"Fondateur de Novyance"},"description":"Agence lyonnaise à deux métiers : prospection commerciale externalisée pour TPE et PME, création et gestion de boutiques en ligne pour les marques et les commerces.","areaServed":"FR","priceRange":"Prospection : à partir de 490 € par mois sans commission, ou 490 € puis 15 % des ventes signées"},
+{"@type":"ProfessionalService","name":"Novyance","url":"https://novyance.fr/","email":"contact@novyance.fr","telephone":"+33786523681","@id":"https://novyance.fr/#novyance","address":{"@type":"PostalAddress","streetAddress":"304 avenue Jean Jaurès","addressLocality":"Lyon","postalCode":"69007","addressCountry":"FR"},"logo":{{ 'nv-apple-touch.png' | asset_url | prepend: 'https:' | json }},"image":{{ 'nv-og.png' | asset_url | prepend: 'https:' | json }},"makesOffer":[{"@type":"Offer","name":"Prospection commerciale externalisée","description":"Au mois, mise en route comprise, sans commission : à partir de 490 €. 3 mois puis un mois de préavis. Ou à la commission : mise en route à partir de 490 €, une fois, puis 15 % des ventes signées (montant HT) avec les entreprises contactées, pendant 12 mois après le premier contact. Prix confirmé au devis, TVA non applicable (art. 293 B du CGI)."},{"@type":"Offer","name":"Gestion e-commerce","url":"https://novyance.fr/pages/gestion-e-commerce","description":"Gestion de boutique en ligne clé en main : à partir de 290 € par mois + 10 % des ventes en ligne. Création de la boutique à partir de 690 €."},{"@type":"Offer","name":"Sites et outils sur mesure","description":"Sites internet et outils métier sur mesure."}],"identifier":{"@type":"PropertyValue","propertyID":"SIRET","value":"94055304300032"},"founder":{"@type":"Person","name":"Aurélien Ruotte","jobTitle":"Fondateur de Novyance"},"description":"Agence lyonnaise à deux métiers : prospection commerciale externalisée pour TPE et PME, création et gestion de boutiques en ligne pour les marques et les commerces.","areaServed":"FR","priceRange":"Prospection : à partir de 490 € par mois sans commission, ou 490 € puis 15 % des ventes signées"},
 {"@type":"FAQPage","mainEntity":[
-{"@type": "Question", "name": "Combien coûte la gestion d'une boutique en ligne ?", "acceptedAnswer": {"@type": "Answer", "text": "La création démarre à 690 €, puis dès 39 € par mois. La visibilité démarre à 99 € par mois. La gestion complète se chiffre au devis, selon vos produits et le travail à faire chaque mois."}},
+{"@type": "Question", "name": "Combien coûte la gestion d'une boutique en ligne ?", "acceptedAnswer": {"@type": "Answer", "text": "La gestion clé en main démarre à 290 € par mois, plus 10 % HT des ventes en ligne. Produits, offres, référencement, mails aux clients, Google Shopping, suivi technique et bilan : tout est compris, sans limite de volume. Si vous n'avez pas encore de boutique, la création démarre à 690 €."}},
 {"@type":"Question","name":"C'est un robot qui écrit à mes prospects ?","acceptedAnswer":{"@type":"Answer","text":"Un agent IA prépare et envoie les messages. Vous validez les messages types avant le premier envoi. Aurélien répond aux intéressés."}},
 {"@type":"Question","name":"À la commission, comment savoir qu'une vente vient de vous ?","acceptedAnswer":{"@type":"Answer","text":"On tient un registre daté de chaque entreprise contactée, et vous y avez accès. Si vous signez avec l'une d'elles dans les 12 mois après notre premier contact, la vente compte."}},
 {"@type":"Question","name":"Combien de clients vais-je avoir ?","acceptedAnswer":{"@type":"Answer","text":"On ne vous donnera pas de chiffre, parce que personne ne peut le connaître d'avance. On fixe un volume de contacts, on mesure les réponses et on vous montre les résultats chaque mois."}},
@@ -160,12 +160,14 @@ header.top .btn{min-height:42px;padding:0 18px;font-size:14px}
 /* la section e-commerce */
 .eco{background:var(--ink);color:var(--bg)}
 .eco .lead{color:color-mix(in srgb,var(--bg) 78%,transparent)}
-.eco-g{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,72px);align-items:start}
-.eco dl{margin:0;border-top:2px solid var(--accent)}
-.eco dl div{padding:20px 0;border-bottom:1px solid color-mix(in srgb,var(--bg) 20%,transparent)}
-.eco dt{font:700 21px/1.2 var(--f-display)}
-.eco dd{margin:6px 0 0;color:color-mix(in srgb,var(--bg) 78%,transparent)}
-.eco dd a{color:var(--bg)}
+.eco-g{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.eco ul{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.eco li{display:grid;grid-template-columns:18px 1fr;gap:12px;font-size:18px}
+.eco li svg{width:16px;height:16px;margin-top:7px;color:var(--accent)}
+.eco .prix{margin-top:28px;font-size:17px;line-height:1.5}
+.eco .prix b{font:700 clamp(46px,5vw,68px)/1 var(--f-display);letter-spacing:-.035em;margin-right:4px}
+.eco .calcul{margin-top:44px;padding-top:24px;border-top:1px solid color-mix(in srgb,var(--bg) 20%,transparent)}
+.eco .calcul a{color:var(--bg)}
 .eco .btn{margin-top:30px}
 @media (max-width:860px){.eco-g{grid-template-columns:1fr}}
 
@@ -218,7 +220,7 @@ header.top .btn{min-height:42px;padding:0 18px;font-size:14px}
   section{padding-block:52px}.sec-head{margin-bottom:28px}
   .ecrit .scene{padding-block:52px!important}.raisons{gap:16px;margin-top:24px}
   .split.trois{gap:10px}.split.trois > div{padding:20px 22px}
-  .index li{padding:14px 0}.eco dl div{padding:16px 0}
+  .index li{padding:14px 0}
   .faq details{padding:17px 0}.opt-carte{padding:20px 22px;gap:8px}
   .frise .etapes.quatre{grid-template-columns:1fr 1fr;gap:22px 18px}.frise .etape h3{font-size:18px}.frise .etape p{font-size:15px}
   .raisons p{display:none}.raisons{gap:10px}.raisons h3{margin:0;font-size:18px}
@@ -447,7 +449,7 @@ dialog .x{position:absolute;top:14px;right:16px;border:0;background:none;font-si
             <li><a href="/pages/vendre-sur-amazon">Vendre sur Amazon</a></li>
           </ul>
           <a class="btn" href="/pages/gestion-e-commerce">Voir la gestion e-commerce</a>
-          <p class="hero-note">Création à partir de 690 €, puis dès 39 € par mois. Gestion au devis.</p>
+          <p class="hero-note">Clé en main : à partir de 290 € par mois + 10 % des ventes en ligne. Création de la boutique dès 690 €.</p>
         </div>
       </div>
     </div>
@@ -613,18 +615,17 @@ Hélène, Domaine de Morvalle</div>
   </section>
 
   <section class="eco" id="e-commerce">
-    <div class="wrap eco-g">
-      <div>
-        <h2>Votre boutique en ligne, tenue chaque mois</h2>
-        <p class="lead" style="margin-top:20px">Une boutique en ligne se tient comme un magasin. Quand personne n'a le temps, on le fait pour vous. La boutique et le fichier clients restent à votre nom.</p>
-        <a class="btn" href="/pages/gestion-e-commerce#devis">Parler de ma boutique</a>
+    <div class="wrap">
+      <div class="eco-g">
+        <div class="formule-nue">
+          <h2>Votre boutique en ligne, clé en main</h2>
+          <p class="lead" style="margin-top:20px">On s'occupe de toute la boutique, sans compter les heures ni les produits. Vous gardez les colis et les échanges avec vos clients.</p>
+          <p class="prix">À partir de<br><b>290 €</b> par mois<br>+ 10 % des ventes en ligne</p>
+          <a class="btn" href="/pages/gestion-e-commerce#devis">Parler de ma boutique</a>
+        </div>
+        <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Tous vos produits, vos prix et vos offres, sans limite de nombre</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Le référencement sur Google et dans ChatGPT</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Les mails à vos clients, relus par vous</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Google Shopping et le suivi technique</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Un bilan écrit chaque mois</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>La boutique et le fichier clients restent à votre nom</li></ul>
       </div>
-      <dl>
-        <div><dt>On la crée</dt><dd>À partir de 690 €, en trois semaines environ, puis dès 39 € par mois. <a href="/pages/creation-site-e-commerce">Création de site e-commerce</a>, le plus souvent <a href="/pages/agence-shopify-lyon">sur Shopify</a>.</dd></div>
-        <div><dt>On la fait trouver</dt><dd>Des pages claires pour Google et pour les assistants comme ChatGPT, à partir de 99 € par mois. <a href="/pages/referencement-shopify">Référencement Shopify et e-commerce</a>.</dd></div>
-        <div><dt>On s'en occupe</dt><dd>Produits, offres de saison, mails à vos clients, bilan. Prix au devis, selon votre catalogue. <a href="/pages/gestion-e-commerce">Gestion e-commerce</a>.</dd></div>
-        <div><dt>On ouvre d'autres portes</dt><dd><a href="/pages/vendre-sur-amazon">Amazon</a>, si votre marge le permet. Ou des boutiques qui revendent votre marque : <a href="/pages/trouver-des-revendeurs">trouver des revendeurs</a>.</dd></div>
-      </dl>
+      <p class="calcul"><b>Pas encore de boutique ?</b> On la crée à partir de 690 €, en trois semaines environ : <a href="/pages/creation-site-e-commerce">création de site e-commerce</a>. Vous voulez surtout un site pour vous présenter ? <a href="/pages/site-internet">Site internet à partir de 400 €</a>.</p>
     </div>
   </section>
 
@@ -667,7 +668,7 @@ Hélène, Domaine de Morvalle</div>
         <h2>Questions fréquentes</h2>
       </div>
       <div class="faq">
-        <details><summary>Combien coûte la gestion d'une boutique en ligne ?</summary><p>La création démarre à 690 €, puis dès 39 € par mois. La visibilité démarre à 99 € par mois. La gestion complète se chiffre au devis, selon vos produits et le travail à faire chaque mois.</p></details>
+        <details><summary>Combien coûte la gestion d'une boutique en ligne ?</summary><p>La gestion clé en main démarre à 290 € par mois, plus 10 % HT des ventes en ligne. Produits, offres, référencement, mails aux clients, Google Shopping, suivi technique et bilan : tout est compris, sans limite de volume. Si vous n'avez pas encore de boutique, la création démarre à 690 €.</p></details>
         <details><summary>C'est un robot qui écrit à mes prospects ?</summary><p>Un agent IA prépare et envoie les messages. Vous validez les messages types avant le premier envoi. Aurélien répond aux intéressés.</p></details>
         <details><summary>À la commission, comment savoir qu'une vente vient de vous ?</summary><p>On tient un registre daté de chaque entreprise contactée, et vous y avez accès. Si vous signez avec l'une d'elles dans les 12 mois après notre premier contact, la vente compte.</p></details>
         <details><summary>Combien de clients vais-je avoir ?</summary><p>On ne vous donnera pas de chiffre, parce que personne ne peut le connaître d'avance. On fixe un volume de contacts, on mesure les réponses et on vous montre les résultats chaque mois.</p></details>
