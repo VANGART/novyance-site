@@ -37,6 +37,8 @@
 {"@type":"Question","name":"C'est un robot qui écrit à mes prospects ?","acceptedAnswer":{"@type":"Answer","text":"Un agent IA prépare et envoie les messages. Vous validez les messages types avant le premier envoi. Aurélien répond aux intéressés."}},
 {"@type":"Question","name":"À la commission, comment savoir qu'une vente vient de vous ?","acceptedAnswer":{"@type":"Answer","text":"On tient un registre daté de chaque entreprise contactée, et vous y avez accès. Si vous signez avec l'une d'elles dans les 12 mois après notre premier contact, la vente compte."}},
 {"@type":"Question","name":"Combien de clients vais-je avoir ?","acceptedAnswer":{"@type":"Answer","text":"On ne vous donnera pas de chiffre, parce que personne ne peut le connaître d'avance. On fixe un volume de contacts, on mesure les réponses et on vous montre les résultats chaque mois."}},
+{"@type":"Question","name":"Et si ça ne marche pas chez moi ?","acceptedAnswer":{"@type":"Answer","text":"On le voit ensemble dans les bilans : contacts, réponses, rendez-vous. Si votre métier ou votre message ne prend pas, on change de cible ou de texte. Au bout de 3 mois, vous décidez de continuer ou d'arrêter, avec un mois de préavis."}},
+{"@type":"Question","name":"Est-ce que ça peut abîmer mon image ?","acceptedAnswer":{"@type":"Answer","text":"C'est pour ça que vous validez les messages types et que vous donnez les noms à ne pas contacter. On écrit à peu d'entreprises, avec une vraie raison de les contacter. Celles qui disent non ne reçoivent plus rien."}},
 {"@type":"Question","name":"A-t-on le droit de prospecter par mail ?","acceptedAnswer":{"@type":"Answer","text":"Oui, entre professionnels, quand le message concerne l'activité du destinataire. Il sait qui lui écrit et peut refuser les prochains messages. On applique les refus tout de suite."}},
 {"@type":"Question","name":"Que se passe-t-il si j'arrête ?","acceptedAnswer":{"@type":"Answer","text":"On fait le point ensemble à 3 mois. Ensuite, un mois de préavis. Au mois, vous ne devez plus rien après le préavis. À la commission, notre part reste due sur les ventes signées avec les entreprises déjà contactées, dans les 12 mois qui suivent le premier contact."}}
 ]}]}
@@ -131,7 +133,7 @@ header.top .btn{min-height:42px;padding:0 18px;font-size:14px}
 .hero{padding-block:clamp(24px,3.5vw,48px) clamp(56px,8vw,96px)}
 .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(32px,6vw,88px);align-items:end}
 .hero h1{font-size:clamp(36px,4.3vw,62px);line-height:1.03;letter-spacing:-.032em}
-.hero h1 em{font-style:normal;color:var(--accent-d)}
+.hero h1 em{display:block;font-style:normal;color:var(--accent-d)}
 .hero .lead{margin-top:26px}
 .hero-form .btn{grid-column:1/-1}
 .hero-form{margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:700px}
@@ -316,6 +318,12 @@ header.top .btn{min-height:42px;padding:0 18px;font-size:14px}
 
 
 .alt{background:var(--bg2)}
+.visage{padding-top:0}
+.main-g .lead{margin-top:18px}
+.main-g ul{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:36px clamp(28px,4vw,56px)}
+.main-g li{color:var(--muted);border-top:2px solid var(--ink2);padding-top:16px}
+.main-g li b{display:block;color:var(--ink2);font:700 20px/1.3 var(--f-display);margin-bottom:6px}
+@media (max-width:860px){.main-g ul{grid-template-columns:1fr;gap:24px;margin-top:30px}}
 /* 8. pour quelles entreprises : un index */
 .index{border-top:2px solid var(--ink)}
 .index li{list-style:none;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line);transition:padding .35s var(--sortie),color .25s}
@@ -561,6 +569,16 @@ Hélène, Domaine de Morvalle</div>
     </div>
   </section>
 
+  <section class="visage">
+    <div class="wrap founder">
+      <img src="/assets/nv-aurelien.jpg" alt="Aurélien Ruotte, fondateur de Novyance" width="300" height="300" loading="lazy">
+      <div>
+        <blockquote>« Cette méthode, on l'a d'abord rodée sur nos propres activités, puis pour nos premiers clients. On applique chez vous ce qu'on a appris chez nous. »</blockquote>
+        <div class="sig"><b>Aurélien Ruotte</b><span><a href="/pages/a-propos">Fondateur de Novyance</a>, à Lyon</span><span>Une question ? <a href="tel:+33786523681">07 86 52 36 81</a>, c'est lui qui répond.</span></div>
+      </div>
+    </div>
+  </section>
+
   <section class="alt" id="demarrage">
     <div class="wrap">
       <div class="sec-head">
@@ -593,6 +611,21 @@ Hélène, Domaine de Morvalle</div>
       </div>
       <p class="calcul"><b>Vous préférez payer selon vos ventes ?</b> C'est possible : à partir de 490 € une fois, puis 15 % HT des ventes signées avec les entreprises contactées, pendant 12 mois après le premier contact. À partir d'environ 3 300 € HT de ventes par mois, le forfait revient moins cher.</p>
       <p class="fine">Dans les deux cas : 3 mois, puis un mois de préavis. Un seul client par métier et par zone. Volume de contacts écrit dans l'accord. Prix confirmé au devis. TVA non applicable, art. 293 B du CGI.</p>
+    </div>
+  </section>
+
+  <section class="main-g" id="garanties">
+    <div class="wrap">
+      <h2>Vous gardez la main</h2>
+      <p class="lead">Confier ses clients à quelqu'un, ça se décide en confiance. Voici ce qui est écrit dès le départ.</p>
+      <ul>
+        <li><b>Vous voyez avant de décider</b>Pour la prospection, votre exemple arrive d'abord. Vous décidez ensuite si on continue.</li>
+        <li><b>Aucun message sans votre accord</b>Vous validez les messages types et la liste des entreprises à ne jamais contacter.</li>
+        <li><b>Le prix est écrit</b>Il est confirmé au devis. Rien ne s'ajoute sans votre oui.</li>
+        <li><b>Une seule personne en face</b>Aurélien prépare votre dossier, le suit et répond au téléphone.</li>
+        <li><b>Pas de concurrent à côté</b>En prospection, on prend un seul client par métier et par zone.</li>
+        <li><b>On sait dire non</b>Si on ne peut pas vous aider, on vous le dit dès le premier appel.</li>
+      </ul>
     </div>
   </section>
 
@@ -652,16 +685,6 @@ Hélène, Domaine de Morvalle</div>
     </div>
   </section>
 
-  <section class="alt">
-    <div class="wrap founder">
-      <img src="/assets/nv-aurelien.jpg" alt="Aurélien Ruotte, fondateur de Novyance" width="300" height="300" loading="lazy">
-      <div>
-        <blockquote>« Cette méthode, on l'a d'abord rodée sur nos propres activités, puis pour nos premiers clients. On applique chez vous ce qu'on a appris chez nous. »</blockquote>
-        <div class="sig"><b>Aurélien Ruotte</b><span><a href="/pages/a-propos">Fondateur de Novyance</a>, à Lyon</span></div>
-      </div>
-    </div>
-  </section>
-
   <section id="questions">
     <div class="wrap">
       <div class="sec-head">
@@ -672,6 +695,8 @@ Hélène, Domaine de Morvalle</div>
         <details><summary>C'est un robot qui écrit à mes prospects ?</summary><p>Un agent IA prépare et envoie les messages. Vous validez les messages types avant le premier envoi. Aurélien répond aux intéressés.</p></details>
         <details><summary>À la commission, comment savoir qu'une vente vient de vous ?</summary><p>On tient un registre daté de chaque entreprise contactée, et vous y avez accès. Si vous signez avec l'une d'elles dans les 12 mois après notre premier contact, la vente compte.</p></details>
         <details><summary>Combien de clients vais-je avoir ?</summary><p>On ne vous donnera pas de chiffre, parce que personne ne peut le connaître d'avance. On fixe un volume de contacts, on mesure les réponses et on vous montre les résultats chaque mois.</p></details>
+        <details><summary>Et si ça ne marche pas chez moi ?</summary><p>On le voit ensemble dans les bilans : contacts, réponses, rendez-vous. Si votre métier ou votre message ne prend pas, on change de cible ou de texte. Au bout de 3 mois, vous décidez de continuer ou d'arrêter, avec un mois de préavis.</p></details>
+        <details><summary>Est-ce que ça peut abîmer mon image ?</summary><p>C'est pour ça que vous validez les messages types et que vous donnez les noms à ne pas contacter. On écrit à peu d'entreprises, avec une vraie raison de les contacter. Celles qui disent non ne reçoivent plus rien.</p></details>
         <details><summary>A-t-on le droit de prospecter par mail ?</summary><p>Oui, entre professionnels, quand le message concerne l'activité du destinataire. Il sait qui lui écrit et peut refuser les prochains messages. On applique les refus tout de suite.</p></details>
         <details><summary>Que se passe-t-il si j'arrête ?</summary><p>On fait le point ensemble à 3 mois. Ensuite, un mois de préavis. Au mois, vous ne devez plus rien après le préavis. À la commission, notre part reste due sur les ventes signées avec les entreprises déjà contactées, dans les 12 mois qui suivent le premier contact.</p></details>
       </div>
