@@ -28,7 +28,7 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;g
 section{padding-block:clamp(40px,6vw,72px)}
 .lead{color:var(--muted);font-size:clamp(17px,1.5vw,19px);max-width:62ch;margin-top:16px}
 .mot{margin-top:28px;display:grid;grid-template-columns:56px 1fr;gap:14px;align-items:start;max-width:680px}
-.mot img{width:56px;height:56px;border-radius:50%;object-fit:cover}
+.mot img{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 25%}
 .mot p{font-size:16px}
 .mot b{display:block;font-size:14px;color:var(--muted);font-weight:500;margin-top:6px}
 .prospect{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(20px,4vw,40px);align-items:start}
@@ -92,7 +92,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
         <h1 id="t-titre">Votre exemple de prospection</h1>
         <p class="lead" id="t-lead"></p>
         <div class="mot" id="mot" hidden>
-          <img src="{{ 'nv-aurelien.jpg' | asset_url }}" alt="Aurélien Ruotte" width="56" height="56">
+          <img src="{{ 'nv-aurelien-avatar.svg' | asset_url }}" alt="Aurélien Ruotte" width="56" height="56">
           <div><p id="mot-texte"></p><b>Aurélien Ruotte, Novyance</b></div>
         </div>
       </div>
