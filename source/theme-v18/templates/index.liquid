@@ -144,6 +144,7 @@ header.top .btn{min-height:42px;padding:0 18px;font-size:14px}
 
 /* les deux métiers, côte à côte */
 .hero-t{max-width:940px}
+.porte,.porte .hero-form,.porte input,.porte .btn{min-width:0;max-width:100%}
 .portes{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:clamp(32px,4vw,52px)}
 .porte{background:var(--card);border-radius:var(--r);padding:clamp(24px,2.8vw,38px);box-shadow:inset 0 0 0 1px var(--line);display:flex;flex-direction:column}
 .porte h2{font-size:clamp(26px,2.5vw,34px)}
@@ -159,6 +160,7 @@ header.top .btn{min-height:42px;padding:0 18px;font-size:14px}
 .porte li a:hover{color:var(--rose)}
 .porte .btn{margin-top:auto}
 @media (max-width:860px){.portes{grid-template-columns:1fr}}
+@media (max-width:400px){.porte .hero-form .btn{padding-left:10px;padding-right:10px;font-size:14px;letter-spacing:-.01em}}
 /* la section e-commerce */
 .eco{background:var(--ink);color:var(--bg)}
 .eco .lead{color:color-mix(in srgb,var(--bg) 78%,transparent)}
@@ -212,6 +214,13 @@ header.top .btn{min-height:42px;padding:0 18px;font-size:14px}
 .formule li svg{width:16px;height:16px;margin-top:5px;color:var(--accent)}
 .formule .btn{margin-top:auto;align-self:flex-start}
 .calcul{margin-top:24px;font-size:18px;max-width:64ch}
+.embauche{margin-top:44px}
+.embauche h3{font-size:clamp(22px,2.2vw,28px)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+.duo>div{display:flex;flex-direction:column;gap:8px;background:var(--card);border-radius:var(--r);padding:clamp(18px,2.4vw,28px);box-shadow:inset 0 0 0 1px var(--line)}
+.duo>.nous{box-shadow:inset 0 0 0 2px var(--accent)}
+.duo b{font:700 clamp(28px,3.4vw,42px)/1.05 var(--f-display);letter-spacing:-.03em}
+@media (max-width:560px){.duo{grid-template-columns:1fr}}
 .index li a{text-decoration:none}
 .index li a:hover{color:var(--accent-d)}
 .formule.offre{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(28px,5vw,72px);align-items:center}
@@ -442,7 +451,7 @@ dialog .x{position:absolute;top:14px;right:16px;border:0;background:none;font-si
       <div class="portes">
         <div class="porte">
           <h2>Prospection commerciale</h2>
-          <p>Vous n'avez pas de commercial ? Nos agents IA repèrent les entreprises à contacter et leur écrivent en votre nom. Aurélien répond aux intéressées.</p>
+          <p>Vous êtes chez un client, et quelqu'un cherche déjà le suivant. Nos agents IA repèrent les entreprises, leur écrivent en votre nom et les relancent. Aurélien répond aux intéressées, vous allez aux rendez&#8209;vous.</p>
           {% form 'contact', id: 'f-demo', class: 'hero-form' %}<input type="hidden" name="contact[Demande]" value="Exemple sous 24 h (haut de page)"><label for="d-site" hidden>Adresse de votre site</label><input id="d-site" name="contact[Site]" placeholder="votre-site.fr" autocomplete="url" inputmode="url" required><label for="d-mail" hidden>Votre email</label><input id="d-mail" type="email" name="contact[email]" placeholder="vous@votre-site.fr" autocomplete="email" required><button class="btn" type="submit">Recevoir mon exemple sous 24 h</button><div class="hp" aria-hidden="true"><label for="f-demo-hp">Ne pas remplir</label><input type="text" id="f-demo-hp" name="_gotcha" tabindex="-1" autocomplete="off"></div>{% if form.errors %}<div class="ok-msg err">Une erreur s'est produite. Vérifiez votre adresse email, ou écrivez à contact@novyance.fr.</div>{% endif %}{% endform %}
           <p class="hero-note">Un vrai prospect, le mail qu'il recevrait et vos premières cibles. Demandé maintenant, votre exemple arrive avant <b data-limite-texte>demain</b>.</p>
           <p class="hero-note">Envie de payer selon vos ventes ? C'est possible, après une mise en route à partir de 490 €. Ou un forfait clé en main, dès 490 € par mois. <a href="#tarif">Voir l'offre</a></p>
@@ -598,8 +607,8 @@ Hélène, Domaine de Morvalle</div>
   <section id="tarif">
     <div class="wrap">
       <div class="sec-head">
-        <h2>Une offre, clé en main</h2>
-        <p class="lead">On s'occupe de chercher vos clients, du premier nom au rendez-vous. Vous signez, et vos ventes restent à vous.</p>
+        <h2>Vous travaillez. Pendant ce temps, on cherche votre prochain client.</h2>
+        <p class="lead">Toute la semaine, nos agents IA repèrent des entreprises, leur écrivent en votre nom et les relancent. Vous gardez le meilleur&nbsp;: le rendez&#8209;vous et la signature.</p>
       </div>
       <div class="formule forte offre">
         <div>
@@ -607,11 +616,17 @@ Hélène, Domaine de Morvalle</div>
           <p class="prix">À partir de<br><b>490 €</b> par mois</p>
           <a class="btn" href="#haut">Recevoir mon exemple</a>
         </div>
-        <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Un nombre d'entreprises contactées chaque mois, écrit dans l'accord</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>On écrit en votre nom, vous validez les messages types</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Chaque entreprise intéressée a une réponse sous 24 h ouvrées</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Les rendez-vous calés, vous n'avez plus qu'à y aller</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Un bilan écrit chaque mois : contacts, réponses, rendez-vous</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Mise en route comprise, aucune commission</li></ul>
+        <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Un nombre d'entreprises contactées chaque mois, écrit dans l'accord</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>On écrit en votre nom, vous validez les messages types</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Chaque entreprise intéressée a une réponse sous 24&nbsp;h ouvrées</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Les rendez-vous calés, vous n'avez plus qu'à y aller</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Un bilan écrit chaque mois&nbsp;: contacts, réponses et rendez&#8209;vous</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Mise en route comprise, aucune commission</li></ul>
       </div>
-      <p class="calcul"><b>Et si vous embauchiez ?</b> Un salarié payé 2 000 € brut vous coûte environ 2 250 € par mois, charges comprises, avant la prime, le téléphone et la formation. Il fait plus que nous : il négocie et suit vos clients. Nous, on fait la recherche et le premier contact, à partir de 490 €.</p>
-      <p class="fine">Coût calculé avec le simulateur de l'Urssaf, décembre 2026, CDI à temps plein.</p>
-      <p class="calcul"><b>Vous préférez payer selon vos ventes ?</b> C'est possible : à partir de 490 € une fois, puis 15 % HT des ventes signées avec les entreprises contactées, pendant 12 mois après le premier contact. À partir d'environ 3 300 € HT de ventes par mois, le forfait revient moins cher.</p>
+      <div class="embauche">
+        <h3>Et si vous embauchiez ?</h3>
+        <div class="duo">
+          <div><span>Un salarié à 2&nbsp;000&nbsp;€ brut</span><b>≈&nbsp;2&nbsp;250&nbsp;€</b><span>par mois, charges comprises. Il négocie et suit aussi vos clients.</span></div>
+          <div class="nous"><span>Novyance</span><b>dès 490&nbsp;€</b><span>par mois. La recherche, les messages et les premiers échanges.</span></div>
+        </div>
+        <p class="fine">Coût du salarié : simulateur de l'Urssaf, décembre 2026, CDI à temps plein, hors prime et matériel.</p>
+      </div>
+      <p class="calcul"><b>Vous préférez payer selon vos ventes ?</b> C'est possible : à partir de 490 € une fois, puis 15&nbsp;%&nbsp;HT des ventes signées avec les entreprises contactées, pendant 12 mois après le premier contact. À partir d'environ 3&nbsp;300&nbsp;€ HT de ventes par mois, le forfait revient moins cher.</p>
       <p class="fine">Dans les deux cas : 3 mois, puis un mois de préavis. Un seul client par métier et par zone. Volume de contacts écrit dans l'accord. Prix confirmé au devis. TVA non applicable, art. 293 B du CGI.</p>
     </div>
   </section>
