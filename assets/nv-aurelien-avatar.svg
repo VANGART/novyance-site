@@ -1,8 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 700" role="img" aria-label="Portrait dessiné d'Aurélien Ruotte">
 <rect width="520" height="700" fill="#FF9EBC"/>
 <circle cx="260" cy="300" r="215" fill="#FFC3D5"/>
-<!-- nuque -->
-<path d="M176 340C180 380 186 412 190 434C193 446 197 456 200 474H320C323 456 327 446 330 434C334 412 340 380 344 340Z" fill="#2E1D19"/>
 <!-- veste -->
 <path d="M28 700C34 590 66 540 140 512L214 474H306L380 512C454 540 486 590 492 700Z" fill="#1F4A43"/>
 <path d="M112 700C112 650 104 610 92 580M408 700C408 650 416 610 428 580" stroke="#143630" stroke-width="7" fill="none" stroke-linecap="round"/>
@@ -11,9 +9,9 @@
 <path d="M208 400H312V492L260 540L208 492Z" fill="#D99F7C"/>
 <path d="M208 430C236 462 284 462 312 430V462C284 488 236 488 208 462Z" fill="#BC805F"/>
 <path d="M204 474L260 530L316 474L330 520L286 700H234L190 520Z" fill="#fff"/>
-<path d="M243 524H277L271 556L284 700H236L249 556Z" fill="#251A1C"/>
-<path d="M206 470L260 528L228 562L190 500Z" fill="#fff" stroke="#DCE3EC" stroke-width="3" stroke-linejoin="round"/>
-<path d="M314 470L260 528L292 562L330 500Z" fill="#fff" stroke="#DCE3EC" stroke-width="3" stroke-linejoin="round"/>
+<path d="M222 480L260 548L298 480Z" fill="#D99F7C"/><path d="M260 548V700" stroke="#DCE3EC" stroke-width="4"/><circle cx="268" cy="590" r="4" fill="#C9D3DF"/><circle cx="268" cy="640" r="4" fill="#C9D3DF"/>
+<path d="M206 466L258 546L222 570L190 500Z" fill="#fff" stroke="#DCE3EC" stroke-width="3" stroke-linejoin="round"/>
+<path d="M314 466L262 546L298 570L330 500Z" fill="#fff" stroke="#DCE3EC" stroke-width="3" stroke-linejoin="round"/>
 <path d="M196 462L144 512L186 604L232 700H200L150 600Z" fill="#143630"/>
 <path d="M196 462L140 510L170 596L232 566Z" fill="#2B5F56"/>
 <path d="M324 462L380 510L350 596L288 566Z" fill="#2B5F56"/>
@@ -23,22 +21,29 @@
 <path d="M146 286C138 296 142 312 150 316M374 286C382 296 378 312 370 316" stroke="#BC805F" stroke-width="5" fill="none" stroke-linecap="round"/>
 <!-- visage -->
 <path d="M156 210C156 140 364 140 364 210V310C364 388 318 440 260 440C202 440 156 388 156 310Z" fill="#E8B28F"/>
+<!-- ombre et joues -->
+<path d="M322 172C352 184 364 200 364 226V310C364 388 318 440 260 440C304 420 338 380 342 310C344 262 340 210 322 172Z" fill="#D99F7C" opacity=".55"/>
+<ellipse cx="190" cy="312" rx="21" ry="13" fill="#EE8F7C" opacity=".45"/><ellipse cx="330" cy="312" rx="21" ry="13" fill="#EE8F7C" opacity=".45"/>
 <!-- barbe de deux jours -->
-<path d="M156 262C162 292 168 326 184 350C200 366 214 350 230 340C248 334 272 334 290 340C306 350 320 366 336 350C352 326 358 292 364 262V310C364 388 318 440 260 440C202 440 156 388 156 310Z" fill="#7A5445" opacity=".7"/>
-<path d="M238 388C246 384 274 384 282 388C280 402 270 408 260 408C250 408 240 402 238 388Z" fill="#4A2F27" opacity=".55"/>
-<!-- bouche -->
-<path d="M226 362C242 356 278 356 294 362C286 382 234 382 226 362Z" fill="#CF8373"/>
-<path d="M227 363C248 368 272 368 293 363" stroke="#7E443B" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M156 262C162 296 168 330 186 352C200 366 212 352 228 342C246 334 274 334 292 342C308 352 320 366 334 352C352 330 358 296 364 262V310C364 388 318 440 260 440C202 440 156 388 156 310Z" fill="#8C5740" opacity=".6"/>
+<path d="M242 402C250 398 270 398 278 402C276 412 268 417 260 417C252 417 244 412 242 402Z" fill="#4A2A20" opacity=".6"/>
+<!-- sourire -->
+<path d="M212 354C238 362 282 362 308 354C302 384 284 394 260 394C236 394 218 384 212 354Z" fill="#7A332D"/>
+<path d="M219 357C242 363 278 363 301 357C298 368 292 374 286 376C268 379 252 379 234 376C228 374 222 368 219 357Z" fill="#fff"/>
+<path d="M202 350C205 355 209 357 213 357M318 350C315 355 311 357 307 357" stroke="#7E443B" stroke-width="4" fill="none" stroke-linecap="round"/>
 <!-- moustache -->
-<path d="M260 334C246 326 230 332 220 344C214 352 210 360 208 370C222 366 240 361 260 361C280 361 298 366 312 370C310 360 306 352 300 344C290 332 274 326 260 334Z" fill="#2E1D19"/>
+<path d="M260 336C248 326 232 330 222 340C216 346 208 349 199 347C204 358 216 363 230 361C242 360 252 358 260 358C268 358 278 360 290 361C304 363 316 358 321 347C312 349 304 346 298 340C288 330 272 326 260 336Z" fill="#2E1D19"/>
 <!-- nez -->
 <path d="M262 252C266 280 274 296 274 306C274 318 246 318 244 308" stroke="#BC805F" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <!-- yeux -->
-<path d="M188 262C198 249 224 249 234 263C222 273 200 273 188 262Z" fill="#fff"/><path d="M286 263C296 249 322 249 332 262C320 273 298 273 286 263Z" fill="#fff"/>
-<circle cx="212" cy="261" r="11" fill="#3F9A5F" stroke="#256B40" stroke-width="2"/><circle cx="212" cy="261" r="4.800" fill="#1B1210"/><circle cx="308" cy="261" r="11" fill="#3F9A5F" stroke="#256B40" stroke-width="2"/><circle cx="308" cy="261" r="4.800" fill="#1B1210"/>
-<circle cx="215" cy="258" r="2.600" fill="#fff"/><circle cx="311" cy="258" r="2.600" fill="#fff"/>
-<path d="M186 262C198 247 224 247 236 263M284 263C296 247 322 247 334 262" stroke="#2E1D19" stroke-width="5" fill="none" stroke-linecap="round"/>
-<path d="M178 238C196 222 220 224 240 235M342 238C324 222 300 224 280 235" stroke="#2E1D19" stroke-width="13" fill="none" stroke-linecap="round"/>
+<path d="M187 266C196 248 225 248 235 266C222 273 200 273 187 266Z" fill="#fff"/><path d="M285 266C295 248 324 248 333 266C320 273 298 273 285 266Z" fill="#fff"/>
+<circle cx="212" cy="261" r="10.500" fill="#3F9A5F" stroke="#256B40" stroke-width="2"/><circle cx="212" cy="261" r="5" fill="#1B1210"/>
+<circle cx="308" cy="261" r="10.500" fill="#3F9A5F" stroke="#256B40" stroke-width="2"/><circle cx="308" cy="261" r="5" fill="#1B1210"/>
+<circle cx="216" cy="257" r="3.200" fill="#fff"/><circle cx="312" cy="257" r="3.200" fill="#fff"/>
+<path d="M190 270C202 266 222 266 233 270C228 277 196 277 190 270ZM287 270C299 266 319 266 330 270C325 277 293 277 287 270Z" fill="#E8B28F"/>
+<path d="M184 266C196 246 226 246 237 266M283 266C294 246 324 246 336 266" stroke="#2E1D19" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M182 262L176 257M338 262L344 257" stroke="#BC805F" stroke-width="3.500" stroke-linecap="round"/>
+<path d="M181 236C196 219 220 217 239 227M339 236C324 219 300 217 281 227" stroke="#2E1D19" stroke-width="11" fill="none" stroke-linecap="round"/>
 <!-- tempes degradees -->
 <path d="M156 276C150 244 152 214 160 190L186 186C174 212 166 244 162 280Z" fill="#5B3D32"/>
 <path d="M364 276C370 244 368 214 360 190L334 186C346 212 354 244 358 280Z" fill="#5B3D32"/>
