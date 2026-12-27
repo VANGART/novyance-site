@@ -1,6 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 700" role="img" aria-label="Portrait dessiné d'Aurélien Ruotte">
 <rect width="520" height="700" fill="#FF9EBC"/>
 <circle cx="260" cy="300" r="215" fill="#FFC3D5"/>
+<!-- mulet -->
+<path d="M190 380C192 406 190 428 176 446C186 449 196 446 202 441L204 474H316L318 441C324 446 334 449 344 446C330 428 328 406 330 380Z" fill="#2E1D19"/>
 <!-- veste -->
 <path d="M28 700C34 590 66 540 140 512L214 474H306L380 512C454 540 486 590 492 700Z" fill="#1F4A43"/>
 <path d="M112 700C112 650 104 610 92 580M408 700C408 650 416 610 428 580" stroke="#143630" stroke-width="7" fill="none" stroke-linecap="round"/>
