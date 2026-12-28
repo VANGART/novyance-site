@@ -1,0 +1,14 @@
+{
+  "statut": "rédigé 28/12, daté 2027-01-28, en cours d'envoi",
+  "title": "Logiciel de gestion pour salon de coiffure : caisse et organisation",
+  "handle": "logiciel-gestion-salon-de-coiffure",
+  "author": "Aurélien Ruotte",
+  "templateSuffix": "nv",
+  "isPublished": false,
+  "publishDate": "2027-01-28T09:00:00+01:00",
+  "summary": "<p>Les logiciels de salon parlent surtout de caisse. Mais un salon, c'est aussi des rendez-vous, des fiches clientes, des produits et des clientes à relancer. Voici comment séparer la caisse certifiée de l'organisation, et choisir sans se tromper.</p>",
+  "metafields": [
+    {"namespace": "global", "key": "title_tag", "type": "single_line_text_field", "value": "Logiciel gestion salon de coiffure : caisse et organisation"},
+    {"namespace": "global", "key": "description_tag", "type": "single_line_text_field", "value": "Logiciel de gestion pour salon de coiffure : caisse certifiée, rendez-vous, fiches clientes, stock et relances. Comment choisir sans vous tromper."}
+  ]
+}
