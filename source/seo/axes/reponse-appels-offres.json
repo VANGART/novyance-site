@@ -3,8 +3,8 @@
  "axe": "services",
  "zone_ld": "FR",
  "lien": "Réponse aux appels d'offres",
- "title": "Réponse aux appels d'offres pour TPE, dès 590 € · Novyance",
- "description": "On trouve les marchés publics à votre taille, on monte le dossier et on écrit le mémoire technique avec vous. Dès 590 € le dossier.",
+ "title": "Réponse aux appels d'offres pour TPE, dès 390 € · Novyance",
+ "description": "On trouve les marchés publics à votre taille, on monte le dossier et on écrit le mémoire technique avec vous. Dès 390 € le dossier, puis 5 % si vous gagnez.",
  "kick": "Réponse aux appels d'offres",
  "h1": "Les marchés publics ne sont pas réservés aux gros",
  "lead": "Une école à repeindre, des bureaux à nettoyer, un site à refaire : des marchés sont à votre taille. Ce qui bloque, c'est le dossier. On le monte avec vous, du tri des annonces au dépôt.",
@@ -38,9 +38,9 @@
    ]
   ],
   "total": "Par dossier",
-  "prix": "dès 590 €",
-  "suite": "le dossier",
-  "note": "Recherche de marchés et deux dossiers simples chaque mois : dès 990 € par mois. Aucun pourcentage sur le marché gagné. TVA non applicable, article 293 B du CGI."
+  "prix": "dès 390 €",
+  "suite": "puis 5 % si c'est gagné",
+  "note": "Recherche de marchés et deux dossiers simples chaque mois : dès 990 € par mois. Dans les deux cas, 5 % si le marché est gagné, sur le montant HT facturé la première année, avec un plafond écrit au devis. Marché perdu : rien de plus. TVA non applicable, article 293 B du CGI."
  },
  "montre": {
   "h2": "Y aller, ou passer",
@@ -211,7 +211,7 @@
   ],
   [
    "Prenez-vous un pourcentage si on gagne ?",
-   "Non. Le prix du dossier est fixé avant, que vous gagniez ou non."
+   "Oui, 5 % du montant HT facturé la première année, avec un plafond écrit au devis. Si le marché est perdu, vous ne payez que le dossier."
   ],
   [
    "Vous répondez aussi aux appels d'offres privés ?",
@@ -219,5 +219,5 @@
   ]
  ],
  "service": "Aide à la réponse aux appels d'offres",
- "offre": "590"
+ "offre": "390"
 }
