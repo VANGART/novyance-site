@@ -62,6 +62,18 @@
      "/pages/prospection-marque-blanche",
      "Vous vendez la prospection à vos clients, on la fait.",
      "dès 390 € par mois"
+    ],
+    [
+     "Salon professionnel",
+     "#devis",
+     "Des rendez-vous calés avant le salon, des relances juste après.",
+     "au devis"
+    ],
+    [
+     "Vente sur Ankorstore et Faire",
+     "#devis",
+     "Votre catalogue mis en ligne et suivi sur ces places de marché pour boutiques.",
+     "au devis"
     ]
    ]
   ],
@@ -79,6 +91,18 @@
      "/pages/sav-externalise",
      "On répond à vos clients avec vos règles et votre ton.",
      "dès 390 € par mois"
+    ],
+    [
+     "Dossier d'aide ou de subvention",
+     "#devis",
+     "On cherche les aides possibles et on prépare le dossier.",
+     "au devis"
+    ],
+    [
+     "Fichier clients remis au propre",
+     "#devis",
+     "Doublons, adresses, historique : une liste enfin utilisable.",
+     "au devis"
     ]
    ]
   ],
@@ -119,6 +143,12 @@
      "/pages/avis-google-et-relance-clients",
      "Un message utile à ceux qui ont déjà acheté chez vous.",
      "dès 390 € la campagne"
+    ],
+    [
+     "Mails à vos clients",
+     "#devis",
+     "Un message utile par mois, écrit et envoyé en votre nom.",
+     "au devis"
     ]
    ]
   ],
@@ -142,6 +172,12 @@
      "/pages/fiches-produits-shopify",
      "Textes, traductions et référencement, par lots.",
      "dès 9 € la fiche"
+    ],
+    [
+     "Vendre sur Amazon",
+     "/pages/vendre-sur-amazon",
+     "Vos fiches, vos stocks et vos avis suivis.",
+     "au devis"
     ]
    ]
   ],
@@ -170,6 +206,18 @@
      "Publicité en ligne",
      "#devis",
      "Mise en place et suivi de vos campagnes. Le budget est payé directement à la plateforme.",
+     "au devis"
+    ],
+    [
+     "Fiche Google",
+     "#devis",
+     "Horaires, photos, services : à jour toute l'année.",
+     "au devis"
+    ],
+    [
+     "Publications LinkedIn",
+     "#devis",
+     "On vous interroge 20 minutes, on écrit vos publications du mois.",
      "au devis"
     ]
    ]
@@ -281,7 +329,7 @@
  "essai": {
   "titre": "Par où commencer ?",
   "champ": "Besoin",
-  "place": "Ce qui vous manque, en une phrase",
+  "place": "Ce qui vous manque",
   "bouton": "Recevoir une réponse",
   "promesse": "Sous 24 h ouvrées, par mail : le service utile, son prix, ou un non si on ne peut pas aider."
  }

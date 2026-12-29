@@ -116,7 +116,7 @@
  "essai": {
   "titre": "Votre tâche la plus longue, testée",
   "champ": "Tâche",
-  "place": "La tâche qui vous prend le plus de temps",
+  "place": "La tâche la plus longue",
   "bouton": "Savoir si l'IA peut la faire",
   "promesse": "Sous 24 h ouvrées, par mail : oui, non ou en partie, avec la méthode en quelques lignes."
  },

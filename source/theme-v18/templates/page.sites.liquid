@@ -172,13 +172,16 @@ details p{padding:0 0 22px;color:var(--muted);max-width:68ch}
 
 /* contact */
 .end{padding:clamp(64px,9vw,112px) 0;background:var(--bg2)}
+.end-g>*{min-width:0}
 .end-g{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,64px);align-items:start}
 .end .lead{margin-top:18px}
 .end .tel{display:inline-block;margin-top:26px;font:700 28px/1 var(--f-display);letter-spacing:-.02em;text-decoration:none;color:var(--ink2)}
 .end .tel:hover{color:var(--accent-d)}
 .end .qui{margin-top:10px;font-size:15px;color:var(--muted)}
 form{display:grid;gap:12px;background:var(--card);border-radius:var(--r);padding:28px}
-.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:480px),(min-width:961px) and (max-width:1160px){.row2{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:480px){form{padding:20px}input,select,textarea{padding-inline:14px}}
 input,select,textarea{font:400 16px/1.3 var(--f-body);color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:14px;min-height:54px;padding:14px 18px;width:100%;min-width:0}
 textarea{min-height:110px;resize:vertical}
 input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent)}
@@ -194,7 +197,7 @@ footer a{text-decoration:none}
 footer a:hover{color:var(--accent-d)}
 
 @media (max-width:960px){
-  .top .wrap,.ex-grid,.end-g{grid-template-columns:1fr}
+  .top .wrap,.ex-grid,.end-g{grid-template-columns:minmax(0,1fr)}
   .devis{transform:none;max-width:520px}
   .frise{display:none}
   .etapes{grid-template-columns:1fr;gap:22px;border-left:2px solid var(--bg2);padding-left:20px}
@@ -414,7 +417,7 @@ footer a:hover{color:var(--accent-d)}
           <label for="s-mail" hidden>Email</label><input id="s-mail" type="email" name="contact[email]" placeholder="Email" autocomplete="email" required>
           <label for="s-tel" hidden>Téléphone</label><input id="s-tel" type="tel" name="contact[Telephone]" placeholder="Téléphone" autocomplete="tel">
         </div>
-        <label for="s-site" hidden>Site actuel</label><input id="s-site" name="contact[Site actuel]" placeholder="Votre site actuel, s'il existe" inputmode="url">
+        <label for="s-site" hidden>Site actuel</label><input id="s-site" name="contact[Site actuel]" placeholder="Votre site, si besoin" inputmode="url">
         <label for="s-msg" hidden>Votre besoin</label><textarea id="s-msg" name="contact[body]" placeholder="En deux lignes : ce que vous faites, où, et ce que le site doit vous apporter."></textarea>
         <button class="btn" type="submit">Recevoir mon devis sous 24 h</button>
         <p class="mini">Vos coordonnées servent seulement à vous répondre.</p>

@@ -153,20 +153,43 @@ def deux_axes(t):
         h = re.sub(r'<a href="/">(?:Accueil|Prospection)</a>', haut, h, count=1) if re.search(r'<div class="rt">\s*<a href="/">', h) else h.replace('<div class="rt">', '<div class="rt">\n      ' + haut, 1)
         return h
     t = re.sub(r'<header>.*?</header>', entete, t, count=1, flags=re.S)
-    def pied(m):
-        p = m.group(0)
-        manque = [(u, l) for u, l in PIED if 'href="%s"' % u not in p]
-        if not manque:
-            return p
-        ligne = '<div class="wrap axes-pied" style="display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:flex-start;padding-bottom:18px;font-size:13px">%s</div>' % "".join(
-            '<a href="%s" style="color:inherit;text-decoration:none;padding:6px 0;min-height:32px;display:inline-flex;align-items:center">%s</a>' % (u, l) for u, l in PIED)
-        return re.sub(r'(<footer[^>]*>)', lambda k: k.group(1) + "\n  " + ligne, p, count=1)
-    return re.sub(r'<footer.*?</footer>', pied, t, count=1, flags=re.S)
+    return re.sub(r'<footer.*?</footer>', lambda m: pied_de_page(), t, count=1, flags=re.S)
+
+
+# pied de page rangé par besoin, le même partout (accueil compris)
+COLONNES = [
+    ("Trouver des clients", ["prospection-automatisee", "agence-prospection-b2b-lyon", "commercial-externalise", "trouver-des-revendeurs", "reponse-appels-offres", "prospection-marque-blanche",
+                             "trouver-clients-climatisation", "trouver-clients-entreprise-nettoyage", "trouver-clients-production-video"]),
+    ("Vendre en ligne", ["gestion-e-commerce", "creation-site-e-commerce", "agence-e-commerce-lyon", "agence-shopify-lyon", "referencement-shopify", "fiches-produits-shopify", "vendre-sur-amazon"]),
+    ("Gagner du temps", ["gestion-revendeurs", "sav-externalise", "logiciel-relance-devis", "avis-google-et-relance-clients", "facture-electronique-tpe", "formation-ia-entreprise-lyon", "logiciel-traiteur", "standard-telephonique-ia"]),
+]
+
+
+def pied_de_page():
+    noms = dict(PIED)
+    lien = lambda u, l: '<li><a href="%s">%s</a></li>' % (u, l)
+    cols = [(titre, [("/pages/" + s, noms["/pages/" + s]) for s in slugs if "/pages/" + s in noms]) for titre, slugs in COLONNES]
+    cols[2][1].extend([("/pages/outils-metier", "Outils sur mesure"), ("/pages/automatisation-ia-entreprise", "Automatisation et IA")])
+    cols.append(("Novyance", [("/pages/nos-services", "Tous nos services"), ("/pages/site-internet", "Sites internet"), ("/pages/a-propos", "Qui est Novyance"), ("/blogs/blog", "Blog"),
+                              ("/pages/apporteurs-affaires", "Devenir apporteur d'affaires"), ("mailto:contact@novyance.fr", "contact@novyance.fr"), ("tel:+33786523681", "07 86 52 36 81")]))
+    return ('<footer class="pied"><style>'
+            '.pied{padding:48px 0 32px;font-size:14px}.pied .wrap{display:block;border-top:0}.pied nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 28px}'
+            '.pied b{display:block;font-size:15px;margin-bottom:8px}.pied ul{list-style:none;margin:0;padding:0}.pied li{margin:0;padding:0}'
+            '.pied a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;min-height:32px;line-height:1.3}.pied a:hover{text-decoration:underline;color:inherit}'
+            '.pied .bas{margin:32px 0 0;padding-top:18px;border-top:1px solid color-mix(in srgb,currentColor 25%%,transparent);font-size:13px;line-height:2}'
+            '@media (max-width:860px){.pied nav{grid-template-columns:repeat(2,minmax(0,1fr))}.pied a{min-height:40px}}</style>'
+            '<div class="wrap"><nav aria-label="Toutes les pages">%s</nav>'
+            '<p class="bas">Novyance, Lyon 7e · SIRET 940 553 043 00032 · TVA non applicable, art. 293 B du CGI · <a href="/pages/mentions-legales">Mentions légales</a> · <a href="/pages/cgv">CGV</a> · <a href="/pages/confidentialite">Confidentialité</a></p></div></footer>'
+            % "".join('<div><b>%s</b><ul>%s</ul></div>' % (x, "".join(lien(u, l) for u, l in y)) for x, y in cols))
 
 
 def ecrire(sortie, url, contenu):
     if url != "/":  # l'accueil a son propre menu et son propre pied de page
         contenu = deux_axes(contenu)
+    else:
+        contenu = re.sub(r'<footer.*?</footer>', lambda m: pied_de_page(), contenu, count=1, flags=re.S)
+    # textes secondaires assez foncés pour être lus (les pages reprises de Shopify gardaient un brun trop pâle)
+    contenu = re.sub(r"(--(?:muted|soft)\s*:\s*rgba\(72,\s*39,\s*25,\s*)\.\d+\)", r"\1.78)", contenu)
     dest = sortie / url.strip("/") / "index.html" if url != "/" else sortie / "index.html"
     # anti-spam : chaque formulaire de contact reçoit le champ piège « _gotcha » s'il n'en a pas (la fonction contact l'ignore si rempli)
     piege = '<div style="position:absolute;left:-9999px" aria-hidden="true"><label>Ne pas remplir<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>'
@@ -400,7 +423,7 @@ CSS_ESSAI = """
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .exf{margin-top:30px;padding:24px;max-width:620px}
 .exf-t{font:700 21px/1.2 var(--f-display);color:var(--ink2);margin:0}
-.exf-c{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.exf-c{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
 .exf .mini{margin:0}.exf-tel{margin:14px 0 0;font-size:15px;color:var(--muted)}
 .top .pour{margin-top:18px}
 .fictif{margin-top:16px;font-size:14px;color:var(--muted)}
@@ -430,6 +453,13 @@ CSS_ESSAI = """
 """
 
 
+PROCHES = {a: ["/pages/" + s for s in l] for a, l in {
+    "prospection": ["prospection-automatisee", "trouver-des-revendeurs", "reponse-appels-offres", "commercial-externalise", "prospection-marque-blanche", "nos-services", "agence-prospection-b2b-lyon"],
+    "ecommerce": ["gestion-e-commerce", "sav-externalise", "fiches-produits-shopify", "referencement-shopify", "trouver-des-revendeurs", "nos-services", "creation-site-e-commerce"],
+    "outils": ["logiciel-relance-devis", "facture-electronique-tpe", "avis-google-et-relance-clients", "formation-ia-entreprise-lyon", "prospection-automatisee", "nos-services"],
+    "services": ["nos-services", "prospection-automatisee", "gestion-revendeurs", "sav-externalise", "reponse-appels-offres", "logiciel-relance-devis", "facture-electronique-tpe"]}.items()}
+
+
 def pages_axes(sortie):
     """Pages des deux axes (prospection, e-commerce) : gabarit page.sites + textes de seo/axes/*.json."""
     ordre = [u for u, _ in PIED]
@@ -457,11 +487,9 @@ def pages_axes(sortie):
                  % ("".join("<li>%s</li>" % e(x) for x in d["oui"]), "Ça reste chez vous" if d["axe"] == "prospection" else "À part ou chez vous", "".join("<li>%s</li>" % e(x) for x in d["non"])))
         faq = ('<section class="faq"><div class="wrap"><h2>Les questions qu\'on nous pose<span class="dot">.</span></h2><div class="faq-l">%s</div></div></section>'
                % "".join("<details><summary>%s</summary><p>%s</p></details>" % (e(q), e(r)) for q, r in d["faq"]))
-        def liste(debut, fin):
-            return "".join('<li><a href="%s">%s</a></li>' % (u, e(l)) for u, l in PIED[debut:fin] if u != url)
-        voisins = ('<section class="voisins"><div class="wrap"><h2>À voir aussi<span class="dot">.</span></h2><div class="voisins-g"><div><h3>Trouver des clients</h3><ul>%s</ul></div><div><h3>Vendre en ligne</h3><ul>%s<li><a href="/pages/boutique-en-ligne-commercant">Boutique en ligne pour commerçant</a></li></ul></div>'
-                   '<div><h3>Et aussi</h3><ul><li><a href="/pages/site-internet">Sites internet</a></li><li><a href="/pages/outils-metier">Outils sur mesure</a></li>%s<li><a href="/pages/automatisation-ia-entreprise">Automatisation et IA</a></li><li><a href="/blogs/blog">Blog</a></li></ul></div></div></div></section>'
-                   % (liste(0, 7), liste(7, 13), liste(14, len(PIED))))
+        proches = [u for u in d.get("proches") or PROCHES[d["axe"]] if u != url and u not in ATTENTE][:6]
+        voisins = "" if url == "/pages/nos-services" else ('<section class="voisins"><div class="wrap"><h2>À voir aussi<span class="dot">.</span></h2><ul class="voisins-l">%s</ul></div></section>'
+                   % "".join('<li><a href="%s">%s</a></li>' % (u, e(dict(PIED).get(u, "Tous nos services"))) for u in proches))
         demo = lire(d["demo"]) if d.get("demo") else ""
         sommaire = ('<section class="somm"><div class="wrap"><h2>Tous les services<span class="dot">.</span></h2><div class="somm-g">%s</div></div></section>'
                     % "".join('<div><h3>%s</h3><ul>%s</ul></div>' % (e(g), "".join('<li><a href="%s"><b>%s</b></a><span>%s</span><em>%s</em></li>' % (u, e(n), e(x), e(p)) for n, u, x, p in [(n, "#devis", x, "au devis") if u in ATTENTE else (n, u, x, p) for n, u, x, p in l])) for g, l in d["sommaire"])) if d.get("sommaire") else ""
@@ -520,7 +548,7 @@ CSS_DEMO = """
 
 CSS_AXES = """
 .somm{padding:clamp(64px,9vw,120px) 0}
-.somm-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px clamp(28px,5vw,64px);margin-top:40px}
+.somm-g{columns:2;column-gap:clamp(28px,5vw,64px);margin-top:40px}.somm-g>div{break-inside:avoid;padding-bottom:44px}
 .somm h3{font-size:24px;color:var(--ink2);margin:0 0 6px}
 .somm ul{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink2)}
 .somm li{padding:16px 0;border-bottom:1px solid var(--line);color:var(--muted)}
@@ -528,7 +556,7 @@ CSS_AXES = """
 .somm li a:hover{color:var(--accent-d)}
 .somm li span,.somm li em{display:block;margin-top:3px}
 .somm li em{font-style:normal;font-weight:600;color:var(--accent-d)}
-@media (max-width:860px){.somm-g{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:860px){.somm-g{columns:1}}
 .top h1{font-size:clamp(38px,5.2vw,68px)}
 .fil{font-size:14px;color:var(--muted);margin-bottom:26px}
 .fil a{text-decoration:none}
@@ -601,6 +629,8 @@ CSS_SITES = """
 .sources{margin-top:28px;font-size:13px;color:var(--muted)}
 .voisins{padding:0 0 clamp(64px,9vw,112px)}
 .voisins-g{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:28px}
+.voisins-l{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;margin-top:28px!important}.voisins .voisins-l li{padding:0;border-bottom:1px solid var(--line)}.voisins .voisins-l a{display:flex;min-height:56px;align-items:center;border:0;font-weight:600}
+@media (max-width:700px){.voisins-l{grid-template-columns:minmax(0,1fr)}}
 .voisins h3{font-size:16px;margin-bottom:10px}
 .voisins ul{list-style:none;margin:0;padding:0}
 .voisins li{padding:6px 0}
