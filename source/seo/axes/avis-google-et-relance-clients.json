@@ -1,0 +1,112 @@
+{
+ "url": "/pages/avis-google-et-relance-clients",
+ "axe": "services",
+ "zone_ld": "FR",
+ "lien": "Avis Google et relance clients",
+ "title": "Avis Google et relance d'anciens clients · Novyance",
+ "description": "Demandez un avis Google à chaque client, répondez à tous, et reprenez contact avec ceux qui ont déjà acheté. Avis dès 59 € par mois, relance dès 390 €.",
+ "kick": "Avis Google et relance clients",
+ "h1": "Vos anciens clients sont vos meilleurs commerciaux",
+ "lead": "Un client content laisse rarement un avis si on ne le lui demande pas. Et il revient plus facilement quand on pense à lui. On s'occupe des deux, avec des messages que vous validez.",
+ "pour": "Pour <b>les commerces</b>, <b>les artisans</b>, <b>les instituts</b> et tous ceux qui ont déjà un fichier clients.",
+ "carte": {
+  "titre": "Le prix",
+  "sous": "Avis Google",
+  "lignes": [
+   [
+    "Demande d'avis à chaque client",
+    "compris"
+   ],
+   [
+    "Une relance, pas plus",
+    "compris"
+   ],
+   [
+    "Réponses préparées pour vous",
+    "compris"
+   ],
+   [
+    "Bilan chaque mois",
+    "compris"
+   ]
+  ],
+  "total": "Au mois",
+  "prix": "dès 59 €",
+  "suite": "par mois",
+  "note": "Relance d'anciens clients : dès 390 € la campagne, sur votre fichier. TVA non applicable, article 293 B du CGI."
+ },
+ "bloc": {
+  "h2": "Des avis vrais, une relance propre",
+  "intro": [
+   "On demande un avis à tous vos clients, pas seulement aux plus contents. Aucun cadeau en échange, aucun avis écrit à leur place.",
+   "Pour la relance, on écrit à vos clients au sujet de produits ou de services proches de ce qu'ils ont acheté. Chacun peut refuser la suite en un clic."
+  ],
+  "points": [
+   [
+    "Le bon moment",
+    "La demande part après la livraison ou la fin du chantier."
+   ],
+   [
+    "Une réponse à chaque avis",
+    "Préparée pour vous, y compris quand l'avis est mauvais."
+   ],
+   [
+    "Un fichier remis en ordre",
+    "Doublons et adresses mortes retirés avant l'envoi."
+   ],
+   [
+    "Une vraie raison d'écrire",
+    "Entretien à prévoir, nouveauté, saison : pas une promotion de plus."
+   ]
+  ]
+ },
+ "etapes": [
+  [
+   "Votre fichier",
+   "On regarde ce que vous avez et ce qu'on a le droit d'utiliser."
+  ],
+  [
+   "Les messages",
+   "On les écrit, vous les validez."
+  ],
+  [
+   "L'envoi",
+   "Par petits lots, depuis votre adresse."
+  ],
+  [
+   "Les réponses",
+   "Elles arrivent chez vous, avec un bilan écrit."
+  ]
+ ],
+ "oui": [
+  "Le tri du fichier",
+  "L'écriture des messages",
+  "Les envois",
+  "Les réponses aux avis, à valider"
+ ],
+ "non": [
+  "L'achat de fichiers",
+  "Les faux avis ou les avis payés",
+  "La vente à vos clients"
+ ],
+ "faq": [
+  [
+   "Pouvez-vous faire supprimer un mauvais avis ?",
+   "Seulement le signaler à Google s'il ne respecte pas ses règles. La décision revient à Google."
+  ],
+  [
+   "Combien d'avis vais-je obtenir ?",
+   "Personne ne peut le dire d'avance. On mesure les demandes envoyées et les avis reçus."
+  ],
+  [
+   "Ai-je le droit d'écrire à mes anciens clients ?",
+   "Oui, pour des produits ou services proches de leur achat, s'ils ont été informés et peuvent refuser facilement. On vérifie votre fichier avant."
+  ],
+  [
+   "Je n'ai pas de fichier clients. On fait comment ?",
+   "On part de vos factures ou de votre logiciel de caisse, si les coordonnées y sont."
+  ]
+ ],
+ "service": "Gestion des avis Google et relance de clients existants",
+ "offre": "59"
+}

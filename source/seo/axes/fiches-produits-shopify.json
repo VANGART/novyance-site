@@ -1,0 +1,112 @@
+{
+ "url": "/pages/fiches-produits-shopify",
+ "axe": "services",
+ "zone_ld": "FR",
+ "lien": "Fiches produits Shopify",
+ "title": "Rédaction de fiches produits Shopify, dès 5 € · Novyance",
+ "description": "Des fiches produits claires, relues et bien référencées pour votre boutique Shopify : textes, titres Google et traductions, par lots. Dès 5 € la fiche.",
+ "kick": "Fiches produits Shopify",
+ "h1": "Des fiches qui répondent avant qu'on demande",
+ "lead": "Taille, matière, usage, livraison : une bonne fiche lève les doutes et se trouve sur Google. On reprend votre catalogue par lots, avec vos informations et votre ton.",
+ "pour": "Pour <b>les boutiques Shopify</b> dont les fiches sont vides, trop courtes ou copiées du fournisseur.",
+ "carte": {
+  "titre": "Le prix",
+  "sous": "Par lot de fiches",
+  "lignes": [
+   [
+    "Description du produit",
+    "comprise"
+   ],
+   [
+    "Titre et description Google",
+    "compris"
+   ],
+   [
+    "Texte des images",
+    "compris"
+   ],
+   [
+    "Relecture",
+    "comprise"
+   ]
+  ],
+  "total": "Par fiche",
+  "prix": "dès 5 €",
+  "suite": "la fiche, par lot de 50",
+  "note": "Traduction et catalogues complexes au devis. TVA non applicable, article 293 B du CGI."
+ },
+ "bloc": {
+  "h2": "On n'invente rien sur vos produits",
+  "intro": [
+   "L'IA prépare une première version à partir de vos informations. Elle est ensuite relue.",
+   "S'il manque une matière ou une dimension, on vous la demande au lieu de la deviner."
+  ],
+  "points": [
+   [
+    "Un modèle pour toute la boutique",
+    "Les mêmes informations, au même endroit, sur chaque fiche."
+   ],
+   [
+    "Votre ton",
+    "On écrit cinq fiches, vous corrigez, on suit."
+   ],
+   [
+    "Des textes différents",
+    "Pas de copie du fournisseur ni de paragraphes répétés partout."
+   ],
+   [
+    "Rien n'est écrasé",
+    "Vos anciennes fiches sont sauvegardées avant l'import."
+   ]
+  ]
+ },
+ "etapes": [
+  [
+   "Cinq fiches pour voir",
+   "Sur vos vrais produits, pour régler le ton."
+  ],
+  [
+   "Vos informations",
+   "Un tableau simple à compléter si des données manquent."
+  ],
+  [
+   "Le lot",
+   "On écrit, on relit, vous validez."
+  ],
+  [
+   "La mise en ligne",
+   "Import dans Shopify après une sauvegarde."
+  ]
+ ],
+ "oui": [
+  "L'écriture et la relecture",
+  "Le référencement des fiches",
+  "L'import dans Shopify",
+  "La sauvegarde"
+ ],
+ "non": [
+  "Les photos",
+  "Les prix et les stocks",
+  "Les mentions obligatoires propres à votre secteur"
+ ],
+ "faq": [
+  [
+   "Google pénalise-t-il les textes écrits avec l'IA ?",
+   "Google juge l'utilité du contenu, pas l'outil. Les pages produites en masse sans valeur posent problème, d'où les vraies informations et la relecture."
+  ],
+  [
+   "Et si j'ai moins de 50 produits ?",
+   "C'est possible, avec un prix fixé au devis."
+  ],
+  [
+   "Travaillez-vous sur d'autres boutiques que Shopify ?",
+   "Oui, si votre outil permet d'importer un tableau de produits. On vérifie avant."
+  ],
+  [
+   "Mes ventes vont-elles augmenter ?",
+   "On ne peut pas le promettre. On peut comparer les visites et les ventes des fiches avant et après."
+  ]
+ ],
+ "service": "Rédaction de fiches produits",
+ "offre": "5"
+}

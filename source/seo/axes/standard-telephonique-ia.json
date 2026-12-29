@@ -1,0 +1,112 @@
+{
+ "url": "/pages/standard-telephonique-ia",
+ "axe": "services",
+ "zone_ld": "FR",
+ "lien": "Standard téléphonique IA",
+ "title": "Standard téléphonique IA pour artisans et PME · Novyance",
+ "description": "Vous ratez des appels sur chantier ou en rendez-vous ? Un standard téléphonique IA répond, note la demande et vous envoie le résumé. Dès 149 € par mois.",
+ "kick": "Standard téléphonique IA",
+ "h1": "Un appel manqué, c'est un client pour un autre",
+ "lead": "Quand vous ne pouvez pas décrocher, le standard répond, pose vos questions et vous envoie un résumé. Vous rappelez en sachant déjà de quoi il s'agit. Vos demandes par mail et par formulaire peuvent être traitées de la même façon.",
+ "pour": "Pour <b>les artisans</b>, <b>les garages</b>, <b>les entreprises de services</b> et tous ceux qui travaillent loin du téléphone.",
+ "carte": {
+  "titre": "Le prix",
+  "sous": "Standard téléphonique",
+  "lignes": [
+   [
+    "Accueil des appels manqués",
+    "compris"
+   ],
+   [
+    "Questions choisies avec vous",
+    "compris"
+   ],
+   [
+    "Résumé envoyé après l'appel",
+    "compris"
+   ],
+   [
+    "Corrections des réponses",
+    "compris"
+   ]
+  ],
+  "total": "Au mois",
+  "prix": "dès 149 €",
+  "suite": "par mois",
+  "note": "Réponse aux mails et aux formulaires seule : dès 99 € par mois. Mise en route et volume d'appels écrits au devis. TVA non applicable, article 293 B du CGI."
+ },
+ "bloc": {
+  "h2": "Ce qui se passe quand on vous appelle",
+  "intro": [
+   "Vous gardez votre numéro. Si vous ne décrochez pas, l'appel part vers le standard.",
+   "Il se présente comme un assistant automatique. Il ne promet ni prix ni délai que vous n'avez pas validé."
+  ],
+  "points": [
+   [
+    "Il pose les bonnes questions",
+    "Nom, adresse, besoin, urgence : la liste est écrite avec vous."
+   ],
+   [
+    "Il propose un créneau",
+    "Si vous ouvrez votre agenda, le rendez-vous se cale pendant l'appel."
+   ],
+   [
+    "Il sait passer la main",
+    "Un appel urgent ou une demande inhabituelle vous est signalé tout de suite."
+   ],
+   [
+    "Vos demandes écrites aussi",
+    "Un formulaire ou un mail reçoit une première réponse rapide, avec les questions utiles."
+   ]
+  ]
+ },
+ "etapes": [
+  [
+   "Vos appels types",
+   "On liste les demandes que vous recevez et les bonnes réponses."
+  ],
+  [
+   "Un essai sur votre ligne",
+   "Vous appelez vous-même et vous corrigez ce qui ne va pas."
+  ],
+  [
+   "Le renvoi d'appel",
+   "On l'active seulement quand l'essai vous convient."
+  ],
+  [
+   "Le suivi",
+   "On relit les échanges qui ont mal tourné et on corrige."
+  ]
+ ],
+ "oui": [
+  "L'écriture des réponses",
+  "Les essais avant le lancement",
+  "Le résumé de chaque appel",
+  "Les corrections"
+ ],
+ "non": [
+  "Votre abonnement téléphonique",
+  "Les appels que vous prenez vous-même",
+  "Le conseil technique à vos clients"
+ ],
+ "faq": [
+  [
+   "Mes clients sauront-ils qu'ils parlent à une IA ?",
+   "Oui. Le standard se présente comme un assistant automatique dès le début de l'appel."
+  ],
+  [
+   "Dois-je changer de numéro ?",
+   "Non. On utilise le renvoi d'appel de votre ligne actuelle. On vérifie avec votre opérateur qu'il est disponible."
+  ],
+  [
+   "Et si l'appelant veut parler à quelqu'un ?",
+   "Le standard prend son numéro et vous prévient, ou transfère l'appel si vous l'avez choisi."
+  ],
+  [
+   "Que deviennent les échanges ?",
+   "Ils servent à traiter la demande. La durée de conservation est fixée avec vous et l'appelant est informé."
+  ]
+ ],
+ "service": "Standard téléphonique et réponse aux demandes",
+ "offre": "99"
+}

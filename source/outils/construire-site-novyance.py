@@ -115,6 +115,7 @@ MENU = """<nav class="nvm" id="nvm" aria-label="Menu">
   <a href="/pages/site-internet">Sites internet<small>À partir de 400 €, en ligne en 10 jours ouvrés</small></a>
   <a href="/pages/outils-metier">Outils sur mesure<small>À partir de 590 €, puis 89 € par mois</small></a>
   <a href="/pages/automatisation-ia-entreprise">Automatisation et IA<small>Ce qui se répète, on l'automatise</small></a>
+  <a href="/pages/nos-services">Tous nos services<small>Standard, avis Google, formation, vidéo, publicité</small></a>
   <a href="/blogs/blog">Blog</a>
   <div class="nvm-ct">
     <a href="tel:+33786523681" class="nvm-tel">07 86 52 36 81</a>
@@ -129,7 +130,10 @@ PIED = [("/pages/prospection-automatisee", "Agence de prospection B2B"), ("/page
         ("/pages/gestion-e-commerce", "Gestion e-commerce"), ("/pages/agence-e-commerce-lyon", "Agence e-commerce à Lyon"),
         ("/pages/agence-shopify-lyon", "Agence Shopify à Lyon"), ("/pages/creation-site-e-commerce", "Création de site e-commerce"),
         ("/pages/referencement-shopify", "Référencement Shopify"), ("/pages/vendre-sur-amazon", "Vendre sur Amazon"),
-        ("/pages/a-propos", "Qui est Novyance"), ("/pages/logiciel-traiteur", "Logiciel pour traiteur")]
+        ("/pages/a-propos", "Qui est Novyance"), ("/pages/logiciel-traiteur", "Logiciel pour traiteur"),
+        ("/pages/nos-services", "Tous nos services"), ("/pages/standard-telephonique-ia", "Standard téléphonique IA"),
+        ("/pages/avis-google-et-relance-clients", "Avis Google et relance clients"), ("/pages/formation-ia-entreprise-lyon", "Formation IA à Lyon"),
+        ("/pages/prospection-marque-blanche", "Prospection en marque blanche"), ("/pages/fiches-produits-shopify", "Fiches produits Shopify")]
 
 
 def deux_axes(t):
@@ -352,7 +356,7 @@ def pages_axes(sortie):
     ordre = [u for u, _ in PIED]
     donnees = sorted((json.loads(f.read_text(encoding="utf-8")) for f in (RACINE / "seo/axes").glob("*.json")), key=lambda d: ordre.index(d["url"]))
     e = html.escape
-    tetes = {"prospection": ("Prospection", "/pages/prospection-automatisee"), "ecommerce": ("E-commerce", "/pages/gestion-e-commerce"), "outils": ("Outils sur mesure", "/pages/outils-metier")}
+    tetes = {"prospection": ("Prospection", "/pages/prospection-automatisee"), "ecommerce": ("E-commerce", "/pages/gestion-e-commerce"), "outils": ("Outils sur mesure", "/pages/outils-metier"), "services": ("Nos services", "/pages/nos-services")}
     urls = []
     for d in donnees:
         url, c, b = d["url"], d["carte"], d["bloc"]
@@ -377,9 +381,11 @@ def pages_axes(sortie):
             return "".join('<li><a href="%s">%s</a></li>' % (u, e(l)) for u, l in PIED[debut:fin] if u != url)
         voisins = ('<section class="voisins"><div class="wrap"><h2>À voir aussi<span class="dot">.</span></h2><div class="voisins-g"><div><h3>Trouver des clients</h3><ul>%s</ul></div><div><h3>Vendre en ligne</h3><ul>%s<li><a href="/pages/boutique-en-ligne-commercant">Boutique en ligne pour commerçant</a></li></ul></div>'
                    '<div><h3>Et aussi</h3><ul><li><a href="/pages/site-internet">Sites internet</a></li><li><a href="/pages/outils-metier">Outils sur mesure</a></li>%s<li><a href="/pages/automatisation-ia-entreprise">Automatisation et IA</a></li><li><a href="/blogs/blog">Blog</a></li></ul></div></div></div></section>'
-                   % (liste(0, 7), liste(7, 13), liste(14, 15)))
+                   % (liste(0, 7), liste(7, 13), liste(14, len(PIED))))
         demo = lire(d["demo"]) if d.get("demo") else ""
-        main = top + demo + bloc + etapes + perim + faq + voisins
+        sommaire = ('<section class="somm"><div class="wrap"><h2>Tous les services<span class="dot">.</span></h2><div class="somm-g">%s</div></div></section>'
+                    % "".join('<div><h3>%s</h3><ul>%s</ul></div>' % (e(g), "".join('<li><a href="%s"><b>%s</b></a><span>%s</span><em>%s</em></li>' % (u, e(n), e(x), e(p)) for n, u, x, p in l)) for g, l in d["sommaire"])) if d.get("sommaire") else ""
+        main = top + sommaire + demo + bloc + etapes + perim + faq + voisins
         t = re.sub(r'<section class="top">.*(?=<section class="end")', lambda m: main + "\n  ", t, count=1, flags=re.S)
         t = re.sub(r'<h2>Votre devis, demain.*?</p>', lambda m: '<h2>Parlons-en<span class="dot">.</span></h2><p class="lead">Dites-nous en deux lignes ce que vous vendez et ce qui vous manque. Aurélien vous répond sous 24 h ouvrées.</p>', t, count=1, flags=re.S)
         t = t.replace("Recevoir mon devis sous 24 h", "Envoyer ma demande").replace('class="g">Devis sous 24 h', 'class="g">Écrire').replace("Votre devis arrive sous 24 h, par mail.", "Aurélien vous répond sous 24 h ouvrées.")
@@ -433,6 +439,16 @@ CSS_DEMO = """
 
 
 CSS_AXES = """
+.somm{padding:clamp(64px,9vw,120px) 0}
+.somm-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px clamp(28px,5vw,64px);margin-top:40px}
+.somm h3{font-size:24px;color:var(--ink2);margin:0 0 6px}
+.somm ul{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink2)}
+.somm li{padding:16px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+.somm li a{color:var(--ink2);font-size:18px}
+.somm li a:hover{color:var(--accent-d)}
+.somm li span,.somm li em{display:block;margin-top:3px}
+.somm li em{font-style:normal;font-weight:600;color:var(--accent-d)}
+@media (max-width:860px){.somm-g{grid-template-columns:minmax(0,1fr)}}
 .top h1{font-size:clamp(38px,5.2vw,68px)}
 .fil{font-size:14px;color:var(--muted);margin-bottom:26px}
 .fil a{text-decoration:none}
@@ -527,6 +543,13 @@ LLMS = """# Novyance
 - [Gestion e-commerce](https://novyance.fr/pages/gestion-e-commerce) : clé en main (produits, référencement, mails aux clients, suivi technique et bilan) : à partir de 290 € par mois + un pourcentage de la marge sur les ventes en ligne, fixé au devis selon les produits, sans limite d'heures ni de produits. 3 mois, puis un mois de préavis.
 - [Création de site e-commerce](https://novyance.fr/pages/creation-site-e-commerce) : à partir de 690 €, puis dès 39 € par mois. Environ trois semaines. Suivi : engagement de 6 mois, puis un mois de préavis.
 - [Référencement Shopify et e-commerce](https://novyance.fr/pages/referencement-shopify) : à partir de 99 € par mois.
+
+- [Tous nos services](https://novyance.fr/pages/nos-services) : la liste complète, avec la vidéo et la publicité au devis.
+- [Standard téléphonique IA](https://novyance.fr/pages/standard-telephonique-ia) : à partir de 149 € par mois. Réponse aux mails et formulaires seule : à partir de 99 € par mois.
+- [Avis Google et relance d'anciens clients](https://novyance.fr/pages/avis-google-et-relance-clients) : à partir de 59 € par mois ; relance à partir de 390 € la campagne.
+- [Formation IA à Lyon](https://novyance.fr/pages/formation-ia-entreprise-lyon) : à partir de 690 € la demi-journée pour le groupe.
+- [Prospection en marque blanche](https://novyance.fr/pages/prospection-marque-blanche) : à partir de 390 € par mois et par client suivi.
+- [Fiches produits Shopify](https://novyance.fr/pages/fiches-produits-shopify) : à partir de 5 € la fiche, par lot de 50.
 
 ## Pages utiles
 
