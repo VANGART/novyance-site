@@ -1,0 +1,223 @@
+{
+ "url": "/pages/reponse-appels-offres",
+ "axe": "services",
+ "zone_ld": "FR",
+ "lien": "Réponse aux appels d'offres",
+ "title": "Réponse aux appels d'offres pour TPE, dès 590 € · Novyance",
+ "description": "On trouve les marchés publics à votre taille, on monte le dossier et on écrit le mémoire technique avec vous. Dès 590 € le dossier.",
+ "kick": "Réponse aux appels d'offres",
+ "h1": "Les marchés publics ne sont pas réservés aux gros",
+ "lead": "Une école à repeindre, des bureaux à nettoyer, un site à refaire : des marchés sont à votre taille. Ce qui bloque, c'est le dossier. On le monte avec vous, du tri des annonces au dépôt.",
+ "pour": "Pour <b>les artisans du bâtiment</b>, <b>le nettoyage</b>, <b>les espaces verts</b>, <b>les traiteurs</b> et <b>les studios de création</b>.",
+ "essai": {
+  "titre": "Un marché ouvert, à votre taille",
+  "champ": "Métier",
+  "place": "Votre métier et votre département",
+  "bouton": "Recevoir mon marché",
+  "promesse": "Sous 24 h ouvrées, par mail : un marché en cours, et notre avis : y aller ou passer. Si on n'en voit pas, on vous le dit."
+ },
+ "carte": {
+  "titre": "Le prix",
+  "sous": "Un dossier complet",
+  "lignes": [
+   [
+    "Lecture du règlement et avis",
+    "compris"
+   ],
+   [
+    "Papiers et formulaires",
+    "compris"
+   ],
+   [
+    "Mémoire technique écrit pour ce marché",
+    "compris"
+   ],
+   [
+    "Relecture et aide au dépôt",
+    "comprises"
+   ]
+  ],
+  "total": "Par dossier",
+  "prix": "dès 590 €",
+  "suite": "le dossier",
+  "note": "Recherche de marchés et deux dossiers simples chaque mois : dès 990 € par mois. Aucun pourcentage sur le marché gagné. TVA non applicable, article 293 B du CGI."
+ },
+ "montre": {
+  "h2": "Y aller, ou passer",
+  "lead": "Le plus rentable, c'est souvent le dossier qu'on ne fait pas.",
+  "fictif": "Exemple fictif : noms et situations inventés.",
+  "onglets": [
+   [
+    "On y va",
+    [
+     "Nettoyage de deux écoles",
+     [
+      "À 12 km de vos locaux",
+      "Prix : 40 % de la note, méthode : 60 %",
+      "Visite obligatoire mardi",
+      "Réponse dans 19 jours"
+     ]
+    ],
+    [
+     "Notre avis",
+     [
+      "À votre taille, et la méthode compte plus que le prix.",
+      "Votre point fort : la même équipe chaque jour. On en fait le cœur du mémoire.",
+      "À faire cette semaine : la visite et vos attestations."
+     ]
+    ]
+   ],
+   [
+    "À deux",
+    [
+     "Rénovation d'une mairie",
+     [
+      "Peinture et sols dans le même lot",
+      "Vous ne faites que la peinture",
+      "Réponse dans 24 jours"
+     ]
+    ],
+    [
+     "Notre avis",
+     [
+      "Seul, vous ne pouvez pas répondre à tout le lot.",
+      "Avec un solier que vous connaissez, le groupement est possible.",
+      "On vous dit quoi lui demander avant vendredi."
+     ]
+    ]
+   ],
+   [
+    "On passe",
+    [
+     "Entretien de 40 bâtiments",
+     [
+      "Trois références du même type demandées",
+      "Prix : 80 % de la note",
+      "Réponse dans 8 jours"
+     ]
+    ],
+    [
+     "Notre avis",
+     [
+      "Vous n'avez pas ces références et le prix décidera presque seul.",
+      "Le délai est trop court pour un bon dossier.",
+      "On garde votre temps pour le prochain."
+     ]
+    ]
+   ]
+  ]
+ },
+ "repere": {
+  "h2": "Trois façons de répondre",
+  "tetes": [
+   "Vous-même",
+   "Un outil d'IA seul",
+   "Novyance"
+  ],
+  "lignes": [
+   [
+    "Trouver le bon marché",
+    "Des alertes à trier",
+    "Des alertes à trier",
+    "Un tri, avec un avis"
+   ],
+   [
+    "Le mémoire technique",
+    "Des soirées",
+    "Vite écrit, souvent général",
+    "Écrit avec vos vrais chantiers"
+   ],
+   [
+    "Les pièces oubliées",
+    "Un vrai risque",
+    "À vérifier",
+    "Contrôlées avant le dépôt"
+   ],
+   [
+    "Après un refus",
+    "On passe à autre chose",
+    "Rien",
+    "On demande les motifs et on corrige"
+   ]
+  ]
+ },
+ "bloc": {
+  "h2": "Le jury doit vous reconnaître",
+  "intro": [
+   "Un mémoire copié se repère vite. On part de vos chantiers, de vos équipes, de votre matériel et des critères écrits dans le règlement.",
+   "L'IA aide à lire et à préparer. Aurélien écrit, et vous relisez tout. Rien d'inventé : une fausse référence peut vous coûter le marché."
+  ],
+  "points": [
+   [
+    "Une grille par critère",
+    "Chaque critère noté a sa réponse, au bon endroit."
+   ],
+   [
+    "Un dossier qui ressert",
+    "Vos attestations, références et photos sont rangées pour la suite."
+   ],
+   [
+    "Un rétroplanning",
+    "Qui fournit quoi, et quand."
+   ],
+   [
+    "Un retour après la décision",
+    "Gagné ou perdu, on regarde pourquoi."
+   ]
+  ]
+ },
+ "etapes": [
+  [
+   "Le tri",
+   "On lit le règlement et on vous donne notre avis."
+  ],
+  [
+   "Vos éléments",
+   "Une heure ensemble : équipe, méthode, chantiers."
+  ],
+  [
+   "Le dossier",
+   "On écrit, vous relisez, vous fixez les prix."
+  ],
+  [
+   "Le dépôt",
+   "On contrôle les pièces, vous validez et vous déposez avec nous."
+  ]
+ ],
+ "oui": [
+  "La recherche et le tri",
+  "Les formulaires",
+  "Le mémoire technique",
+  "Le contrôle avant dépôt"
+ ],
+ "non": [
+  "Vos prix",
+  "La signature et l'engagement",
+  "Les visites de site",
+  "Le conseil juridique"
+ ],
+ "faq": [
+  [
+   "Vous garantissez de gagner ?",
+   "Non, personne ne le peut. On vous garantit un avis franc avant de commencer et un dossier complet, si vos pièces arrivent à temps."
+  ],
+  [
+   "Combien de temps avant la date limite ?",
+   "Quinze jours, c'est confortable. En dessous d'une semaine, on refuse souvent, sauf dossier simple."
+  ],
+  [
+   "Je débute, je n'ai aucune référence publique.",
+   "Vos chantiers privés peuvent compter. On choisit des marchés où les exigences restent à votre portée."
+  ],
+  [
+   "Prenez-vous un pourcentage si on gagne ?",
+   "Non. Le prix du dossier est fixé avant, que vous gagniez ou non."
+  ],
+  [
+   "Vous répondez aussi aux appels d'offres privés ?",
+   "Oui, avec la même méthode."
+  ]
+ ],
+ "service": "Aide à la réponse aux appels d'offres",
+ "offre": "590"
+}

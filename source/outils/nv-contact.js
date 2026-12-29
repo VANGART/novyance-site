@@ -20,8 +20,11 @@
       if (bouton) bouton.disabled = true;
       var erreur = f.querySelector("[data-err]");
       if (erreur) erreur.hidden = true;
-      fetch(f.action, { method: "POST", headers: { "content-type": "application/json" },
-        body: JSON.stringify({ formulaire: f.id, page: location.pathname, champs: champs }) })
+      /* data-exemple : demande d'exemple de prospection, même circuit que l'accueil (Pilotage, onglet Exemples 24 h) */
+      var ex = f.getAttribute("data-exemple");
+      fetch(ex ? f.action.replace(/contact$/, "exemple") : f.action, { method: "POST", headers: { "content-type": "application/json" },
+        body: JSON.stringify(ex ? { action: "demande", site: champs.Site, email: champs.email, source: ex, hp: "" }
+          : { formulaire: f.id, page: location.pathname, champs: champs }) })
         .then(function (r) { if (!r.ok) throw new Error("erreur"); f.reset(); montrer(f, true); })
         .catch(function () { montrer(f, false); })
         .then(function () { if (bouton) bouton.disabled = false; });
@@ -33,7 +36,30 @@
     var m = f.querySelector(".nv-retour") || f.appendChild(document.createElement("div"));
     m.className = "ok-msg nv-retour" + (ok ? "" : " err");
     m.setAttribute("role", ok ? "status" : "alert");
-    m.textContent = ok ? "Demande reçue. Aurélien vous répond très vite, par mail."
+    m.textContent = ok ? f.getAttribute("data-merci") || "Demande reçue. Aurélien vous répond très vite, par mail."
       : "Une erreur s'est produite. Vérifiez votre adresse email, ou écrivez à contact@novyance.fr.";
   }
+
+  /* exemples en onglets */
+  [].forEach.call(document.querySelectorAll(".mo"), function (s) {
+    var b = [].slice.call(s.querySelectorAll(".mo-b button")), g = [].slice.call(s.querySelectorAll(".mo-g"));
+    function voir(n) { b.forEach(function (x, i) { x.setAttribute("aria-pressed", i === n); g[i].hidden = i !== n; }); }
+    b.forEach(function (x, i) { x.addEventListener("click", function () { voir(i); }); });
+    s.querySelector(".mo-b").hidden = false; voir(0);
+  });
+  /* calculettes : tout se passe sur l'écran du visiteur */
+  [].forEach.call(document.querySelectorAll("[data-calc]"), function (c) {
+    var e = function (x) { return x.toLocaleString("fr-FR") + " €"; };
+    function maj() {
+      var v = {}, r = {};
+      [].forEach.call(c.querySelectorAll("input"), function (i) {
+        v[i.name] = +i.value;
+        i.parentNode.querySelector("output").textContent = i.name === "m" || i.name === "p" ? e(+i.value) : i.value;
+      });
+      if (c.getAttribute("data-calc") === "devis") { r.dort = e(Math.round(v.n * v.m * v.s / 10 * 12)); r.un = e(v.m * 12) + " par an"; }
+      else { r.ca = e(v.n * v.p) + " par mois"; r.cout = "dès " + e(v.n * 390); r.reste = e(v.n * (v.p - 390)) + " par mois"; }
+      for (var k in r) c.querySelector('[data-r="' + k + '"]').textContent = r[k];
+    }
+    c.addEventListener("input", maj); maj();
+  });
 })();

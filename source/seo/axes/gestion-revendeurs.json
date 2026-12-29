@@ -1,0 +1,217 @@
+{
+ "url": "/pages/gestion-revendeurs",
+ "axe": "services",
+ "zone_ld": "FR",
+ "lien": "Gestion des revendeurs",
+ "title": "Gestion de revendeurs pour marques, dès 690 € · Novyance",
+ "description": "On suit vos boutiques au quotidien : commandes, réassort, questions, SAV et boutiques qui ne commandent plus. Dès 690 € par mois.",
+ "kick": "Gestion des revendeurs",
+ "h1": "Trouver une boutique, c'est le début",
+ "lead": "Ensuite, il faut répondre, suivre les commandes, régler les soucis et penser au réassort. On tient votre réseau de boutiques au quotidien, en votre nom. Vous fabriquez, vous expédiez, vous facturez.",
+ "pour": "Pour <b>les marques</b> et <b>les fabricants</b> vendus en boutique, sans personne pour suivre les revendeurs.",
+ "essai": {
+  "titre": "Vos boutiques endormies, à relancer",
+  "champ": "Site",
+  "place": "L'adresse de votre site",
+  "bouton": "Recevoir mon message",
+  "promesse": "Sous 24 h ouvrées, par mail : un message écrit pour une boutique qui ne commande plus."
+ },
+ "carte": {
+  "titre": "Le prix",
+  "sous": "Jusqu'à 30 boutiques suivies",
+  "lignes": [
+   [
+    "Réponses aux boutiques",
+    "comprises"
+   ],
+   [
+    "Suivi des commandes et du réassort",
+    "compris"
+   ],
+   [
+    "Soucis de livraison et retours",
+    "compris"
+   ],
+   [
+    "Bilan chaque mois",
+    "compris"
+   ]
+  ],
+  "total": "Au mois",
+  "prix": "dès 690 €",
+  "suite": "par mois",
+  "note": "Avec la recherche de nouvelles boutiques : dès 990 € par mois. Engagement de 3 mois, puis un mois de préavis. TVA non applicable, article 293 B du CGI."
+ },
+ "montre": {
+  "h2": "Une semaine avec vos boutiques",
+  "lead": "Trois situations courantes, et ce qu'on fait.",
+  "fictif": "Exemple fictif : noms et situations inventés.",
+  "onglets": [
+   [
+    "Réassort",
+    [
+     "Ce qu'on voit",
+     [
+      "Boutique à Annecy",
+      "Dernière commande il y a neuf semaines",
+      "D'habitude, elle commande toutes les six semaines"
+     ]
+    ],
+    [
+     "Ce qu'on écrit",
+     [
+      "Bonjour Claire,",
+      "Il doit vous rester peu de bougies figuier. Je vous prépare le même carton que la dernière fois, ou vous voulez essayer la nouvelle senteur ?"
+     ]
+    ]
+   ],
+   [
+    "Colis abîmé",
+    [
+     "Ce qu'on reçoit",
+     [
+      "« Trois tasses cassées à l'arrivée »",
+      "Photo jointe",
+      "Commande livrée hier"
+     ]
+    ],
+    [
+     "Ce qu'on fait",
+     [
+      "On répond à la boutique le jour même.",
+      "On prépare la réclamation auprès du transporteur avec la photo.",
+      "On vous propose le renvoi de trois tasses. Vous validez, vous expédiez."
+     ]
+    ]
+   ],
+   [
+    "Boutique silencieuse",
+    [
+     "Ce qu'on voit",
+     [
+      "Institut à Nantes",
+      "Une seule commande, en mars",
+      "Aucune réponse au dernier mail"
+     ]
+    ],
+    [
+     "Ce qu'on fait",
+     [
+      "On appelle pour comprendre : prix, place, conseil de vente ?",
+      "On note la vraie raison dans le suivi.",
+      "On vous propose une suite, ou on arrête de relancer."
+     ]
+    ]
+   ]
+  ]
+ },
+ "repere": {
+  "h2": "Trois façons de suivre vos boutiques",
+  "tetes": [
+   "Vous-même",
+   "Un commercial salarié",
+   "Novyance"
+  ],
+  "lignes": [
+   [
+    "Les questions du quotidien",
+    "Entre deux tâches",
+    "Entre deux visites",
+    "Traitées les jours ouvrés"
+   ],
+   [
+    "Le réassort",
+    "Quand la boutique y pense",
+    "Selon ses tournées",
+    "Suivi boutique par boutique"
+   ],
+   [
+    "Les visites en magasin",
+    "Quand vous pouvez",
+    "Oui",
+    "Non"
+   ],
+   [
+    "Le coût",
+    "Votre temps",
+    "Un salaire et des charges",
+    "Dès 690 € par mois"
+   ]
+  ]
+ },
+ "bloc": {
+  "h2": "Votre marque, vos règles",
+  "intro": [
+   "On travaille avec votre adresse, votre tarif et vos conditions. Une remise, un geste commercial ou un nouveau délai : c'est vous qui décidez.",
+   "Tout est noté dans un suivi que vous pouvez ouvrir à tout moment."
+  ],
+  "points": [
+   [
+    "Un suivi par boutique",
+    "Dernière commande, échanges, soucis, prochaine action."
+   ],
+   [
+    "Des réponses régulières",
+    "Les jours ouvrés, avec un délai écrit dans l'accord."
+   ],
+   [
+    "Les alertes utiles",
+    "Une boutique qui s'éloigne, un produit qui pose souvent problème."
+   ],
+   [
+    "Vos contacts restent à vous",
+    "Le fichier vous appartient et s'exporte à tout moment."
+   ]
+  ]
+ },
+ "etapes": [
+  [
+   "Votre réseau",
+   "Vos boutiques, vos tarifs, vos soucis habituels."
+  ],
+  [
+   "Les règles",
+   "Ce qu'on règle seul, ce qu'on vous demande."
+  ],
+  [
+   "La reprise",
+   "On se présente aux boutiques avec un message que vous validez."
+  ],
+  [
+   "Le quotidien",
+   "On suit, on répond, et vous recevez un bilan chaque mois."
+  ]
+ ],
+ "oui": [
+  "Les réponses aux boutiques",
+  "Le suivi des commandes",
+  "Le réassort",
+  "Les retours et réclamations"
+ ],
+ "non": [
+  "La fabrication et l'expédition",
+  "Vos prix et vos remises",
+  "La facturation",
+  "Les visites en magasin"
+ ],
+ "faq": [
+  [
+   "Pouvez-vous aussi trouver les boutiques ?",
+   "Oui. La recherche seule démarre à 490 € par mois, et l'ensemble recherche et suivi à 990 € par mois."
+  ],
+  [
+   "J'ai seulement dix boutiques. C'est trop tôt ?",
+   "Peut-être. On regarde ce qu'elles commandent. Si le suivi coûte plus qu'il ne rapporte, on vous le dit."
+  ],
+  [
+   "Vous négociez avec les boutiques ?",
+   "Non. On transmet vos conditions et les demandes. Vous décidez et vous signez."
+  ],
+  [
+   "Et si j'ai plus de 30 boutiques ?",
+   "Le prix est fixé au devis, selon le nombre de commandes et de messages."
+  ]
+ ],
+ "service": "Suivi et gestion d'un réseau de revendeurs",
+ "offre": "690"
+}

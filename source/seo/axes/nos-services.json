@@ -1,0 +1,288 @@
+{
+ "url": "/pages/nos-services",
+ "axe": "services",
+ "zone_ld": "FR",
+ "lien": "Nos services",
+ "title": "Tous nos services pour TPE et marques · Novyance",
+ "description": "Prospection, revendeurs, SAV, appels d'offres, facture électronique, relance de devis, avis Google, formation IA : tous nos services, avec leurs prix.",
+ "kick": "Nos services",
+ "h1": "Dites ce qui bloque, on vous dit quoi faire",
+ "lead": "Trouver des clients, puis s'en occuper. Répondre, relancer, suivre, livrer un dossier à l'heure : on fait aussi le quotidien. Chaque service se prend seul.",
+ "pour": "Pour <b>les artisans</b>, <b>les commerces</b>, <b>les marques</b> et <b>les entreprises de services</b>.",
+ "carte": {
+  "titre": "Les prix",
+  "sous": "Pour situer",
+  "lignes": [
+   [
+    "Gestion des revendeurs",
+    "dès 690 € / mois"
+   ],
+   [
+    "SAV externalisé",
+    "dès 390 € / mois"
+   ],
+   [
+    "Appel d'offres",
+    "dès 590 € le dossier"
+   ],
+   [
+    "Facture électronique",
+    "dès 290 €"
+   ]
+  ],
+  "total": "Prospection",
+  "prix": "dès 490 €",
+  "suite": "par mois, sans commission",
+  "note": "Prix confirmés au devis. TVA non applicable, article 293 B du CGI."
+ },
+ "sommaire": [
+  [
+   "Trouver des clients",
+   [
+    [
+     "Prospection commerciale",
+     "/pages/prospection-automatisee",
+     "On cherche des entreprises, on leur écrit et on les relance.",
+     "dès 490 € par mois"
+    ],
+    [
+     "Trouver des revendeurs",
+     "/pages/trouver-des-revendeurs",
+     "Des boutiques et des distributeurs pour votre marque.",
+     "dès 490 € par mois"
+    ],
+    [
+     "Réponse aux appels d'offres",
+     "/pages/reponse-appels-offres",
+     "Le tri, le dossier et le mémoire technique.",
+     "dès 590 € le dossier"
+    ],
+    [
+     "Marque blanche pour agences",
+     "/pages/prospection-marque-blanche",
+     "Vous vendez la prospection à vos clients, on la fait.",
+     "dès 390 € par mois"
+    ]
+   ]
+  ],
+  [
+   "Gérer le quotidien",
+   [
+    [
+     "Gestion des revendeurs",
+     "/pages/gestion-revendeurs",
+     "Commandes, réassort, soucis : vos boutiques sont suivies.",
+     "dès 690 € par mois"
+    ],
+    [
+     "SAV externalisé",
+     "/pages/sav-externalise",
+     "On répond à vos clients avec vos règles et votre ton.",
+     "dès 390 € par mois"
+    ]
+   ]
+  ],
+  [
+   "Ne plus perdre de demandes",
+   [
+    [
+     "Relance de devis",
+     "/pages/logiciel-relance-devis",
+     "Vos devis sans réponse, relancés avec vos mots.",
+     "dès 590 €, puis 89 € par mois"
+    ],
+    [
+     "Standard téléphonique IA",
+     "/pages/standard-telephonique-ia",
+     "Il répond quand vous êtes occupé et vous envoie le résumé.",
+     "dès 99 € par mois"
+    ],
+    [
+     "Réponse aux demandes",
+     "/pages/standard-telephonique-ia",
+     "Une première réponse rapide à vos formulaires et à vos mails.",
+     "dès 99 € par mois"
+    ]
+   ]
+  ],
+  [
+   "Faire revenir vos clients",
+   [
+    [
+     "Avis Google",
+     "/pages/avis-google-et-relance-clients",
+     "Chaque client reçoit une demande d'avis, chaque avis une réponse.",
+     "dès 59 € par mois"
+    ],
+    [
+     "Relance d'anciens clients",
+     "/pages/avis-google-et-relance-clients",
+     "Un message utile à ceux qui ont déjà acheté chez vous.",
+     "dès 390 € la campagne"
+    ]
+   ]
+  ],
+  [
+   "Vendre en ligne",
+   [
+    [
+     "Gestion e-commerce",
+     "/pages/gestion-e-commerce",
+     "On s'occupe de votre boutique en ligne chaque mois.",
+     "dès 290 € par mois + un pourcentage de votre marge"
+    ],
+    [
+     "Création de boutique",
+     "/pages/creation-site-e-commerce",
+     "Une boutique prête à vendre, en trois semaines environ.",
+     "dès 690 €"
+    ],
+    [
+     "Fiches produits Shopify",
+     "/pages/fiches-produits-shopify",
+     "Textes, traductions et référencement, par lots.",
+     "dès 9 € la fiche"
+    ]
+   ]
+  ],
+  [
+   "Se faire voir",
+   [
+    [
+     "Site internet",
+     "/pages/site-internet",
+     "Un site clair, lisible sur téléphone.",
+     "dès 400 €"
+    ],
+    [
+     "Être cité par ChatGPT et les IA",
+     "#devis",
+     "Un site et des informations que les assistants peuvent lire.",
+     "au devis"
+    ],
+    [
+     "Vidéo courte",
+     "#devis",
+     "Vidéos pour LinkedIn, votre site ou vos fiches produits.",
+     "au devis"
+    ],
+    [
+     "Publicité en ligne",
+     "#devis",
+     "Mise en place et suivi de vos campagnes. Le budget est payé directement à la plateforme.",
+     "au devis"
+    ]
+   ]
+  ],
+  [
+   "Gagner du temps",
+   [
+    [
+     "Facture électronique",
+     "/pages/facture-electronique-tpe",
+     "Votre outil choisi, réglé et essayé avec vous.",
+     "dès 290 €"
+    ],
+    [
+     "Outil sur mesure",
+     "/pages/outils-metier",
+     "Devis, planning, chiffres : construit pour votre métier.",
+     "dès 590 €, puis 89 € par mois"
+    ],
+    [
+     "Formation IA",
+     "/pages/formation-ia-entreprise-lyon",
+     "Une demi-journée sur vos vraies tâches.",
+     "dès 690 €"
+    ],
+    [
+     "Automatisation",
+     "/pages/automatisation-ia-entreprise",
+     "Ce qui se répète, on l'automatise.",
+     "au devis"
+    ]
+   ]
+  ]
+ ],
+ "bloc": {
+  "h2": "Par où commencer",
+  "intro": [
+   "Prenez un seul service, celui qui règle votre problème du moment. On ajoute le reste plus tard, si le premier vous sert.",
+   "Si aucun ne vous convient, on vous le dit au téléphone."
+  ],
+  "points": [
+   [
+    "Vous manquez de clients",
+    "La prospection, si vous vendez à des entreprises ou à des boutiques."
+   ],
+   [
+    "Vos devis restent sans réponse",
+    "La relance de devis, avant de chercher de nouveaux clients."
+   ],
+   [
+    "Vos clients ne reviennent pas",
+    "Les avis Google et la relance d'anciens clients."
+   ],
+   [
+    "Vous manquez de temps",
+    "Un outil sur mesure ou une demi-journée de formation."
+   ]
+  ]
+ },
+ "etapes": [
+  [
+   "Un appel de 20 minutes",
+   "Vous dites ce qui coince. On vous conseille un service, ou aucun."
+  ],
+  [
+   "Un devis écrit",
+   "Le prix, ce qui est compris et ce qui ne l'est pas."
+  ],
+  [
+   "La mise en route",
+   "On prépare, vous validez avant le lancement."
+  ],
+  [
+   "Un bilan chaque mois",
+   "Pour les services au mois : ce qui a été fait et ce que ça donne."
+  ]
+ ],
+ "oui": [
+  "La mise en place",
+  "Les réglages et les corrections",
+  "Le suivi des services au mois",
+  "Une réponse sous 24 h ouvrées"
+ ],
+ "non": [
+  "Le budget publicitaire",
+  "Vos photos et vos informations",
+  "Les abonnements à vos propres logiciels"
+ ],
+ "faq": [
+  [
+   "Faut-il prendre plusieurs services ?",
+   "Non. Chaque service se prend seul et a son propre prix."
+  ],
+  [
+   "Travaillez-vous hors de Lyon ?",
+   "Oui, partout en France, par téléphone et en visio. Les formations sur place se font surtout à Lyon et autour."
+  ],
+  [
+   "Combien coûtent la vidéo et la publicité ?",
+   "Le prix dépend du nombre de vidéos ou de campagnes. Il est écrit au devis avant de commencer."
+  ],
+  [
+   "Qui fait le travail ?",
+   "Aurélien Ruotte suit votre dossier et vous répond. Des outils d'intelligence artificielle préparent une partie du travail, relu avant de partir chez vous."
+  ]
+ ],
+ "service": "Services commerciaux et numériques pour petites entreprises",
+ "offre": null,
+ "essai": {
+  "titre": "Par où commencer ?",
+  "champ": "Besoin",
+  "place": "Ce qui vous manque, en une phrase",
+  "bouton": "Recevoir une réponse",
+  "promesse": "Sous 24 h ouvrées, par mail : le service utile, son prix, ou un non si on ne peut pas aider."
+ }
+}

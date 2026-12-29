@@ -1,0 +1,224 @@
+{
+ "url": "/pages/formation-ia-entreprise-lyon",
+ "axe": "services",
+ "zone_ld": "FR",
+ "lien": "Formation IA à Lyon",
+ "title": "Formation IA pour TPE et PME à Lyon, dès 690 € · Novyance",
+ "description": "Une demi-journée pour utiliser l'IA sur vos vraies tâches : mails, devis, comptes rendus. Formation pour petites équipes à Lyon ou en visio, dès 690 €.",
+ "kick": "Formation IA à Lyon",
+ "h1": "Une demi-journée, trois tâches en moins",
+ "lead": "Pas de cours théorique. On prend trois tâches qui vous mangent du temps et on les traite ensemble avec l'IA. Vous repartez avec les méthodes écrites, prêtes à resservir.",
+ "pour": "Pour <b>les équipes de 2 à 30 personnes</b> : bureaux, artisans, commerces et cabinets.",
+ "carte": {
+  "titre": "Le prix",
+  "sous": "Atelier d'une demi-journée",
+  "lignes": [
+   [
+    "Appel de préparation",
+    "compris"
+   ],
+   [
+    "Vos trois tâches traitées",
+    "compris"
+   ],
+   [
+    "Les méthodes par écrit",
+    "comprises"
+   ],
+   [
+    "Les règles pour vos données",
+    "comprises"
+   ]
+  ],
+  "total": "Pour le groupe",
+  "prix": "dès 690 €",
+  "suite": "la demi-journée",
+  "note": "La journée complète : dès 1 190 €. À Lyon et autour, ou en visio. TVA non applicable, article 293 B du CGI."
+ },
+ "bloc": {
+  "h2": "On travaille sur vos documents",
+  "intro": [
+   "Avant l'atelier, on choisit les tâches avec vous. Le jour même, chacun essaie sur son propre travail.",
+   "On montre aussi ce que l'IA fait mal, et ce qu'il ne faut jamais lui donner."
+  ],
+  "points": [
+   [
+    "Écrire plus vite",
+    "Mails, comptes rendus, réponses aux clients, annonces."
+   ],
+   [
+    "Préparer un devis",
+    "Partir de vos notes et de vos prix, puis tout relire."
+   ],
+   [
+    "Retrouver une information",
+    "Résumer un long document et vérifier la réponse."
+   ],
+   [
+    "Protéger vos données",
+    "Ce qu'on peut partager, ce qu'on garde chez soi."
+   ]
+  ]
+ },
+ "etapes": [
+  [
+   "Un appel",
+   "Vos métiers, vos outils et vos tâches les plus répétitives."
+  ],
+  [
+   "Le programme",
+   "Trois tâches choisies avec vous, par écrit."
+  ],
+  [
+   "L'atelier",
+   "Trois heures et demie, chacun sur son ordinateur."
+  ],
+  [
+   "Vos fiches",
+   "Les méthodes vues ensemble, à garder."
+  ]
+ ],
+ "oui": [
+  "La préparation",
+  "L'animation",
+  "Les fiches écrites",
+  "Les réponses à vos questions pendant l'atelier"
+ ],
+ "non": [
+  "Les ordinateurs",
+  "Les abonnements aux outils d'IA",
+  "Les frais de déplacement hors de Lyon"
+ ],
+ "faq": [
+  [
+   "Faut-il s'y connaître ?",
+   "Non. Il suffit de savoir utiliser un ordinateur et une messagerie."
+  ],
+  [
+   "Combien de personnes ?",
+   "Le prix est pour le groupe. Au-delà de huit personnes, on conseille deux sessions."
+  ],
+  [
+   "Mon OPCO peut-il payer ?",
+   "Non. Cette prise en charge demande un organisme certifié Qualiopi, et Novyance ne l'est pas. Si elle est indispensable pour vous, choisissez un organisme certifié."
+  ],
+  [
+   "Quel outil d'IA utilise-t-on ?",
+   "Celui que vous avez déjà, ou un outil choisi avec vous avant l'atelier."
+  ],
+  [
+   "Et après ?",
+   "Si une tâche mérite d'être automatisée pour de bon, on vous fait un devis à part."
+  ]
+ ],
+ "service": "Formation à l'intelligence artificielle pour petites entreprises",
+ "offre": "690",
+ "essai": {
+  "titre": "Votre tâche la plus longue, testée",
+  "champ": "Tâche",
+  "place": "La tâche qui vous prend le plus de temps",
+  "bouton": "Savoir si l'IA peut la faire",
+  "promesse": "Sous 24 h ouvrées, par mail : oui, non ou en partie, avec la méthode en quelques lignes."
+ },
+ "montre": {
+  "h2": "Avant et après l'atelier",
+  "lead": "Trois tâches courantes. Vous relisez toujours avant d'envoyer.",
+  "fictif": "Exemple fictif : noms et situations inventés.",
+  "onglets": [
+   [
+    "Un compte rendu",
+    [
+     "Vos notes",
+     [
+      "rdv mme faure mardi",
+      "veut 2 devis, terrasse bois ou composite",
+      "budget 6000 max, avant mai",
+      "voisin a dit ok pour l'accès"
+     ]
+    ],
+    [
+     "Ce qui en sort",
+     [
+      "Bonjour Madame Faure,",
+      "Suite à notre visite de mardi, je vous prépare deux devis : une terrasse en bois et une en composite, dans votre budget de 6 000 €.",
+      "L'accès par le terrain voisin est confirmé. Pour finir avant mai, il faudrait choisir d'ici fin mars.",
+      "Vous les recevez vendredi."
+     ]
+    ]
+   ],
+   [
+    "Un mail difficile",
+    [
+     "La situation",
+     [
+      "Client mécontent, livraison en retard de quatre jours",
+      "Le transporteur est en cause",
+      "On peut offrir la livraison suivante"
+     ]
+    ],
+    [
+     "Ce qui en sort",
+     [
+      "Bonjour Monsieur Roche,",
+      "Votre commande arrive avec quatre jours de retard et vous n'avez pas été prévenu. Je vous présente mes excuses.",
+      "Elle est maintenant prévue jeudi matin. La livraison de votre prochaine commande est pour nous."
+     ]
+    ]
+   ],
+   [
+    "Un long document",
+    [
+     "Le document",
+     [
+      "Contrat d'entretien, 14 pages",
+      "Reçu ce matin",
+      "À signer avant vendredi"
+     ]
+    ],
+    [
+     "Ce qui en sort",
+     [
+      "Durée : 3 ans, renouvelé sans rappel",
+      "Préavis : 6 mois, par lettre recommandée",
+      "Prix : révisé chaque année",
+      "À vérifier page 9 : les pièces ne semblent pas comprises"
+     ]
+    ]
+   ]
+  ]
+ },
+ "repere": {
+  "h2": "Quelle formation pour vous",
+  "tetes": [
+   "Vidéos en ligne",
+   "Organisme de formation",
+   "Novyance"
+  ],
+  "lignes": [
+   [
+    "Le contenu",
+    "Le même pour tous",
+    "Un programme établi",
+    "Vos tâches, vos documents"
+   ],
+   [
+    "Le groupe",
+    "Seul",
+    "Souvent plusieurs entreprises",
+    "Votre équipe"
+   ],
+   [
+    "Le prix",
+    "Variable",
+    "Souvent sur devis",
+    "Dès 690 € pour le groupe"
+   ],
+   [
+    "Prise en charge par un OPCO",
+    "Rarement",
+    "Possible si certifié Qualiopi",
+    "Non"
+   ]
+  ]
+ }
+}

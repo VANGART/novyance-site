@@ -1,0 +1,154 @@
+{
+ "url": "/pages/prospection-marque-blanche",
+ "axe": "services",
+ "zone_ld": "FR",
+ "lien": "Prospection en marque blanche",
+ "title": "Prospection B2B en marque blanche pour agences · Novyance",
+ "description": "Agence web, communication ou conseil : proposez la prospection commerciale à vos clients sans recruter. On travaille sous votre nom, dès 390 € par mois.",
+ "kick": "Prospection en marque blanche",
+ "h1": "Vendez la prospection, on la fait",
+ "lead": "Vos clients ont un nouveau site et vous demandent comment trouver des clients. Répondez oui. On prépare les listes, les messages et les relances sous votre nom. Vous gardez la relation et vous fixez votre prix.",
+ "pour": "Pour <b>les agences web</b>, <b>les agences de communication</b>, <b>les consultants</b> et <b>les cabinets</b>.",
+ "carte": {
+  "titre": "Le prix",
+  "sous": "Par client suivi",
+  "lignes": [
+   [
+    "Choix des entreprises",
+    "compris"
+   ],
+   [
+    "Messages et relances",
+    "compris"
+   ],
+   [
+    "Tri des réponses",
+    "compris"
+   ],
+   [
+    "Bilan à votre nom",
+    "compris"
+   ]
+  ],
+  "total": "Au mois",
+  "prix": "dès 390 €",
+  "suite": "par mois et par client",
+  "note": "Vous facturez votre client au prix que vous voulez. TVA non applicable, article 293 B du CGI."
+ },
+ "bloc": {
+  "h2": "Votre client reste votre client",
+  "intro": [
+   "On ne le contacte jamais sans vous. C'est écrit dans l'accord, avec la confidentialité.",
+   "Vous validez les messages types avec lui, on s'occupe du reste."
+  ],
+  "points": [
+   [
+    "Sous votre nom",
+    "Bilans et documents à vos couleurs."
+   ],
+   [
+    "Un volume écrit",
+    "Le nombre d'entreprises contactées chaque mois est fixé dans l'accord."
+   ],
+   [
+    "Des réponses triées",
+    "Vous recevez les entreprises intéressées, pas la boîte entière."
+   ],
+   [
+    "Un client par métier et par zone",
+    "Pas deux concurrents prospectés au même endroit."
+   ]
+  ]
+ },
+ "etapes": [
+  [
+   "Un appel",
+   "Vos clients, leurs métiers, ce que vous voulez proposer."
+  ],
+  [
+   "Un premier client",
+   "On commence par un seul, pour régler la méthode entre nous."
+  ],
+  [
+   "La préparation",
+   "Environ deux semaines : adresse d'envoi, liste et messages."
+  ],
+  [
+   "Le bilan",
+   "Chaque mois, à votre nom."
+  ]
+ ],
+ "oui": [
+  "La recherche des entreprises",
+  "Les messages et les relances",
+  "Le tri des réponses",
+  "Le bilan mensuel"
+ ],
+ "non": [
+  "La vente du service à vos clients",
+  "Les rendez-vous commerciaux",
+  "La facturation de vos clients"
+ ],
+ "faq": [
+  [
+   "Mon client saura-t-il que vous existez ?",
+   "C'est vous qui choisissez. Si des données personnelles nous sont confiées, le contrat entre vous et lui doit mentionner un sous-traitant."
+  ],
+  [
+   "Pouvez-vous garantir un nombre de rendez-vous ?",
+   "Non. On s'engage sur le travail et sur un volume de contacts, écrits dans l'accord."
+  ],
+  [
+   "Quelle durée ?",
+   "Trois mois, puis un mois de préavis."
+  ],
+  [
+   "Combien puis-je facturer ?",
+   "Le prix que vous voulez. On ne parle jamais tarif avec votre client."
+  ]
+ ],
+ "service": "Prospection commerciale en marque blanche",
+ "offre": "390",
+ "demo": "seo/demos/marge-agence.html",
+ "essai": {
+  "titre": "Un exemple pour l'un de vos clients",
+  "champ": "Site",
+  "place": "Le site d'un de vos clients",
+  "bouton": "Recevoir l'exemple",
+  "promesse": "Sous 24 h ouvrées, par mail : une entreprise à contacter et le message. On n'écrit pas à votre client."
+ },
+ "repere": {
+  "h2": "Trois réponses à « comment trouver des clients ? »",
+  "tetes": [
+   "« On ne fait pas »",
+   "Recruter",
+   "Avec Novyance"
+  ],
+  "lignes": [
+   [
+    "Votre client",
+    "Il cherche ailleurs",
+    "Il reste chez vous",
+    "Il reste chez vous"
+   ],
+   [
+    "Le coût pour vous",
+    "Une vente perdue",
+    "Un salaire chaque mois",
+    "Dès 390 € par client suivi"
+   ],
+   [
+    "Si le client arrête",
+    "Rien",
+    "Le salaire continue",
+    "Vous arrêtez aussi, avec un mois de préavis après 3 mois"
+   ],
+   [
+    "Le délai",
+    "Aucun",
+    "Le temps du recrutement",
+    "Environ deux semaines"
+   ]
+  ]
+ }
+}

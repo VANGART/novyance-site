@@ -1,0 +1,211 @@
+{
+ "url": "/pages/sav-externalise",
+ "axe": "services",
+ "zone_ld": "FR",
+ "lien": "SAV externalisé",
+ "title": "SAV externalisé pour petite boutique, dès 390 € · Novyance",
+ "description": "On répond à vos clients à votre place : suivi de colis, retours, échanges, réclamations. Pour petites boutiques en ligne, dès 390 € par mois.",
+ "kick": "SAV externalisé",
+ "h1": "Vos clients attendent une réponse, pas vous un dimanche",
+ "lead": "Où est mon colis, comment échanger, pourquoi ce n'est pas la bonne taille : on répond à vos clients avec vos règles et votre ton. Vous ne voyez que ce qui demande votre avis.",
+ "pour": "Pour <b>les boutiques en ligne</b>, <b>les marques</b> et <b>les vendeurs sur Amazon</b> qui répondent encore eux-mêmes à tout.",
+ "essai": {
+  "titre": "Trois réponses prêtes pour votre boutique",
+  "champ": "Site",
+  "place": "L'adresse de votre boutique",
+  "bouton": "Recevoir mes réponses",
+  "promesse": "Sous 24 h ouvrées, par mail : les réponses à trois questions que vos clients posent sûrement."
+ },
+ "carte": {
+  "titre": "Le prix",
+  "sous": "Jusqu'à 100 demandes par mois",
+  "lignes": [
+   [
+    "Mails et messages de la boutique",
+    "compris"
+   ],
+   [
+    "Suivi des colis et des retours",
+    "compris"
+   ],
+   [
+    "Réponses types écrites avec vous",
+    "comprises"
+   ],
+   [
+    "Bilan des problèmes fréquents",
+    "compris"
+   ]
+  ],
+  "total": "Au mois",
+  "prix": "dès 390 €",
+  "suite": "par mois",
+  "note": "Au-delà de 100 demandes, le prix est écrit au devis. Engagement de 3 mois, puis un mois de préavis. TVA non applicable, article 293 B du CGI."
+ },
+ "montre": {
+  "h2": "Une demande, une vraie réponse",
+  "lead": "Pas de réponse copiée qui énerve tout le monde.",
+  "fictif": "Exemple fictif : noms et situations inventés.",
+  "onglets": [
+   [
+    "Colis en retard",
+    [
+     "Léa écrit",
+     [
+      "« Ma commande devait arriver mardi. C'est un cadeau pour samedi. »"
+     ]
+    ],
+    [
+     "On répond",
+     [
+      "Bonjour Léa,",
+      "Votre colis est au dépôt de Lyon depuis ce matin. La livraison est annoncée demain.",
+      "Je vérifie demain à 17 h. S'il n'est pas chez vous, je vous propose une solution avant samedi."
+     ]
+    ]
+   ],
+   [
+    "Mauvaise taille",
+    [
+     "Hugo écrit",
+     [
+      "« Le pull est trop petit, je fais quoi ? »"
+     ]
+    ],
+    [
+     "On répond",
+     [
+      "Bonjour Hugo,",
+      "Le L est en stock, je vous le mets de côté.",
+      "Voici l'étiquette de retour. Dès que le premier pull est déposé, le L part."
+     ]
+    ]
+   ],
+   [
+    "Client en colère",
+    [
+     "Nadia écrit",
+     [
+      "« Troisième message, toujours rien. Je veux être remboursée. »"
+     ]
+    ],
+    [
+     "On répond",
+     [
+      "Bonjour Nadia,",
+      "Vous avez raison, trois messages sans réponse, c'est trop. Je vous présente nos excuses.",
+      "Votre remboursement est demandé aujourd'hui. Je vous écris dès qu'il est parti."
+     ]
+    ]
+   ]
+  ]
+ },
+ "repere": {
+  "h2": "Trois façons de répondre à vos clients",
+  "tetes": [
+   "Vous-même",
+   "Un robot seul",
+   "Novyance"
+  ],
+  "lignes": [
+   [
+    "Les questions simples",
+    "Le soir",
+    "Tout de suite",
+    "Les jours ouvrés"
+   ],
+   [
+    "Un client en colère",
+    "Difficile à froid",
+    "Souvent pire",
+    "Une personne répond"
+   ],
+   [
+    "Un remboursement",
+    "Vous",
+    "Selon son réglage",
+    "Vos règles, votre accord au-dessus d'un montant"
+   ],
+   [
+    "Ce que ça vous apprend",
+    "Rarement noté",
+    "Des statistiques",
+    "Les causes, et quoi corriger"
+   ]
+  ]
+ },
+ "bloc": {
+  "h2": "Moins de demandes, pas seulement des réponses",
+  "intro": [
+   "L'IA prépare les réponses simples. Une personne relit et traite le reste.",
+   "Chaque mois, on vous montre ce qui revient : une fiche peu claire, un transporteur, une taille mal indiquée. On corrige la cause."
+  ],
+  "points": [
+   [
+    "Vos règles par écrit",
+    "Retours, échanges, gestes : jusqu'où on peut aller sans vous."
+   ],
+   [
+    "Votre ton",
+    "Vous relisez les premières réponses, on ajuste."
+   ],
+   [
+    "Votre boîte, vos outils",
+    "On répond depuis vos comptes, avec un accès limité."
+   ],
+   [
+    "Un relais clair",
+    "Un cas grave ou inhabituel vous arrive tout de suite."
+   ]
+  ]
+ },
+ "etapes": [
+  [
+   "Vos derniers échanges",
+   "On lit les demandes les plus fréquentes."
+  ],
+  [
+   "Vos règles",
+   "Une page, validée par vous."
+  ],
+  [
+   "Deux semaines ensemble",
+   "Vous relisez nos réponses avant l'envoi."
+  ],
+  [
+   "Le relais",
+   "On répond, vous gardez la vue sur tout."
+  ]
+ ],
+ "oui": [
+  "Les réponses aux clients",
+  "Le suivi des colis",
+  "Les retours et échanges",
+  "Le bilan des causes"
+ ],
+ "non": [
+  "L'expédition et la réception des retours",
+  "Le paiement des remboursements",
+  "Les litiges en justice"
+ ],
+ "faq": [
+  [
+   "Vous répondez le week-end ?",
+   "Non, les jours ouvrés. Un message automatique donne le délai de réponse aux clients."
+  ],
+  [
+   "Vous prenez les appels ?",
+   "On commence par les messages écrits. Le téléphone s'étudie au devis."
+  ],
+  [
+   "Mes clients sauront-ils que ce n'est pas moi ?",
+   "On signe au nom de votre boutique. On ne ment pas à un client qui pose la question."
+  ],
+  [
+   "Et les données de mes clients ?",
+   "On y accède seulement pour répondre. Un accord écrit fixe ce qu'on peut voir et quand on l'efface."
+  ]
+ ],
+ "service": "Service après-vente externalisé pour boutiques en ligne",
+ "offre": "390"
+}

@@ -1,0 +1,220 @@
+{
+ "url": "/pages/logiciel-relance-devis",
+ "axe": "services",
+ "zone_ld": "FR",
+ "lien": "Relance de devis",
+ "title": "Logiciel de relance de devis pour artisan et PME · Novyance",
+ "description": "Vos devis sans réponse, relancés au bon moment avec vos mots. L'outil s'arrête dès que le client répond. Dès 590 €, puis 89 € par mois.",
+ "kick": "Logiciel de relance de devis",
+ "h1": "Vos devis sans réponse ne sont pas tous perdus",
+ "lead": "Vous envoyez un devis, le client ne répond pas, un autre chantier commence. L'outil repère les devis en attente et les relance avec vos mots. Dès que le client répond, il s'arrête et vous prévient.",
+ "pour": "Pour <b>les artisans</b>, <b>les ateliers</b>, <b>les traiteurs</b> et <b>les entreprises de services</b> qui font des devis chaque semaine.",
+ "essai": {
+  "titre": "Vos trois relances, déjà écrites",
+  "champ": "Métier",
+  "place": "Votre métier, par exemple menuisier",
+  "bouton": "Recevoir mes relances",
+  "promesse": "Sous 24 h ouvrées, par mail : trois messages pour vos devis en attente, à utiliser tout de suite."
+ },
+ "demo": "seo/demos/relance-devis.html",
+ "carte": {
+  "titre": "Le prix",
+  "sous": "Relance de devis",
+  "lignes": [
+   [
+    "Mise en place avec vos devis",
+    "dès 590 €"
+   ],
+   [
+    "Vos messages, écrits avec vous",
+    "compris"
+   ],
+   [
+    "Une session pour l'équipe",
+    "comprise"
+   ],
+   [
+    "Corrections et assistance",
+    "comprises"
+   ]
+  ],
+  "total": "Puis",
+  "prix": "dès 89 €",
+  "suite": "par mois",
+  "note": "Prix pour l'entreprise, pas par utilisateur. Engagement de 3 mois, puis un mois de préavis. TVA non applicable, article 293 B du CGI."
+ },
+ "montre": {
+  "h2": "Trois messages, puis on s'arrête",
+  "lead": "Courts, polis, avec une question facile. Vous choisissez les jours.",
+  "fictif": "Exemple fictif : noms et situations inventés.",
+  "onglets": [
+   [
+    "Après 3 jours",
+    [
+     "Pourquoi ce message",
+     [
+      "S'assurer que le devis est arrivé",
+      "Lever une question simple"
+     ]
+    ],
+    [
+     "Le message",
+     [
+      "Bonjour Madame Faure,",
+      "Vous avez bien reçu le devis pour la terrasse ? Si un point n'est pas clair, je vous l'explique par téléphone.",
+      "Marc"
+     ]
+    ]
+   ],
+   [
+    "Après 7 jours",
+    [
+     "Pourquoi ce message",
+     [
+      "Donner une vraie information",
+      "Aider à décider"
+     ]
+    ],
+    [
+     "Le message",
+     [
+      "Bonjour Madame Faure,",
+      "Je prépare mon planning d'avril. Pour finir votre terrasse avant mai, il me faudrait votre réponse d'ici le 20.",
+      "Le devis vous convient, ou voulez-vous changer quelque chose ?",
+      "Marc"
+     ]
+    ]
+   ],
+   [
+    "Après 15 jours",
+    [
+     "Pourquoi ce message",
+     [
+      "Avoir une réponse, même un non",
+      "Clore proprement"
+     ]
+    ],
+    [
+     "Le message",
+     [
+      "Bonjour Madame Faure,",
+      "Sans nouvelles, je classe votre devis. Si le projet est seulement repoussé, dites-moi à quand et je vous recontacte à ce moment-là.",
+      "Marc"
+     ]
+    ]
+   ]
+  ]
+ },
+ "repere": {
+  "h2": "Trois façons de relancer",
+  "tetes": [
+   "De tête",
+   "Logiciel de facturation",
+   "Novyance"
+  ],
+  "lignes": [
+   [
+    "Qui repère les devis en attente",
+    "Vous",
+    "Souvent une liste à consulter",
+    "L'outil, chaque jour"
+   ],
+   [
+    "Les messages",
+    "À réécrire",
+    "Un modèle général",
+    "Vos mots, votre métier"
+   ],
+   [
+    "Quand le client répond",
+    "Vous arrêtez",
+    "À vérifier selon le logiciel",
+    "Les relances s'arrêtent"
+   ],
+   [
+    "Votre logiciel actuel",
+    "Rien à changer",
+    "Parfois à remplacer",
+    "Vous le gardez si on peut lire vos devis"
+   ]
+  ]
+ },
+ "bloc": {
+  "h2": "Vous gardez la main",
+  "intro": [
+   "Rien ne part tant que vous n'avez pas validé vos messages. Ensuite, vous choisissez : l'envoi automatique, ou un brouillon à relire à chaque fois.",
+   "Un client à traiter à part ? Vous le retirez d'un clic."
+  ],
+  "points": [
+   [
+    "Une liste claire",
+    "Les devis en attente, du plus gros au plus ancien."
+   ],
+   [
+    "L'arrêt automatique",
+    "Une réponse, une signature ou un refus, et la relance s'arrête."
+   ],
+   [
+    "Votre adresse",
+    "Le message part de votre boîte, et la réponse y arrive."
+   ],
+   [
+    "Vos données",
+    "Vous pouvez les exporter à tout moment."
+   ]
+  ]
+ },
+ "etapes": [
+  [
+   "Vos devis",
+   "On regarde comment vous les faites aujourd'hui."
+  ],
+  [
+   "Vos messages",
+   "On les écrit avec vous, vous validez."
+  ],
+  [
+   "Un essai",
+   "Sur quelques devis, en brouillon."
+  ],
+  [
+   "La mise en route",
+   "Vous activez l'envoi quand vous êtes prêt."
+  ]
+ ],
+ "oui": [
+  "La mise en place",
+  "L'écriture des messages",
+  "La formation de l'équipe",
+  "Les corrections"
+ ],
+ "non": [
+  "Vos prix et vos devis",
+  "La négociation avec le client",
+  "Le recouvrement de factures"
+ ],
+ "faq": [
+  [
+   "Mes clients vont-ils se sentir harcelés ?",
+   "Trois messages courts sur deux semaines, puis plus rien. Le dernier leur permet de dire non simplement."
+  ],
+  [
+   "Est-ce que ça marche avec mon logiciel de devis ?",
+   "On le vérifie avant de signer. S'il permet d'exporter ou d'envoyer vos devis par mail, c'est en général possible."
+  ],
+  [
+   "Combien de devis vais-je récupérer ?",
+   "Personne ne peut le dire d'avance. L'outil compte les devis relancés, les réponses et les signatures, et vous jugez sur vos chiffres."
+  ],
+  [
+   "Et les factures impayées ?",
+   "Le même outil peut les suivre, avec d'autres messages. On le prévoit au devis."
+  ],
+  [
+   "Je suis seul, est-ce utile ?",
+   "Oui, si vous faites plusieurs devis par mois. Avec un ou deux devis, un rappel dans votre agenda suffit."
+  ]
+ ],
+ "service": "Outil de relance de devis",
+ "offre": "590"
+}

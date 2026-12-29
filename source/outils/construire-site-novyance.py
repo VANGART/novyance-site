@@ -115,6 +115,7 @@ MENU = """<nav class="nvm" id="nvm" aria-label="Menu">
   <a href="/pages/site-internet">Sites internet<small>À partir de 400 €, en ligne en 10 jours ouvrés</small></a>
   <a href="/pages/outils-metier">Outils sur mesure<small>À partir de 590 €, puis 89 € par mois</small></a>
   <a href="/pages/automatisation-ia-entreprise">Automatisation et IA<small>Ce qui se répète, on l'automatise</small></a>
+  <a href="/pages/nos-services">Tous nos services<small>SAV, revendeurs, appels d'offres, facture électronique</small></a>
   <a href="/blogs/blog">Blog</a>
   <div class="nvm-ct">
     <a href="tel:+33786523681" class="nvm-tel">07 86 52 36 81</a>
@@ -129,7 +130,16 @@ PIED = [("/pages/prospection-automatisee", "Agence de prospection B2B"), ("/page
         ("/pages/gestion-e-commerce", "Gestion e-commerce"), ("/pages/agence-e-commerce-lyon", "Agence e-commerce à Lyon"),
         ("/pages/agence-shopify-lyon", "Agence Shopify à Lyon"), ("/pages/creation-site-e-commerce", "Création de site e-commerce"),
         ("/pages/referencement-shopify", "Référencement Shopify"), ("/pages/vendre-sur-amazon", "Vendre sur Amazon"),
-        ("/pages/a-propos", "Qui est Novyance"), ("/pages/logiciel-traiteur", "Logiciel pour traiteur")]
+        ("/pages/a-propos", "Qui est Novyance"), ("/pages/logiciel-traiteur", "Logiciel pour traiteur"),
+        ("/pages/nos-services", "Tous nos services"), ("/pages/standard-telephonique-ia", "Standard téléphonique IA"),
+        ("/pages/avis-google-et-relance-clients", "Avis Google et relance clients"), ("/pages/formation-ia-entreprise-lyon", "Formation IA à Lyon"),
+        ("/pages/prospection-marque-blanche", "Prospection en marque blanche"), ("/pages/fiches-produits-shopify", "Fiches produits Shopify"),
+        ("/pages/logiciel-relance-devis", "Relance de devis"), ("/pages/gestion-revendeurs", "Gestion des revendeurs"),
+        ("/pages/sav-externalise", "SAV externalisé"), ("/pages/reponse-appels-offres", "Réponse aux appels d'offres"),
+        ("/pages/facture-electronique-tpe", "Facture électronique")]
+# pages écrites mais pas encore proposées (« attente » dans seo/axes) : construites seulement avec --tout, sans aucun lien vers elles sinon
+ATTENTE = set() if "--tout" in sys.argv else {d["url"] for d in (json.loads(f.read_text(encoding="utf-8")) for f in (RACINE / "seo/axes").glob("*.json")) if d.get("attente")}
+PIED = [x for x in PIED if x[0] not in ATTENTE]
 
 
 def deux_axes(t):
@@ -347,12 +357,86 @@ def pages_sites(sortie):
     return urls
 
 
+ACTES = '<div class="acts"><a href="#devis" class="btn">Parler de mon projet</a><a href="tel:+33786523681" class="btn ghost">07 86 52 36 81</a></div>'
+
+
+def formulaire_exemple(x, url):
+    """Demande d'exemple en haut de page. mode « exemple » : même circuit que l'accueil (prospection) ; sinon fonction contact."""
+    e = html.escape
+    return ('<form id="f-exemple" class="exf"%s%s data-merci="C\'est noté. Votre réponse arrive par mail sous 24 h ouvrées. Pensez à regarder dans vos indésirables."><p class="exf-t">%s</p>'
+            '<input type="hidden" name="contact[Demande]" value="%s">'
+            '<div class="exf-c"><label for="x-c" class="sr">%s</label><input id="x-c" name="contact[%s]" placeholder="%s" required maxlength="300"%s>'
+            '<label for="x-m" class="sr">Votre email</label><input id="x-m" type="email" name="contact[email]" placeholder="Votre email" autocomplete="email" required></div>'
+            '<button class="btn" type="submit">%s</button><p class="mini">%s</p>'
+            '<div class="hp" aria-hidden="true"><label for="x-hp">Ne pas remplir</label><input id="x-hp" name="_gotcha" tabindex="-1" autocomplete="off"></div></form>'
+            '<p class="exf-tel">Ou au téléphone : <a href="tel:+33786523681">07 86 52 36 81</a></p>'
+            % (ENTETE_FORM, ' data-exemple="%s"' % url.split("/")[-1][:40] if x.get("mode") == "exemple" else "", e(x["titre"]), e(x["titre"]), e(x["place"]), e(x["champ"]), e(x["place"]),
+               ' inputmode="url"' if x["champ"] == "Site" else "", e(x["bouton"]), e(x["promesse"])))
+
+
+def montre(m):
+    """Exemple de ce que le client reçoit, en onglets (tout reste lisible sans JavaScript)."""
+    if not m:
+        return ""
+    e = html.escape
+    def carte(c, k):
+        return '<div class="mo-%s"><h3>%s</h3>%s</div>' % (k, e(c[0]), "".join("<p>%s</p>" % e(p) for p in c[1]))
+    return ('<section class="mo"><div class="wrap"><h2>%s<span class="dot">.</span></h2><p class="lead">%s</p><div class="mo-b" hidden>%s</div>%s<p class="fictif">%s</p></div></section>'
+            % (e(m["h2"]), e(m["lead"]), "".join('<button type="button" aria-pressed="%s" aria-controls="mo-%d">%s</button>' % ("false" if i else "true", i, e(o[0])) for i, o in enumerate(m["onglets"])),
+               "".join('<div class="mo-g" id="mo-%d">%s%s</div>' % (i, carte(o[1], "a"), carte(o[2], "z")) for i, o in enumerate(m["onglets"])), e(m["fictif"])))
+
+
+def repere(c):
+    if not c:
+        return ""
+    e = html.escape
+    return ('<section class="rep"><div class="wrap"><h2>%s<span class="dot">.</span></h2><table><thead><tr><td></td>%s</tr></thead><tbody>%s</tbody></table>%s</div></section>'
+            % (e(c["h2"]), "".join('<th scope="col">%s</th>' % e(x) for x in c["tetes"]),
+               "".join('<tr><th scope="row">%s</th>%s</tr>' % (e(l[0]), "".join('<td data-l="%s">%s</td>' % (e(h), e(v)) for h, v in zip(c["tetes"], l[1:]))) for l in c["lignes"]),
+               '<p class="fictif">%s</p>' % e(c["note"]) if c.get("note") else ""))
+
+
+CSS_ESSAI = """
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.exf{margin-top:30px;padding:24px;max-width:620px}
+.exf-t{font:700 21px/1.2 var(--f-display);color:var(--ink2);margin:0}
+.exf-c{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.exf .mini{margin:0}.exf-tel{margin:14px 0 0;font-size:15px;color:var(--muted)}
+.top .pour{margin-top:18px}
+.fictif{margin-top:16px;font-size:14px;color:var(--muted)}
+.mo{padding:clamp(56px,8vw,104px) 0 0}.mo .lead{margin-top:18px}
+.mo-b{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}.mo-b[hidden],.mo-g[hidden]{display:none}
+.mo-b button{min-height:46px;padding:0 20px;border-radius:999px;border:1.5px solid var(--ink2);background:none;color:var(--ink2);font:600 16px/1 var(--f-body);cursor:pointer}
+.mo-b button[aria-pressed=true]{background:var(--ink2);color:#fff}
+.mo-g{display:grid;grid-template-columns:.85fr 1.15fr;margin-top:24px;border-radius:20px;overflow:hidden;border:1px solid var(--line)}
+.mo-g>div{padding:clamp(22px,3vw,36px)}.mo-a{background:var(--bg2)}.mo-z{background:#fff}
+.mo-g h3{font-size:18px;margin-bottom:14px}.mo-g p{margin:0 0 11px}.mo-a p{color:var(--muted)}.mo-z p{color:var(--ink2)}
+.rep{padding:clamp(64px,9vw,120px) 0 0}
+.rep table{width:100%;border-collapse:collapse;margin-top:32px;table-layout:fixed}
+.rep th,.rep td{text-align:left;padding:16px 18px 16px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.rep thead th,.rep thead td{border-bottom:2px solid var(--ink2);font-family:var(--f-display);color:var(--ink2)}
+.rep tbody th{font-weight:600;color:var(--ink2)}.rep td{color:var(--muted)}
+.rep tr>:last-child{color:var(--ink2);font-weight:600;background:#fff;padding-left:18px}
+.calc-g{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,4vw,44px)}.calc-g.deux{grid-template-columns:1fr 1fr}
+.calc label{display:flex;flex-direction:column;font-weight:600;color:var(--ink2)}.calc label output{font:700 32px/1.2 var(--f-display);margin-top:auto;padding-top:6px}
+.fiche.calc input{margin:6px 0 0;padding:0;border:0;background:none;min-height:44px}
+.fiche.calc input:focus-visible,.mo-b button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.calc-r{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,4vw,44px);border-top:2px solid var(--ink2);margin-top:24px;padding-top:22px}
+.calc-r p{margin:0;color:var(--muted)}.calc-r b{display:block;font:700 clamp(22px,2.4vw,30px)/1.2 var(--f-display);color:var(--accent-d);margin-top:4px}
+@media (max-width:860px){.mo-g,.calc-g,.calc-g.deux,.calc-r{grid-template-columns:minmax(0,1fr)}
+.rep table,.rep tbody,.rep tr,.rep tbody th,.rep tbody td{display:block}.rep thead{display:none}.rep tr{border-top:2px solid var(--ink2);padding:12px 0 18px}
+.rep tbody th{border:0;padding:4px 0 6px;font-size:18px}.rep tbody td{padding:9px 0;border-bottom:1px solid var(--line)}.rep tbody td:before{content:attr(data-l);display:block;font-size:13px;font-weight:400;color:var(--muted)}.rep tbody td:last-child{padding:10px 12px;border:0}}
+@media (max-width:520px){.exf-c{grid-template-columns:1fr}.exf{padding:20px}}
+"""
+
+
 def pages_axes(sortie):
     """Pages des deux axes (prospection, e-commerce) : gabarit page.sites + textes de seo/axes/*.json."""
     ordre = [u for u, _ in PIED]
-    donnees = sorted((json.loads(f.read_text(encoding="utf-8")) for f in (RACINE / "seo/axes").glob("*.json")), key=lambda d: ordre.index(d["url"]))
+    donnees = sorted((json.loads(f.read_text(encoding="utf-8")) for f in (RACINE / "seo/axes").glob("*.json")), key=lambda d: ordre.index(d["url"]) if d["url"] in ordre else 999)
+    donnees = [d for d in donnees if d["url"] not in ATTENTE]
     e = html.escape
-    tetes = {"prospection": ("Prospection", "/pages/prospection-automatisee"), "ecommerce": ("E-commerce", "/pages/gestion-e-commerce"), "outils": ("Outils sur mesure", "/pages/outils-metier")}
+    tetes = {"prospection": ("Prospection", "/pages/prospection-automatisee"), "ecommerce": ("E-commerce", "/pages/gestion-e-commerce"), "outils": ("Outils sur mesure", "/pages/outils-metier"), "services": ("Nos services", "/pages/nos-services")}
     urls = []
     for d in donnees:
         url, c, b = d["url"], d["carte"], d["bloc"]
@@ -363,8 +447,8 @@ def pages_axes(sortie):
                     e(c["total"]), e(c["prix"]), e(c["suite"]), e(c["note"])))
         fil = '<p class="fil"><a href="/">Accueil</a> · %s%s</p>' % ('' if url == tete else '<a href="%s">%s</a> · ' % (tete, e(axe)), e(d["lien"]))
         top = ('<section class="top"><div class="wrap"><div>%s<h1><span class="kick">%s</span> %s<span class="dot">.</span></h1><p class="lead">%s</p>'
-               '<div class="acts"><a href="#devis" class="btn">Parler de mon projet</a><a href="tel:+33786523681" class="btn ghost">07 86 52 36 81</a></div><p class="pour">%s</p></div>%s</div></section>'
-               % (fil, e(d["kick"]), e(d["h1"]), e(d["lead"]), d["pour"], carte))
+               '%s<p class="pour">%s</p></div>%s</div></section>'
+               % (fil, e(d["kick"]), e(d["h1"]), e(d["lead"]), formulaire_exemple(d["essai"], url) if d.get("essai") else ACTES, d["pour"], carte))
         bloc = ('<section class="metier"><div class="wrap"><h2>%s<span class="dot">.</span></h2><div class="metier-g"><div class="metier-i">%s</div><ul>%s</ul></div></div></section>'
                 % (e(b["h2"]), "".join("<p>%s</p>" % e(p) for p in b["intro"]), "".join("<li><b>%s</b>%s</li>" % (e(x), e(y)) for x, y in b["points"])))
         etapes = ('<section class="pas"><div class="wrap"><h2>Comment ça se passe<span class="dot">.</span></h2><ol>%s</ol></div></section>'
@@ -377,9 +461,11 @@ def pages_axes(sortie):
             return "".join('<li><a href="%s">%s</a></li>' % (u, e(l)) for u, l in PIED[debut:fin] if u != url)
         voisins = ('<section class="voisins"><div class="wrap"><h2>À voir aussi<span class="dot">.</span></h2><div class="voisins-g"><div><h3>Trouver des clients</h3><ul>%s</ul></div><div><h3>Vendre en ligne</h3><ul>%s<li><a href="/pages/boutique-en-ligne-commercant">Boutique en ligne pour commerçant</a></li></ul></div>'
                    '<div><h3>Et aussi</h3><ul><li><a href="/pages/site-internet">Sites internet</a></li><li><a href="/pages/outils-metier">Outils sur mesure</a></li>%s<li><a href="/pages/automatisation-ia-entreprise">Automatisation et IA</a></li><li><a href="/blogs/blog">Blog</a></li></ul></div></div></div></section>'
-                   % (liste(0, 7), liste(7, 13), liste(14, 15)))
+                   % (liste(0, 7), liste(7, 13), liste(14, len(PIED))))
         demo = lire(d["demo"]) if d.get("demo") else ""
-        main = top + demo + bloc + etapes + perim + faq + voisins
+        sommaire = ('<section class="somm"><div class="wrap"><h2>Tous les services<span class="dot">.</span></h2><div class="somm-g">%s</div></div></section>'
+                    % "".join('<div><h3>%s</h3><ul>%s</ul></div>' % (e(g), "".join('<li><a href="%s"><b>%s</b></a><span>%s</span><em>%s</em></li>' % (u, e(n), e(x), e(p)) for n, u, x, p in [(n, "#devis", x, "au devis") if u in ATTENTE else (n, u, x, p) for n, u, x, p in l])) for g, l in d["sommaire"])) if d.get("sommaire") else ""
+        main = top + sommaire + demo + montre(d.get("montre")) + repere(d.get("repere")) + bloc + etapes + perim + faq + voisins
         t = re.sub(r'<section class="top">.*(?=<section class="end")', lambda m: main + "\n  ", t, count=1, flags=re.S)
         t = re.sub(r'<h2>Votre devis, demain.*?</p>', lambda m: '<h2>Parlons-en<span class="dot">.</span></h2><p class="lead">Dites-nous en deux lignes ce que vous vendez et ce qui vous manque. Aurélien vous répond sous 24 h ouvrées.</p>', t, count=1, flags=re.S)
         t = t.replace("Recevoir mon devis sous 24 h", "Envoyer ma demande").replace('class="g">Devis sous 24 h', 'class="g">Écrire').replace("Votre devis arrive sous 24 h, par mail.", "Aurélien vous répond sous 24 h ouvrées.")
@@ -399,7 +485,7 @@ def pages_axes(sortie):
         ld = [service, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in d["faq"]]},
               {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i, "name": n, "item": SITE + u} for i, (n, u) in enumerate(chemin, 1)]}]
         t = re.sub(r'<script type="application/ld\+json">.*?</script>', lambda m: "\n".join('<script type="application/ld+json">%s</script>' % json.dumps(o, ensure_ascii=False) for o in ld), t, count=1, flags=re.S)
-        t = t.replace("</style>", CSS_SITES + CSS_AXES + (CSS_DEMO if demo else "") + "</style>", 1)
+        t = t.replace("</style>", CSS_SITES + CSS_AXES + (CSS_ESSAI if d.get("essai") else "") + (CSS_DEMO if demo else "") + "</style>", 1)
         t = t.replace("</body>", '<script src="/assets/nv-contact.js" defer></script>\n</body>', 1)
         ecrire(sortie, url, t)
         urls.append(url)
@@ -433,6 +519,16 @@ CSS_DEMO = """
 
 
 CSS_AXES = """
+.somm{padding:clamp(64px,9vw,120px) 0}
+.somm-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px clamp(28px,5vw,64px);margin-top:40px}
+.somm h3{font-size:24px;color:var(--ink2);margin:0 0 6px}
+.somm ul{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink2)}
+.somm li{padding:16px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+.somm li a{color:var(--ink2);font-size:18px}
+.somm li a:hover{color:var(--accent-d)}
+.somm li span,.somm li em{display:block;margin-top:3px}
+.somm li em{font-style:normal;font-weight:600;color:var(--accent-d)}
+@media (max-width:860px){.somm-g{grid-template-columns:minmax(0,1fr)}}
 .top h1{font-size:clamp(38px,5.2vw,68px)}
 .fil{font-size:14px;color:var(--muted);margin-bottom:26px}
 .fil a{text-decoration:none}
@@ -528,6 +624,18 @@ LLMS = """# Novyance
 - [Création de site e-commerce](https://novyance.fr/pages/creation-site-e-commerce) : à partir de 690 €, puis dès 39 € par mois. Environ trois semaines. Suivi : engagement de 6 mois, puis un mois de préavis.
 - [Référencement Shopify et e-commerce](https://novyance.fr/pages/referencement-shopify) : à partir de 99 € par mois.
 
+- [Gestion des revendeurs](https://novyance.fr/pages/gestion-revendeurs) : suivi quotidien des boutiques d'une marque (commandes, réassort, retours). Dès 690 € par mois, dès 990 € avec la recherche de boutiques.
+- [SAV externalisé](https://novyance.fr/pages/sav-externalise) : réponses aux clients des petites boutiques en ligne, les jours ouvrés. Dès 390 € par mois jusqu'à 100 demandes.
+- [Réponse aux appels d'offres](https://novyance.fr/pages/reponse-appels-offres) : tri des marchés, dossier et mémoire technique. Dès 590 € le dossier, sans pourcentage.
+- [Facture électronique](https://novyance.fr/pages/facture-electronique-tpe) : choix de la plateforme, réglages et première facture. Dès 290 €.
+- [Relance de devis](https://novyance.fr/pages/logiciel-relance-devis) : l'outil relance les devis sans réponse et s'arrête dès que le client répond. Dès 590 €, puis dès 89 € par mois.
+- [Tous nos services](https://novyance.fr/pages/nos-services) : la liste complète, avec la vidéo et la publicité au devis.
+- [Standard téléphonique IA](https://novyance.fr/pages/standard-telephonique-ia) : à partir de 99 € par mois. Réponse aux mails et formulaires seule : à partir de 99 € par mois.
+- [Avis Google et relance d'anciens clients](https://novyance.fr/pages/avis-google-et-relance-clients) : à partir de 59 € par mois ; relance à partir de 390 € la campagne.
+- [Formation IA à Lyon](https://novyance.fr/pages/formation-ia-entreprise-lyon) : à partir de 690 € la demi-journée pour le groupe.
+- [Prospection en marque blanche](https://novyance.fr/pages/prospection-marque-blanche) : à partir de 390 € par mois et par client suivi.
+- [Fiches produits Shopify](https://novyance.fr/pages/fiches-produits-shopify) : à partir de 9 € la fiche, par lot de 50.
+
 ## Pages utiles
 
 - [Agence de prospection B2B à Lyon](https://novyance.fr/pages/agence-prospection-b2b-lyon)
@@ -615,7 +723,7 @@ def main():
                                      '<main><a class="b" href="/">novyance<i>.</i></a><h1>Cette page n\'existe pas<i>.</i></h1><p>L\'adresse a peut-être changé. Voici où aller.</p>'
                                      '<ul><li><a href="/pages/prospection-automatisee">Prospection commerciale</a></li><li><a href="/pages/gestion-e-commerce">Gestion e-commerce</a></li><li><a href="/pages/site-internet">Sites internet dès 400 €</a></li><li><a href="/pages/outils-metier">Outils sur mesure</a></li><li><a href="/blogs/blog">Le blog</a></li></ul>'
                                      '<a class="t" href="tel:+33786523681">Appeler le 07 86 52 36 81</a></main>', encoding="utf-8")
-    (sortie / "llms.txt").write_text(LLMS, encoding="utf-8")
+    (sortie / "llms.txt").write_text("\n".join(l for l in LLMS.split("\n") if not any(SITE + u + ")" in l for u in ATTENTE)), encoding="utf-8")
     (sortie / (INDEXNOW + ".txt")).write_text(INDEXNOW, encoding="utf-8")
     if (RACINE / "outils/CNAME-novyance").exists():
         shutil.copy(RACINE / "outils/CNAME-novyance", sortie / "CNAME")

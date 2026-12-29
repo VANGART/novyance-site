@@ -1,0 +1,211 @@
+{
+ "url": "/pages/avis-google-et-relance-clients",
+ "axe": "services",
+ "zone_ld": "FR",
+ "lien": "Avis Google et relance clients",
+ "title": "Gestion des avis Google, dès 59 € par mois · Novyance",
+ "description": "Une demande d'avis à chaque client, une réponse prête pour chaque avis Google, bon ou mauvais. Vous validez, c'est publié. Dès 59 € par mois.",
+ "kick": "Avis Google et relance clients",
+ "h1": "Vos clients sont contents, et personne ne le sait",
+ "lead": "Un client satisfait laisse rarement un avis si on ne le lui demande pas. On le demande pour vous, au bon moment, et on prépare une réponse à chaque avis. Vous validez.",
+ "pour": "Pour <b>les commerces</b>, <b>les artisans</b>, <b>les instituts</b> et tous ceux qui ont déjà un fichier clients.",
+ "carte": {
+  "titre": "Le prix",
+  "sous": "Avis Google",
+  "lignes": [
+   [
+    "Demande d'avis à chaque client",
+    "compris"
+   ],
+   [
+    "Une relance, pas plus",
+    "compris"
+   ],
+   [
+    "Réponses préparées pour vous",
+    "compris"
+   ],
+   [
+    "Bilan chaque mois",
+    "compris"
+   ]
+  ],
+  "total": "Au mois",
+  "prix": "dès 59 €",
+  "suite": "par mois",
+  "note": "Relance d'anciens clients : dès 390 € la campagne, sur votre fichier. TVA non applicable, article 293 B du CGI."
+ },
+ "bloc": {
+  "h2": "Des avis vrais, une relance propre",
+  "intro": [
+   "On demande un avis à tous vos clients, pas seulement aux plus contents. Aucun cadeau en échange, aucun avis écrit à leur place.",
+   "Pour la relance, on écrit à vos clients au sujet de produits ou de services proches de ce qu'ils ont acheté. Chacun peut refuser la suite en un clic."
+  ],
+  "points": [
+   [
+    "Le bon moment",
+    "La demande part après la livraison ou la fin du chantier."
+   ],
+   [
+    "Une réponse à chaque avis",
+    "Préparée pour vous, y compris quand l'avis est mauvais."
+   ],
+   [
+    "Un fichier remis en ordre",
+    "Doublons et adresses mortes retirés avant l'envoi."
+   ],
+   [
+    "Une vraie raison d'écrire",
+    "Entretien à prévoir, nouveauté, saison : pas une promotion de plus."
+   ]
+  ]
+ },
+ "etapes": [
+  [
+   "Votre fichier",
+   "On regarde ce que vous avez et ce qu'on a le droit d'utiliser."
+  ],
+  [
+   "Les messages",
+   "On les écrit, vous les validez."
+  ],
+  [
+   "L'envoi",
+   "Par petits lots, depuis votre adresse."
+  ],
+  [
+   "Les réponses",
+   "Elles arrivent chez vous, avec un bilan écrit."
+  ]
+ ],
+ "oui": [
+  "Le tri du fichier",
+  "L'écriture des messages",
+  "Les envois",
+  "Les réponses aux avis, à valider"
+ ],
+ "non": [
+  "L'achat de fichiers",
+  "Les faux avis ou les avis payés",
+  "La vente à vos clients"
+ ],
+ "faq": [
+  [
+   "Pouvez-vous faire supprimer un mauvais avis ?",
+   "Seulement le signaler à Google s'il ne respecte pas ses règles. La décision revient à Google."
+  ],
+  [
+   "Combien d'avis vais-je obtenir ?",
+   "Personne ne peut le dire d'avance. On mesure les demandes envoyées et les avis reçus."
+  ],
+  [
+   "Ai-je le droit d'écrire à mes anciens clients ?",
+   "Oui, pour des produits ou services proches de leur achat, s'ils ont été informés et peuvent refuser facilement. On vérifie votre fichier avant."
+  ],
+  [
+   "Je n'ai pas de fichier clients. On fait comment ?",
+   "On part de vos factures ou de votre logiciel de caisse, si les coordonnées y sont."
+  ]
+ ],
+ "service": "Gestion des avis Google et relance de clients existants",
+ "offre": "59",
+ "essai": {
+  "titre": "Trois réponses prêtes à publier",
+  "champ": "Entreprise",
+  "place": "Votre entreprise et votre ville",
+  "bouton": "Recevoir mes réponses",
+  "promesse": "Sous 24 h ouvrées, par mail : une réponse écrite pour trois de vos avis Google."
+ },
+ "montre": {
+  "h2": "Un avis, une réponse",
+  "lead": "Même un mauvais avis mérite une réponse calme. Vos futurs clients la lisent.",
+  "fictif": "Exemple fictif : noms et situations inventés.",
+  "onglets": [
+   [
+    "Bon avis",
+    [
+     "Julie, 5 étoiles",
+     [
+      "« Pose rapide et chantier laissé propre. »"
+     ]
+    ],
+    [
+     "La réponse préparée",
+     [
+      "Merci Julie. Toute l'équipe tient à laisser une maison propre en partant, je leur transmets.",
+      "Profitez bien de votre nouvelle cuisine.",
+      "Marc"
+     ]
+    ]
+   ],
+   [
+    "Avis moyen",
+    [
+     "Karim, 3 étoiles",
+     [
+      "« Bon travail, mais une semaine de retard. »"
+     ]
+    ],
+    [
+     "La réponse préparée",
+     [
+      "Merci Karim. Vous avez raison pour le retard : la livraison du plan de travail a glissé et j'aurais dû vous prévenir plus tôt.",
+      "Nous appelons maintenant chaque client dès qu'une date bouge.",
+      "Marc"
+     ]
+    ]
+   ],
+   [
+    "Mauvais avis",
+    [
+     "Anonyme, 1 étoile",
+     [
+      "« Injoignable depuis dix jours. »"
+     ]
+    ],
+    [
+     "La réponse préparée",
+     [
+      "Bonjour. Dix jours sans réponse, ce n'est pas normal, et je vous présente mes excuses.",
+      "Je ne retrouve pas votre dossier avec ce nom. Appelez-moi directement, je m'en occupe aujourd'hui.",
+      "Marc"
+     ]
+    ]
+   ]
+  ]
+ },
+ "repere": {
+  "h2": "Trois façons de s'en occuper",
+  "tetes": [
+   "Quand vous avez le temps",
+   "Un logiciel d'avis",
+   "Novyance"
+  ],
+  "lignes": [
+   [
+    "La demande au client",
+    "Quand on y pense",
+    "Automatique, à régler",
+    "Envoyée après chaque prestation"
+   ],
+   [
+    "La réponse",
+    "Souvent oubliée",
+    "Un modèle à compléter",
+    "Écrite pour cet avis, vous validez"
+   ],
+   [
+    "Un mauvais avis",
+    "On y pense la nuit",
+    "Une alerte",
+    "Une alerte et une réponse prête"
+   ],
+   [
+    "Votre temps",
+    "Le plus long",
+    "Le réglage, puis le suivi",
+    "Quelques minutes pour valider"
+   ]
+  ]
+ }
+}
