@@ -14,7 +14,7 @@
 
 - [Gestion des revendeurs](https://novyance.fr/pages/gestion-revendeurs) : suivi quotidien des boutiques d'une marque (commandes, réassort, retours). Dès 690 € par mois, dès 990 € avec la recherche de boutiques.
 - [SAV externalisé](https://novyance.fr/pages/sav-externalise) : réponses aux clients des petites boutiques en ligne, les jours ouvrés. Dès 390 € par mois jusqu'à 100 demandes.
-- [Réponse aux appels d'offres](https://novyance.fr/pages/reponse-appels-offres) : tri des marchés, dossier et mémoire technique. Dès 590 € le dossier, sans pourcentage.
+- [Réponse aux appels d'offres](https://novyance.fr/pages/reponse-appels-offres) : tri des marchés, dossier et mémoire technique. Dès 390 € le dossier, puis 5 % du montant de la première année si le marché est gagné, avec un plafond.
 - [Facture électronique](https://novyance.fr/pages/facture-electronique-tpe) : choix de la plateforme, réglages et première facture. Dès 290 €.
 - [Relance de devis](https://novyance.fr/pages/logiciel-relance-devis) : l'outil relance les devis sans réponse et s'arrête dès que le client répond. Dès 590 €, puis dès 89 € par mois.
 - [Tous nos services](https://novyance.fr/pages/nos-services) : la liste complète, avec la vidéo et la publicité au devis.
