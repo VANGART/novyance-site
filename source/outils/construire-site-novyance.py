@@ -115,7 +115,7 @@ MENU = """<nav class="nvm" id="nvm" aria-label="Menu">
   <a href="/pages/site-internet">Sites internet<small>À partir de 400 €, en ligne en 10 jours ouvrés</small></a>
   <a href="/pages/outils-metier">Outils sur mesure<small>À partir de 590 €, puis 89 € par mois</small></a>
   <a href="/pages/automatisation-ia-entreprise">Automatisation et IA<small>Ce qui se répète, on l'automatise</small></a>
-  <a href="/pages/nos-services">Tous nos services<small>Relance de devis, avis Google, formation, vidéo</small></a>
+  <a href="/pages/nos-services">Tous nos services<small>SAV, revendeurs, appels d'offres, facture électronique</small></a>
   <a href="/blogs/blog">Blog</a>
   <div class="nvm-ct">
     <a href="tel:+33786523681" class="nvm-tel">07 86 52 36 81</a>
@@ -134,7 +134,9 @@ PIED = [("/pages/prospection-automatisee", "Agence de prospection B2B"), ("/page
         ("/pages/nos-services", "Tous nos services"), ("/pages/standard-telephonique-ia", "Standard téléphonique IA"),
         ("/pages/avis-google-et-relance-clients", "Avis Google et relance clients"), ("/pages/formation-ia-entreprise-lyon", "Formation IA à Lyon"),
         ("/pages/prospection-marque-blanche", "Prospection en marque blanche"), ("/pages/fiches-produits-shopify", "Fiches produits Shopify"),
-        ("/pages/logiciel-relance-devis", "Relance de devis")]
+        ("/pages/logiciel-relance-devis", "Relance de devis"), ("/pages/gestion-revendeurs", "Gestion des revendeurs"),
+        ("/pages/sav-externalise", "SAV externalisé"), ("/pages/reponse-appels-offres", "Réponse aux appels d'offres"),
+        ("/pages/facture-electronique-tpe", "Facture électronique")]
 # pages écrites mais pas encore proposées (« attente » dans seo/axes) : construites seulement avec --tout, sans aucun lien vers elles sinon
 ATTENTE = set() if "--tout" in sys.argv else {d["url"] for d in (json.loads(f.read_text(encoding="utf-8")) for f in (RACINE / "seo/axes").glob("*.json")) if d.get("attente")}
 PIED = [x for x in PIED if x[0] not in ATTENTE]
@@ -622,6 +624,10 @@ LLMS = """# Novyance
 - [Création de site e-commerce](https://novyance.fr/pages/creation-site-e-commerce) : à partir de 690 €, puis dès 39 € par mois. Environ trois semaines. Suivi : engagement de 6 mois, puis un mois de préavis.
 - [Référencement Shopify et e-commerce](https://novyance.fr/pages/referencement-shopify) : à partir de 99 € par mois.
 
+- [Gestion des revendeurs](https://novyance.fr/pages/gestion-revendeurs) : suivi quotidien des boutiques d'une marque (commandes, réassort, retours). Dès 690 € par mois, dès 990 € avec la recherche de boutiques.
+- [SAV externalisé](https://novyance.fr/pages/sav-externalise) : réponses aux clients des petites boutiques en ligne, les jours ouvrés. Dès 390 € par mois jusqu'à 100 demandes.
+- [Réponse aux appels d'offres](https://novyance.fr/pages/reponse-appels-offres) : tri des marchés, dossier et mémoire technique. Dès 590 € le dossier, sans pourcentage.
+- [Facture électronique](https://novyance.fr/pages/facture-electronique-tpe) : choix de la plateforme, réglages et première facture. Dès 290 €.
 - [Relance de devis](https://novyance.fr/pages/logiciel-relance-devis) : l'outil relance les devis sans réponse et s'arrête dès que le client répond. Dès 590 €, puis dès 89 € par mois.
 - [Tous nos services](https://novyance.fr/pages/nos-services) : la liste complète, avec la vidéo et la publicité au devis.
 - [Standard téléphonique IA](https://novyance.fr/pages/standard-telephonique-ia) : à partir de 99 € par mois. Réponse aux mails et formulaires seule : à partir de 99 € par mois.

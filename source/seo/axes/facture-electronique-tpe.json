@@ -1,0 +1,215 @@
+{
+ "url": "/pages/facture-electronique-tpe",
+ "axe": "services",
+ "zone_ld": "FR",
+ "lien": "Facture électronique",
+ "title": "Facture électronique pour TPE : mise en route · Novyance",
+ "description": "Choix de la plateforme, réglages, premier essai et formation : on prépare votre TPE ou micro-entreprise à la facture électronique. Dès 290 €.",
+ "kick": "Facture électronique",
+ "h1": "Votre facturation prête avant septembre 2027",
+ "lead": "Les entreprises soumises à la réforme doivent déjà pouvoir recevoir des factures électroniques. Les TPE et micro-entreprises devront en émettre à partir du 1er septembre 2027. On choisit l'outil avec vous, on l'installe et on fait la première facture ensemble.",
+ "pour": "Pour <b>les artisans</b>, <b>les commerces</b>, <b>les indépendants</b> et <b>les micro-entreprises</b>, même sans TVA à facturer.",
+ "essai": {
+  "titre": "Où en êtes-vous ?",
+  "champ": "Logiciel",
+  "place": "Votre outil actuel : Excel, Word, logiciel",
+  "bouton": "Savoir quoi faire",
+  "promesse": "Sous 24 h ouvrées, par mail : ce qu'il vous reste à faire, dans l'ordre."
+ },
+ "carte": {
+  "titre": "Le prix",
+  "sous": "Mise en route",
+  "lignes": [
+   [
+    "Point sur vos factures",
+    "compris"
+   ],
+   [
+    "Choix de la plateforme avec vous",
+    "compris"
+   ],
+   [
+    "Réglages et reprise des clients",
+    "compris"
+   ],
+   [
+    "Première facture ensemble",
+    "comprise"
+   ]
+  ],
+  "total": "Une seule fois",
+  "prix": "dès 290 €",
+  "suite": "la mise en route",
+  "note": "L'abonnement à la plateforme, s'il y en a un, est payé directement à l'éditeur. TVA non applicable, article 293 B du CGI."
+ },
+ "montre": {
+  "h2": "Selon votre situation",
+  "lead": "Choisissez ce qui vous ressemble.",
+  "fictif": "Exemple fictif : noms et situations inventés.",
+  "onglets": [
+   [
+    "Je suis sur Excel",
+    [
+     "Aujourd'hui",
+     [
+      "Un fichier par facture",
+      "Un PDF envoyé par mail",
+      "Les paiements suivis à part"
+     ]
+    ],
+    [
+     "Ce qu'on fait",
+     [
+      "On choisit une plateforme simple, adaptée à votre volume.",
+      "On reprend vos clients et vos prix.",
+      "On fait la première facture ensemble, puis vous continuez."
+     ]
+    ]
+   ],
+   [
+    "J'ai un logiciel",
+    [
+     "Aujourd'hui",
+     [
+      "Vos devis et factures y sont déjà",
+      "Vous ne savez pas s'il est prêt"
+     ]
+    ],
+    [
+     "Ce qu'on fait",
+     [
+      "On vérifie avec l'éditeur ce qui est prévu.",
+      "S'il convient, on active et on règle. On ne change rien pour le plaisir.",
+      "S'il ne convient pas, on prépare le passage."
+     ]
+    ]
+   ],
+   [
+    "J'ai un comptable",
+    [
+     "Aujourd'hui",
+     [
+      "Vous lui envoyez tout chaque mois",
+      "Il a peut-être déjà un outil"
+     ]
+    ],
+    [
+     "Ce qu'on fait",
+     [
+      "On commence par lui demander sa préférence.",
+      "On installe l'outil choisi chez vous.",
+      "On fixe ensemble qui dépose quoi, et quand."
+     ]
+    ]
+   ]
+  ]
+ },
+ "repere": {
+  "h2": "Trois façons de s'y mettre",
+  "tetes": [
+   "Attendre l'été 2027",
+   "Seul, avec un tutoriel",
+   "Novyance"
+  ],
+  "lignes": [
+   [
+    "Le choix de l'outil",
+    "Dans l'urgence",
+    "À comparer vous-même",
+    "Expliqué, puis décidé avec vous"
+   ],
+   [
+    "Vos clients et vos prix",
+    "À reprendre vite",
+    "À saisir",
+    "Repris avec vous"
+   ],
+   [
+    "Le premier essai",
+    "Sur une vraie facture urgente",
+    "Seul",
+    "Ensemble, sans pression"
+   ],
+   [
+    "Le coût",
+    "Difficile à prévoir",
+    "Votre temps",
+    "Dès 290 €"
+   ]
+  ]
+ },
+ "bloc": {
+  "h2": "Simple, et sans vous vendre un logiciel",
+  "intro": [
+   "On n'édite pas de logiciel de facturation. On compare selon votre métier, votre volume et ce que votre comptable utilise.",
+   "On s'occupe de l'installation et de la prise en main. Les questions de TVA et d'impôt restent chez votre comptable ou l'administration."
+  ],
+  "points": [
+   [
+    "Une plateforme agréée",
+    "On vérifie qu'elle figure sur la liste officielle."
+   ],
+   [
+    "Des fiches clients complètes",
+    "Les informations demandées sont ajoutées avant l'échéance."
+   ],
+   [
+    "Une fiche pour l'équipe",
+    "Comment envoyer, corriger et retrouver une facture."
+   ],
+   [
+    "Et vos devis ?",
+    "On peut ajouter leur relance automatique, si elle vous sert."
+   ]
+  ]
+ },
+ "etapes": [
+  [
+   "Un appel de 20 minutes",
+   "Votre outil, votre volume, votre comptable."
+  ],
+  [
+   "Le choix",
+   "Deux options au plus, avec leur coût."
+  ],
+  [
+   "L'installation",
+   "Réglages, clients, modèles de facture."
+  ],
+  [
+   "La première facture",
+   "On la fait ensemble."
+  ]
+ ],
+ "oui": [
+  "Le choix avec vous",
+  "Les réglages",
+  "La reprise des clients",
+  "La prise en main"
+ ],
+ "non": [
+  "Le conseil fiscal et comptable",
+  "L'abonnement à la plateforme",
+  "La saisie de vos anciennes factures"
+ ],
+ "faq": [
+  [
+   "Je suis en micro-entreprise sans TVA. Suis-je concerné ?",
+   "En principe oui : être en franchise de TVA ne dispense pas de la réforme. Quelques activités font exception. En cas de doute, on vous renvoie vers votre comptable ou le service des impôts."
+  ],
+  [
+   "Un PDF envoyé par mail suffit-il ?",
+   "Non, pas pour les factures concernées. Elles doivent passer par une plateforme agréée, dans un format précis."
+  ],
+  [
+   "Et pour mes clients particuliers ?",
+   "Les règles sont différentes : certaines informations sont transmises à l'administration. On regarde ce que votre outil prévoit."
+  ],
+  [
+   "La date peut-elle encore changer ?",
+   "La loi permet un court décalage par décret. On vérifie les dates en vigueur sur les sites officiels avant votre mise en route."
+  ]
+ ],
+ "service": "Mise en route de la facturation électronique",
+ "offre": "290"
+}

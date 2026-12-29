@@ -3,31 +3,31 @@
  "axe": "services",
  "zone_ld": "FR",
  "lien": "Nos services",
- "title": "Tous nos services : IA, vidéo, publicité, sites · Novyance",
- "description": "Relance de devis, avis Google, formation IA, vidéo, publicité, sites et outils : tous les services de Novyance à Lyon et en France, avec leurs prix.",
+ "title": "Tous nos services pour TPE et marques · Novyance",
+ "description": "Prospection, revendeurs, SAV, appels d'offres, facture électronique, relance de devis, avis Google, formation IA : tous nos services, avec leurs prix.",
  "kick": "Nos services",
  "h1": "Dites ce qui bloque, on vous dit quoi faire",
- "lead": "Trouver des clients, ne plus perdre de demandes, vendre en ligne, gagner du temps : chaque service se prend seul, avec son prix affiché.",
+ "lead": "Trouver des clients, puis s'en occuper. Répondre, relancer, suivre, livrer un dossier à l'heure : on fait aussi le quotidien. Chaque service se prend seul.",
  "pour": "Pour <b>les artisans</b>, <b>les commerces</b>, <b>les marques</b> et <b>les entreprises de services</b>.",
  "carte": {
   "titre": "Les prix",
   "sous": "Pour situer",
   "lignes": [
    [
-    "Relance de devis",
-    "dès 590 €, puis 89 € / mois"
+    "Gestion des revendeurs",
+    "dès 690 € / mois"
    ],
    [
-    "Avis Google",
-    "dès 59 € / mois"
+    "SAV externalisé",
+    "dès 390 € / mois"
    ],
    [
-    "Fiches produits",
-    "dès 9 € la fiche"
+    "Appel d'offres",
+    "dès 590 € le dossier"
    ],
    [
-    "Formation IA, demi-journée",
-    "dès 690 €"
+    "Facture électronique",
+    "dès 290 €"
    ]
   ],
   "total": "Prospection",
@@ -52,9 +52,32 @@
      "dès 490 € par mois"
     ],
     [
+     "Réponse aux appels d'offres",
+     "/pages/reponse-appels-offres",
+     "Le tri, le dossier et le mémoire technique.",
+     "dès 590 € le dossier"
+    ],
+    [
      "Marque blanche pour agences",
      "/pages/prospection-marque-blanche",
      "Vous vendez la prospection à vos clients, on la fait.",
+     "dès 390 € par mois"
+    ]
+   ]
+  ],
+  [
+   "Gérer le quotidien",
+   [
+    [
+     "Gestion des revendeurs",
+     "/pages/gestion-revendeurs",
+     "Commandes, réassort, soucis : vos boutiques sont suivies.",
+     "dès 690 € par mois"
+    ],
+    [
+     "SAV externalisé",
+     "/pages/sav-externalise",
+     "On répond à vos clients avec vos règles et votre ton.",
      "dès 390 € par mois"
     ]
    ]
@@ -132,6 +155,12 @@
      "dès 400 €"
     ],
     [
+     "Être cité par ChatGPT et les IA",
+     "#devis",
+     "Un site et des informations que les assistants peuvent lire.",
+     "au devis"
+    ],
+    [
      "Vidéo courte",
      "#devis",
      "Vidéos pour LinkedIn, votre site ou vos fiches produits.",
@@ -148,6 +177,12 @@
   [
    "Gagner du temps",
    [
+    [
+     "Facture électronique",
+     "/pages/facture-electronique-tpe",
+     "Votre outil choisi, réglé et essayé avec vous.",
+     "dès 290 €"
+    ],
     [
      "Outil sur mesure",
      "/pages/outils-metier",
