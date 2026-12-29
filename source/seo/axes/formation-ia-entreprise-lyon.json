@@ -99,6 +99,10 @@
    "Le prix est pour le groupe. Au-delà de huit personnes, on conseille deux sessions."
   ],
   [
+   "Mon OPCO peut-il payer ?",
+   "Non. Cette prise en charge demande un organisme certifié Qualiopi, et Novyance ne l'est pas. Si elle est indispensable pour vous, choisissez un organisme certifié."
+  ],
+  [
    "Quel outil d'IA utilise-t-on ?",
    "Celui que vous avez déjà, ou un outil choisi avec vous avant l'atelier."
   ],
@@ -108,5 +112,113 @@
   ]
  ],
  "service": "Formation à l'intelligence artificielle pour petites entreprises",
- "offre": "690"
+ "offre": "690",
+ "essai": {
+  "titre": "Votre tâche la plus longue, testée",
+  "champ": "Tâche",
+  "place": "La tâche qui vous prend le plus de temps",
+  "bouton": "Savoir si l'IA peut la faire",
+  "promesse": "Sous 24 h ouvrées, par mail : oui, non ou en partie, avec la méthode en quelques lignes."
+ },
+ "montre": {
+  "h2": "Avant et après l'atelier",
+  "lead": "Trois tâches courantes. Vous relisez toujours avant d'envoyer.",
+  "fictif": "Exemple fictif : noms et situations inventés.",
+  "onglets": [
+   [
+    "Un compte rendu",
+    [
+     "Vos notes",
+     [
+      "rdv mme faure mardi",
+      "veut 2 devis, terrasse bois ou composite",
+      "budget 6000 max, avant mai",
+      "voisin a dit ok pour l'accès"
+     ]
+    ],
+    [
+     "Ce qui en sort",
+     [
+      "Bonjour Madame Faure,",
+      "Suite à notre visite de mardi, je vous prépare deux devis : une terrasse en bois et une en composite, dans votre budget de 6 000 €.",
+      "L'accès par le terrain voisin est confirmé. Pour finir avant mai, il faudrait choisir d'ici fin mars.",
+      "Vous les recevez vendredi."
+     ]
+    ]
+   ],
+   [
+    "Un mail difficile",
+    [
+     "La situation",
+     [
+      "Client mécontent, livraison en retard de quatre jours",
+      "Le transporteur est en cause",
+      "On peut offrir la livraison suivante"
+     ]
+    ],
+    [
+     "Ce qui en sort",
+     [
+      "Bonjour Monsieur Roche,",
+      "Votre commande arrive avec quatre jours de retard et vous n'avez pas été prévenu. Je vous présente mes excuses.",
+      "Elle est maintenant prévue jeudi matin. La livraison de votre prochaine commande est pour nous."
+     ]
+    ]
+   ],
+   [
+    "Un long document",
+    [
+     "Le document",
+     [
+      "Contrat d'entretien, 14 pages",
+      "Reçu ce matin",
+      "À signer avant vendredi"
+     ]
+    ],
+    [
+     "Ce qui en sort",
+     [
+      "Durée : 3 ans, renouvelé sans rappel",
+      "Préavis : 6 mois, par lettre recommandée",
+      "Prix : révisé chaque année",
+      "À vérifier page 9 : les pièces ne semblent pas comprises"
+     ]
+    ]
+   ]
+  ]
+ },
+ "repere": {
+  "h2": "Quelle formation pour vous",
+  "tetes": [
+   "Vidéos en ligne",
+   "Organisme de formation",
+   "Novyance"
+  ],
+  "lignes": [
+   [
+    "Le contenu",
+    "Le même pour tous",
+    "Un programme établi",
+    "Vos tâches, vos documents"
+   ],
+   [
+    "Le groupe",
+    "Seul",
+    "Souvent plusieurs entreprises",
+    "Votre équipe"
+   ],
+   [
+    "Le prix",
+    "Variable",
+    "Souvent sur devis",
+    "Dès 690 € pour le groupe"
+   ],
+   [
+    "Prise en charge par un OPCO",
+    "Rarement",
+    "Possible si certifié Qualiopi",
+    "Non"
+   ]
+  ]
+ }
 }

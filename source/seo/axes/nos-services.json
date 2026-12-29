@@ -4,26 +4,26 @@
  "zone_ld": "FR",
  "lien": "Nos services",
  "title": "Tous nos services : IA, vidéo, publicité, sites · Novyance",
- "description": "Standard téléphonique, avis Google, formation IA, vidéo, publicité, sites et outils : tous les services de Novyance à Lyon et en France, avec leurs prix.",
+ "description": "Relance de devis, avis Google, formation IA, vidéo, publicité, sites et outils : tous les services de Novyance à Lyon et en France, avec leurs prix.",
  "kick": "Nos services",
- "h1": "Un seul interlocuteur pour ce qui vous manque",
- "lead": "Nos deux métiers sont la prospection et l'e-commerce. Autour, on installe ce qui fait gagner des ventes ou du temps à une petite entreprise. Chaque service se prend seul.",
+ "h1": "Dites ce qui bloque, on vous dit quoi faire",
+ "lead": "Trouver des clients, ne plus perdre de demandes, vendre en ligne, gagner du temps : chaque service se prend seul, avec son prix affiché.",
  "pour": "Pour <b>les artisans</b>, <b>les commerces</b>, <b>les marques</b> et <b>les entreprises de services</b>.",
  "carte": {
   "titre": "Les prix",
   "sous": "Pour situer",
   "lignes": [
    [
-    "Standard téléphonique IA",
-    "dès 149 € / mois"
-   ],
-   [
-    "Réponse aux demandes",
-    "dès 99 € / mois"
+    "Relance de devis",
+    "dès 590 €, puis 89 € / mois"
    ],
    [
     "Avis Google",
     "dès 59 € / mois"
+   ],
+   [
+    "Fiches produits",
+    "dès 9 € la fiche"
    ],
    [
     "Formation IA, demi-journée",
@@ -63,10 +63,16 @@
    "Ne plus perdre de demandes",
    [
     [
+     "Relance de devis",
+     "/pages/logiciel-relance-devis",
+     "Vos devis sans réponse, relancés avec vos mots.",
+     "dès 590 €, puis 89 € par mois"
+    ],
+    [
      "Standard téléphonique IA",
      "/pages/standard-telephonique-ia",
      "Il répond quand vous êtes occupé et vous envoie le résumé.",
-     "dès 149 € par mois"
+     "dès 99 € par mois"
     ],
     [
      "Réponse aux demandes",
@@ -112,7 +118,7 @@
      "Fiches produits Shopify",
      "/pages/fiches-produits-shopify",
      "Textes, traductions et référencement, par lots.",
-     "dès 5 € la fiche"
+     "dès 9 € la fiche"
     ]
    ]
   ],
@@ -175,8 +181,8 @@
     "La prospection, si vous vendez à des entreprises ou à des boutiques."
    ],
    [
-    "Vous ratez des appels",
-    "Le standard téléphonique et la réponse aux demandes."
+    "Vos devis restent sans réponse",
+    "La relance de devis, avant de chercher de nouveaux clients."
    ],
    [
     "Vos clients ne reviennent pas",
@@ -236,5 +242,12 @@
   ]
  ],
  "service": "Services commerciaux et numériques pour petites entreprises",
- "offre": null
+ "offre": null,
+ "essai": {
+  "titre": "Par où commencer ?",
+  "champ": "Besoin",
+  "place": "Ce qui vous manque, en une phrase",
+  "bouton": "Recevoir une réponse",
+  "promesse": "Sous 24 h ouvrées, par mail : le service utile, son prix, ou un non si on ne peut pas aider."
+ }
 }

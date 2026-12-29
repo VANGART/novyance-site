@@ -3,11 +3,11 @@
  "axe": "services",
  "zone_ld": "FR",
  "lien": "Standard téléphonique IA",
- "title": "Standard téléphonique IA pour artisans et PME · Novyance",
- "description": "Vous ratez des appels sur chantier ou en rendez-vous ? Un standard téléphonique IA répond, note la demande et vous envoie le résumé. Dès 149 € par mois.",
+ "title": "Standard téléphonique IA pour artisan, dès 99 € · Novyance",
+ "description": "Un standard téléphonique IA installé et réglé pour vous : il répond quand vous ne pouvez pas, note la demande et vous envoie le résumé. Dès 99 € par mois.",
  "kick": "Standard téléphonique IA",
- "h1": "Un appel manqué, c'est un client pour un autre",
- "lead": "Quand vous ne pouvez pas décrocher, le standard répond, pose vos questions et vous envoie un résumé. Vous rappelez en sachant déjà de quoi il s'agit. Vos demandes par mail et par formulaire peuvent être traitées de la même façon.",
+ "h1": "Le téléphone sonne, vous êtes sur le toit",
+ "lead": "Le standard décroche, pose vos questions et vous envoie le résumé. Vous rappelez en sachant déjà de quoi il s'agit. On l'installe, on l'essaie avec vous et on le corrige.",
  "pour": "Pour <b>les artisans</b>, <b>les garages</b>, <b>les entreprises de services</b> et tous ceux qui travaillent loin du téléphone.",
  "carte": {
   "titre": "Le prix",
@@ -31,9 +31,9 @@
    ]
   ],
   "total": "Au mois",
-  "prix": "dès 149 €",
+  "prix": "dès 99 €",
   "suite": "par mois",
-  "note": "Réponse aux mails et aux formulaires seule : dès 99 € par mois. Mise en route et volume d'appels écrits au devis. TVA non applicable, article 293 B du CGI."
+  "note": "Mise en route et volume d'appels écrits au devis. Réponse aux mails et aux formulaires : dès 99 € par mois. TVA non applicable, article 293 B du CGI."
  },
  "bloc": {
   "h2": "Ce qui se passe quand on vous appelle",
@@ -108,5 +108,122 @@
   ]
  ],
  "service": "Standard téléphonique et réponse aux demandes",
- "offre": "99"
+ "offre": "99",
+ "attente": true,
+ "essai": {
+  "titre": "Votre accueil, écrit pour votre métier",
+  "champ": "Métier",
+  "place": "Votre métier et votre ville",
+  "bouton": "Recevoir mon accueil",
+  "promesse": "Sous 24 h ouvrées, par mail : ce que le standard dirait à vos clients, mot pour mot."
+ },
+ "montre": {
+  "h2": "Un appel, puis ce que vous recevez",
+  "lead": "Choisissez un métier et lisez l'échange.",
+  "fictif": "Exemple fictif : noms et situations inventés.",
+  "onglets": [
+   [
+    "Plombier",
+    [
+     "L'appel, 14 h 12",
+     [
+      "Standard : Bonjour, vous êtes bien chez Martin Plomberie. Je suis l'assistant automatique, je prends votre demande.",
+      "Client : J'ai une fuite sous l'évier.",
+      "Standard : L'eau coule-t-elle encore, et savez-vous fermer l'arrivée ?",
+      "Client : C'est fermé, mais je n'ai plus d'eau.",
+      "Standard : Je préviens Martin tout de suite. Votre adresse et votre numéro ?"
+     ]
+    ],
+    [
+     "Votre résumé, 14 h 14",
+     [
+      "Urgent : fuite sous évier",
+      "Arrivée d'eau fermée, plus d'eau dans le logement",
+      "Mme Leroy, Lyon 3e",
+      "À rappeler maintenant"
+     ]
+    ]
+   ],
+   [
+    "Garage",
+    [
+     "L'appel, 10 h 40",
+     [
+      "Standard : Bonjour, garage des Tilleuls. Je suis l'assistant automatique, je vous écoute.",
+      "Client : Je voudrais une révision avant les vacances.",
+      "Standard : Quel modèle, et combien de kilomètres ?",
+      "Client : Une Clio, 92 000.",
+      "Standard : Mardi à 8 h 30 ou jeudi à 14 h ?",
+      "Client : Jeudi."
+     ]
+    ],
+    [
+     "Votre résumé, 10 h 42",
+     [
+      "Révision, Clio, 92 000 km",
+      "Jeudi à 14 h, noté dans l'agenda",
+      "M. Benali",
+      "Rien à faire de votre côté"
+     ]
+    ]
+   ],
+   [
+    "Institut",
+    [
+     "L'appel, 17 h 05",
+     [
+      "Standard : Bonjour, institut Rosée. Je suis l'assistant automatique, je peux vous aider.",
+      "Client : Vous faites des bons cadeaux ?",
+      "Standard : Oui, sur place ou par mail. C'est pour quelle date ?",
+      "Client : Samedi, pour ma sœur.",
+      "Standard : Je le transmets à l'institut. Votre adresse mail ?"
+     ]
+    ],
+    [
+     "Votre résumé, 17 h 06",
+     [
+      "Bon cadeau pour samedi",
+      "À envoyer par mail",
+      "Mme Petit, adresse notée",
+      "À rappeler avant vendredi soir"
+     ]
+    ]
+   ]
+  ]
+ },
+ "repere": {
+  "h2": "Comparez avant de choisir",
+  "tetes": [
+   "Permanence humaine",
+   "Logiciel à régler seul",
+   "Novyance"
+  ],
+  "lignes": [
+   [
+    "Prix",
+    "Environ 120 à 140 € pour 100 appels",
+    "Environ 20 à 180 € pour 100 appels",
+    "Dès 99 € par mois"
+   ],
+   [
+    "Horaires",
+    "Souvent la journée, en semaine",
+    "Jour et nuit",
+    "Jour et nuit"
+   ],
+   [
+    "Qui écrit les réponses",
+    "La permanence, avec vous",
+    "Vous",
+    "On les écrit, vous validez"
+   ],
+   [
+    "Quand une réponse est mauvaise",
+    "Vous le signalez",
+    "Vous corrigez",
+    "On relit et on corrige"
+   ]
+  ],
+  "note": "Ordres de grandeur hors taxes tirés d'un comparatif publié en décembre 2026. Les offres changent, vérifiez avant de choisir."
+ }
 }

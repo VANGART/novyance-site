@@ -108,5 +108,47 @@
   ]
  ],
  "service": "Prospection commerciale en marque blanche",
- "offre": "390"
+ "offre": "390",
+ "demo": "seo/demos/marge-agence.html",
+ "essai": {
+  "titre": "Un exemple pour l'un de vos clients",
+  "champ": "Site",
+  "place": "Le site d'un de vos clients",
+  "bouton": "Recevoir l'exemple",
+  "promesse": "Sous 24 h ouvrées, par mail : une entreprise à contacter et le message. On n'écrit pas à votre client."
+ },
+ "repere": {
+  "h2": "Trois réponses à « comment trouver des clients ? »",
+  "tetes": [
+   "« On ne fait pas »",
+   "Recruter",
+   "Avec Novyance"
+  ],
+  "lignes": [
+   [
+    "Votre client",
+    "Il cherche ailleurs",
+    "Il reste chez vous",
+    "Il reste chez vous"
+   ],
+   [
+    "Le coût pour vous",
+    "Une vente perdue",
+    "Un salaire chaque mois",
+    "Dès 390 € par client suivi"
+   ],
+   [
+    "Si le client arrête",
+    "Rien",
+    "Le salaire continue",
+    "Vous arrêtez aussi, avec un mois de préavis après 3 mois"
+   ],
+   [
+    "Le délai",
+    "Aucun",
+    "Le temps du recrutement",
+    "Environ deux semaines"
+   ]
+  ]
+ }
 }

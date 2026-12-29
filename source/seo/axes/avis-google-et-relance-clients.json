@@ -3,11 +3,11 @@
  "axe": "services",
  "zone_ld": "FR",
  "lien": "Avis Google et relance clients",
- "title": "Avis Google et relance d'anciens clients · Novyance",
- "description": "Demandez un avis Google à chaque client, répondez à tous, et reprenez contact avec ceux qui ont déjà acheté. Avis dès 59 € par mois, relance dès 390 €.",
+ "title": "Gestion des avis Google, dès 59 € par mois · Novyance",
+ "description": "Une demande d'avis à chaque client, une réponse prête pour chaque avis Google, bon ou mauvais. Vous validez, c'est publié. Dès 59 € par mois.",
  "kick": "Avis Google et relance clients",
- "h1": "Vos anciens clients sont vos meilleurs commerciaux",
- "lead": "Un client content laisse rarement un avis si on ne le lui demande pas. Et il revient plus facilement quand on pense à lui. On s'occupe des deux, avec des messages que vous validez.",
+ "h1": "Vos clients sont contents, et personne ne le sait",
+ "lead": "Un client satisfait laisse rarement un avis si on ne le lui demande pas. On le demande pour vous, au bon moment, et on prépare une réponse à chaque avis. Vous validez.",
  "pour": "Pour <b>les commerces</b>, <b>les artisans</b>, <b>les instituts</b> et tous ceux qui ont déjà un fichier clients.",
  "carte": {
   "titre": "Le prix",
@@ -108,5 +108,104 @@
   ]
  ],
  "service": "Gestion des avis Google et relance de clients existants",
- "offre": "59"
+ "offre": "59",
+ "essai": {
+  "titre": "Trois réponses prêtes à publier",
+  "champ": "Entreprise",
+  "place": "Votre entreprise et votre ville",
+  "bouton": "Recevoir mes réponses",
+  "promesse": "Sous 24 h ouvrées, par mail : une réponse écrite pour trois de vos avis Google."
+ },
+ "montre": {
+  "h2": "Un avis, une réponse",
+  "lead": "Même un mauvais avis mérite une réponse calme. Vos futurs clients la lisent.",
+  "fictif": "Exemple fictif : noms et situations inventés.",
+  "onglets": [
+   [
+    "Bon avis",
+    [
+     "Julie, 5 étoiles",
+     [
+      "« Pose rapide et chantier laissé propre. »"
+     ]
+    ],
+    [
+     "La réponse préparée",
+     [
+      "Merci Julie. Toute l'équipe tient à laisser une maison propre en partant, je leur transmets.",
+      "Profitez bien de votre nouvelle cuisine.",
+      "Marc"
+     ]
+    ]
+   ],
+   [
+    "Avis moyen",
+    [
+     "Karim, 3 étoiles",
+     [
+      "« Bon travail, mais une semaine de retard. »"
+     ]
+    ],
+    [
+     "La réponse préparée",
+     [
+      "Merci Karim. Vous avez raison pour le retard : la livraison du plan de travail a glissé et j'aurais dû vous prévenir plus tôt.",
+      "Nous appelons maintenant chaque client dès qu'une date bouge.",
+      "Marc"
+     ]
+    ]
+   ],
+   [
+    "Mauvais avis",
+    [
+     "Anonyme, 1 étoile",
+     [
+      "« Injoignable depuis dix jours. »"
+     ]
+    ],
+    [
+     "La réponse préparée",
+     [
+      "Bonjour. Dix jours sans réponse, ce n'est pas normal, et je vous présente mes excuses.",
+      "Je ne retrouve pas votre dossier avec ce nom. Appelez-moi directement, je m'en occupe aujourd'hui.",
+      "Marc"
+     ]
+    ]
+   ]
+  ]
+ },
+ "repere": {
+  "h2": "Trois façons de s'en occuper",
+  "tetes": [
+   "Quand vous avez le temps",
+   "Un logiciel d'avis",
+   "Novyance"
+  ],
+  "lignes": [
+   [
+    "La demande au client",
+    "Quand on y pense",
+    "Automatique, à régler",
+    "Envoyée après chaque prestation"
+   ],
+   [
+    "La réponse",
+    "Souvent oubliée",
+    "Un modèle à compléter",
+    "Écrite pour cet avis, vous validez"
+   ],
+   [
+    "Un mauvais avis",
+    "On y pense la nuit",
+    "Une alerte",
+    "Une alerte et une réponse prête"
+   ],
+   [
+    "Votre temps",
+    "Le plus long",
+    "Le réglage, puis le suivi",
+    "Quelques minutes pour valider"
+   ]
+  ]
+ }
 }

@@ -116,5 +116,13 @@
  "zone_ld": {
   "@type": "City",
   "name": "Lyon"
+ },
+ "essai": {
+  "mode": "exemple",
+  "titre": "Votre exemple sous 24 h",
+  "champ": "Site",
+  "place": "L'adresse de votre site",
+  "bouton": "Recevoir mon exemple",
+  "promesse": "Un vrai prospect pour vous, et le mail qu'il recevrait."
  }
 }

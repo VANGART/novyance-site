@@ -112,5 +112,116 @@
  ],
  "service": "Recherche de revendeurs et de points de vente",
  "offre": "490",
- "zone_ld": "FR"
+ "zone_ld": "FR",
+ "essai": {
+  "titre": "Trois boutiques pour votre marque",
+  "champ": "Site",
+  "place": "L'adresse de votre site",
+  "bouton": "Voir mes trois boutiques",
+  "promesse": "Sous 24 h ouvrées, par mail : trois vraies boutiques, et pourquoi elles vous iraient."
+ },
+ "montre": {
+  "h2": "Ce qu'une boutique reçoit de votre part",
+  "lead": "Un message par boutique, écrit pour elle. Choisissez un produit.",
+  "fictif": "Exemple fictif : noms et situations inventés.",
+  "onglets": [
+   [
+    "Bougies",
+    [
+     "La boutique repérée",
+     [
+      "Concept store, Annecy",
+      "Vend déjà des savons artisanaux et de la céramique",
+      "Aucune bougie en rayon",
+      "Votre revendeur le plus proche est à 40 km"
+     ]
+    ],
+    [
+     "Le message",
+     [
+      "Bonjour Claire,",
+      "Vos savons et vos céramiques viennent tous de petits ateliers. Je n'ai pas vu de bougies chez vous.",
+      "Les nôtres sont coulées à la main dans la Drôme, avec un minimum de 12 pièces.",
+      "Je vous envoie les tarifs boutique ?"
+     ]
+    ]
+   ],
+   [
+    "Thé",
+    [
+     "La boutique repérée",
+     [
+      "Épicerie fine, Dijon",
+      "Rayon café bien fourni",
+      "Deux références de thé seulement",
+      "Coffrets cadeaux mis en avant"
+     ]
+    ],
+    [
+     "Le message",
+     [
+      "Bonjour Marc,",
+      "Votre rayon café est très complet, le thé l'est moins. C'est voulu ?",
+      "Nous proposons six thés en boîte de 100 g, qui entrent dans vos coffrets.",
+      "Voulez-vous voir les tarifs ?"
+     ]
+    ]
+   ],
+   [
+    "Cosmétiques",
+    [
+     "La boutique repérée",
+     [
+      "Institut de beauté, Nantes",
+      "Soins du visage naturels",
+      "Vend une marque de sérums, aucune huile",
+      "Ouvert depuis deux ans"
+     ]
+    ],
+    [
+     "Le message",
+     [
+      "Bonjour Inès,",
+      "Vous proposez des soins naturels du visage, et je n'ai pas vu d'huile à la vente.",
+      "La nôtre s'utilise en cabine et se vend en flacon de 30 ml.",
+      "Je vous envoie les conditions pour les instituts ?"
+     ]
+    ]
+   ]
+  ]
+ },
+ "repere": {
+  "h2": "Trois façons de trouver des boutiques",
+  "tetes": [
+   "Vous-même",
+   "Place de marché de gros",
+   "Novyance"
+  ],
+  "lignes": [
+   [
+    "Qui fait le premier pas",
+    "Vous",
+    "La boutique doit vous trouver",
+    "On écrit à la boutique"
+   ],
+   [
+    "Le choix des boutiques",
+    "À faire le soir",
+    "Celles qui sont inscrites",
+    "Vérifiées une par une"
+   ],
+   [
+    "Vos relances",
+    "Quand vous y pensez",
+    "Peu ou pas",
+    "Prévues dès le départ"
+   ],
+   [
+    "Ce que vous payez",
+    "Votre temps",
+    "Souvent une commission par commande",
+    "Dès 490 € par mois, sans commission"
+   ]
+  ]
+ }
 }
