@@ -4,10 +4,10 @@
  "zone_ld": "FR",
  "lien": "Prospection pour les agences",
  "title": "Prospection en marque blanche pour agences · Novyance",
- "description": "Votre client veut des prospects ? On fait la prospection, sous le nom de votre agence. Vous fixez votre prix. Dès 390 € par mois et par client.",
+ "description": "Votre client veut des prospects ? On fait la prospection, sous le nom de votre agence. Vous fixez votre prix. Dès 290 € par mois et par client.",
  "kick": "Marque blanche, pour les agences",
  "h1": "Votre client veut des prospects ? Dites oui",
- "lead": "On fait la prospection, votre agence la signe. Votre client ne change pas d'interlocuteur : c'est vous. Vous nous payez dès 390 € par mois et vous lui facturez le prix que vous voulez.",
+ "lead": "On fait la prospection, votre agence la signe. Votre client ne change pas d'interlocuteur : c'est vous. Vous nous payez dès 290 € par mois et vous lui facturez le prix que vous voulez.",
  "pour": "Pour <b>les agences web</b>, <b>les agences de communication</b>, <b>les consultants</b> et <b>les cabinets</b>.",
  "carte": {
   "titre": "Le prix",
@@ -31,7 +31,7 @@
    ]
   ],
   "total": "Au mois",
-  "prix": "dès 390 €",
+  "prix": "dès 290 €",
   "suite": "par mois et par client",
   "note": "Vous facturez votre client au prix que vous voulez. TVA non applicable, article 293 B du CGI."
  },
@@ -112,7 +112,7 @@
   ]
  ],
  "service": "Prospection commerciale en marque blanche",
- "offre": "390",
+ "offre": "290",
  "demo": "seo/demos/marge-agence.html",
  "essai": {
   "titre": "Un exemple pour l'un de vos clients",
@@ -139,7 +139,7 @@
     "Le coût pour vous",
     "Une vente perdue",
     "Un salaire chaque mois",
-    "Dès 390 € par client suivi"
+    "Dès 290 € par client suivi"
    ],
    [
     "Si le client arrête",

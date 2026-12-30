@@ -3,7 +3,7 @@
  "axe": "prospection",
  "lien": "Agence de prospection à Lyon",
  "title": "Agence de prospection B2B à Lyon · Novyance",
- "description": "Agence de prospection B2B à Lyon pour TPE et PME. On écrit aux entreprises, vous rencontrez les intéressées. Dès 490 € par mois, ou à la commission.",
+ "description": "Agence de prospection B2B à Lyon pour TPE et PME. On écrit aux entreprises, vous rencontrez les intéressées. Dès 390 € par mois, ou à la commission.",
  "kick": "Agence de prospection B2B à Lyon",
  "h1": "Vos prochains clients sont peut-être à deux arrêts de métro",
  "lead": "Novyance est installée avenue Jean Jaurès, à Lyon 7e. On prospecte pour les petites entreprises qui vendent à d'autres entreprises : on choisit qui contacter, on écrit en votre nom, on répond aux intéressés. Vous allez au rendez-vous.",
@@ -30,9 +30,9 @@
    ]
   ],
   "total": "Au mois",
-  "prix": "dès 490 €",
+  "prix": "dès 390 €",
   "suite": "par mois, sans commission",
-  "note": "Ou à la commission : mise en route dès 490 €, puis 15 % HT des ventes signées avec les entreprises contactées, pendant 12 mois. TVA non applicable, article 293 B du CGI."
+  "note": "Ou à la commission : 490 € au lancement, puis 15 % HT des ventes signées avec les entreprises contactées, pendant 12 mois. TVA non applicable, article 293 B du CGI."
  },
  "bloc": {
   "h2": "Prospecter à Lyon quand on n'a pas de commercial",
@@ -112,7 +112,7 @@
   ]
  ],
  "service": "Prospection commerciale B2B",
- "offre": "490",
+ "offre": "390",
  "zone_ld": {
   "@type": "City",
   "name": "Lyon"

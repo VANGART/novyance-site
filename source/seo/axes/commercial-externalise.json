@@ -3,7 +3,7 @@
  "axe": "prospection",
  "lien": "Commercial externalisé",
  "title": "Commercial externalisé pour TPE et PME · Novyance",
- "description": "Un commercial externalisé pour chercher vos clients quand le temps manque. Dès 490 € par mois, ou à la commission. Vous signez.",
+ "description": "Un commercial externalisé pour chercher vos clients quand le temps manque. Dès 390 € par mois, ou à la commission. Vous signez.",
  "kick": "Commercial externalisé",
  "h1": "La prospection avance, même quand vous êtes sur un chantier",
  "lead": "Embaucher un commercial à cinq personnes, c'est un pari. On prend la partie que personne ne fait chez vous : trouver des entreprises, leur écrire, les relancer, répondre à celles qui sont intéressées. Vous gardez les rendez-vous et la signature.",
@@ -30,9 +30,9 @@
    ]
   ],
   "total": "Au mois",
-  "prix": "dès 490 €",
+  "prix": "dès 390 €",
   "suite": "par mois, sans commission",
-  "note": "Ou à la commission : mise en route dès 490 €, puis 15 % HT des ventes signées avec les entreprises contactées, pendant 12 mois. TVA non applicable, article 293 B du CGI."
+  "note": "Ou à la commission : 490 € au lancement, puis 15 % HT des ventes signées avec les entreprises contactées, pendant 12 mois. TVA non applicable, article 293 B du CGI."
  },
  "bloc": {
   "h2": "Ce qu'on prend, ce que vous gardez",
@@ -92,11 +92,11 @@
  "faq": [
   [
    "C'est moins cher qu'un salarié ?",
-   "Oui, mais ce n'est pas le même travail. Un salarié payé 2 000 € brut coûte environ 2 250 € par mois, charges comprises (simulateur de l'Urssaf, décembre 2026), et il s'occupe aussi de vos clients et de la négociation. Ici, vous payez à partir de 490 € par mois, ou une mise en route à partir de 490 € puis 15 % HT des ventes signées avec les entreprises qu'on a contactées."
+   "Oui, mais ce n'est pas le même travail. Un salarié payé 2 000 € brut coûte environ 2 250 € par mois, charges comprises (simulateur de l'Urssaf, décembre 2026), et il s'occupe aussi de vos clients et de la négociation. Ici, vous payez à partir de 390 € par mois, ou 490 € au lancement puis 15 % HT des ventes signées avec les entreprises qu'on a contactées."
   ],
   [
    "Au mois ou à la commission ?",
-   "Au mois, vous gardez toutes vos ventes et le prix ne bouge pas. À la commission, vous payez une seule mise en route, puis 15 % des ventes signées. À partir d'environ 3 300 € HT de ventes par mois, le mensuel revient moins cher."
+   "Au mois, vous gardez toutes vos ventes et le prix ne bouge pas. À la commission, vous payez une seule mise en route, puis 15 % des ventes signées. À partir d'environ 2 600 € HT de ventes par mois, le mensuel revient moins cher."
   ],
   [
    "Vous signez des contrats à ma place ?",
@@ -112,7 +112,7 @@
   ]
  ],
  "service": "Prospection commerciale externalisée",
- "offre": "490",
+ "offre": "390",
  "zone_ld": "FR",
  "essai": {
   "mode": "exemple",

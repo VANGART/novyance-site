@@ -43,25 +43,20 @@
      "Prospection commerciale",
      "/pages/prospection-automatisee",
      "On cherche des entreprises, on leur écrit et on les relance.",
-     "dès 490 € par mois"
+     "dès 390 € par mois, ou 490 € puis 15 % des ventes"
     ],
     [
      "Trouver des revendeurs",
      "/pages/trouver-des-revendeurs",
      "Des boutiques et des distributeurs pour votre marque.",
-     "dès 490 € par mois"
+     "dès 390 € par mois"
     ],
     [
      "Prospection pour les agences",
      "/pages/prospection-marque-blanche",
      "Votre client veut des prospects : on le fait, sous votre nom.",
-     "dès 390 € par mois"
-    ]
-   ]
-  ],
-  [
-   "Veille et mails chaque mois",
-   [
+     "dès 290 € par mois et par client"
+    ],
     [
      "Travailler avec les syndics",
      "/pages/travailler-avec-les-syndics",
@@ -85,6 +80,41 @@
      "#devis",
      "Chaque mois, ceux qui cherchent un salarié pour ce que vous savez faire.",
      "dès 190 € par mois"
+    ]
+   ]
+  ],
+  [
+   "Gérer à votre place",
+   [
+    [
+     "Gestion e-commerce",
+     "/pages/gestion-e-commerce",
+     "On s'occupe de votre boutique en ligne chaque mois.",
+     "dès 290 € par mois + un pourcentage de votre marge"
+    ],
+    [
+     "Gestion des revendeurs",
+     "/pages/gestion-revendeurs",
+     "Commandes, réassort, soucis : vos boutiques sont suivies.",
+     "dès 390 € par mois"
+    ],
+    [
+     "SAV externalisé",
+     "/pages/sav-externalise",
+     "On répond à vos clients avec vos règles et votre ton.",
+     "dès 190 € par mois"
+    ],
+    [
+     "Relance de devis",
+     "/pages/logiciel-relance-devis",
+     "Vos devis sans réponse, relancés avec vos mots.",
+     "dès 190 €, puis 29 € par mois"
+    ],
+    [
+     "Avis Google",
+     "/pages/avis-google-et-relance-clients",
+     "Une demande à chaque client, une réponse à chaque avis.",
+     "dès 79 € par mois"
     ]
    ]
   ],
@@ -118,42 +148,13 @@
    ]
   ],
   [
-   "Répondre à vos clients",
+   "Créer et équiper",
    [
     [
-     "SAV externalisé",
-     "/pages/sav-externalise",
-     "On répond à vos clients avec vos règles et votre ton.",
-     "dès 190 € par mois"
-    ],
-    [
-     "Gestion des revendeurs",
-     "/pages/gestion-revendeurs",
-     "Commandes, réassort, soucis : vos boutiques sont suivies.",
-     "dès 390 € par mois"
-    ],
-    [
-     "Relance de devis",
-     "/pages/logiciel-relance-devis",
-     "Vos devis sans réponse, relancés avec vos mots.",
-     "dès 190 €, puis 29 € par mois"
-    ],
-    [
-     "Avis Google",
-     "/pages/avis-google-et-relance-clients",
-     "Une demande à chaque client, une réponse à chaque avis.",
-     "dès 79 € par mois"
-    ]
-   ]
-  ],
-  [
-   "Vendre en ligne",
-   [
-    [
-     "Gestion e-commerce",
-     "/pages/gestion-e-commerce",
-     "On s'occupe de votre boutique en ligne chaque mois.",
-     "dès 290 € par mois + un pourcentage de votre marge"
+     "Site internet",
+     "/pages/site-internet",
+     "Un site clair, lisible sur téléphone.",
+     "dès 400 €"
     ],
     [
      "Création de boutique",
@@ -172,17 +173,6 @@
      "/pages/vendre-sur-amazon",
      "Vos fiches, vos stocks et vos avis suivis.",
      "au devis"
-    ]
-   ]
-  ],
-  [
-   "Site, outils et IA",
-   [
-    [
-     "Site internet",
-     "/pages/site-internet",
-     "Un site clair, lisible sur téléphone.",
-     "dès 400 €"
     ],
     [
      "Outil sur mesure",
@@ -191,16 +181,16 @@
      "dès 590 €, puis 89 € par mois"
     ],
     [
-     "Formation IA",
-     "/pages/formation-ia-entreprise-lyon",
-     "Une demi-journée sur vos vraies tâches.",
-     "dès 690 €"
-    ],
-    [
      "Automatisation",
      "/pages/automatisation-ia-entreprise",
      "Ce qui se répète, on l'automatise.",
      "au devis"
+    ],
+    [
+     "Formation IA",
+     "/pages/formation-ia-entreprise-lyon",
+     "Une demi-journée sur vos vraies tâches.",
+     "dès 690 €"
     ]
    ]
   ],
@@ -208,33 +198,9 @@
    "Sur demande",
    [
     [
-     "Vidéo, publicité et LinkedIn",
+     "Vidéo, publicité, salons, dossier d'aide",
      "#devis",
-     "Le budget publicitaire est payé directement à la plateforme.",
-     "au devis"
-    ],
-    [
-     "Salons, Ankorstore et Faire",
-     "#devis",
-     "Des rendez-vous avant le salon, votre catalogue en ligne pour les boutiques.",
-     "au devis"
-    ],
-    [
-     "Fichier clients et mails",
-     "#devis",
-     "Une liste propre et un message utile chaque mois.",
-     "au devis"
-    ],
-    [
-     "Dossier d'aide",
-     "#devis",
-     "On cherche les aides possibles et on prépare le dossier.",
-     "au devis"
-    ],
-    [
-     "Google et ChatGPT",
-     "#devis",
-     "Votre fiche Google à jour et un site que les IA savent lire.",
+     "Dites-nous ce que vous cherchez. Si on sait le faire, vous recevez un prix.",
      "au devis"
     ]
    ]
@@ -290,7 +256,7 @@
   [
    "Je manque de clients",
    "On cherche les entreprises qui peuvent acheter chez vous, on leur écrit et on les relance, chaque mois.",
-   "Dès 190 € par mois pour une seule cible, dès 490 € avec les rendez-vous",
+   "Dès 190 € par mois pour une seule cible, dès 390 € avec les rendez-vous",
    "/pages/prospection-automatisee",
    "Je manque de clients. Mon métier et ma ville : ",
    "C'est mon cas"
