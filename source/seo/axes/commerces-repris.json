@@ -1,0 +1,227 @@
+{
+ "url": "/pages/commerces-repris",
+ "axe": "services",
+ "zone_ld": "FR",
+ "attente": true,
+ "lien": "Contacter les commerces repris",
+ "title": "Contacter les commerces repris près de vous · Novyance",
+ "description": "Un commerce change de patron : il revoit ses fournisseurs. On repère les reprises près de vous et on leur parle de vous. Dès 190 € la campagne.",
+ "kick": "Commerces repris",
+ "h1": "Nouveau patron, nouveaux fournisseurs",
+ "lead": "Un restaurant ou une boutique vient d'être repris. Le nouveau patron revoit tout : ménage, enseigne, caisse, travaux, site. On repère ces reprises et on lui parle de vous à ce moment-là.",
+ "pour": "Pour <b>le nettoyage</b>, <b>les enseignistes</b>, <b>les artisans</b>, <b>les fournisseurs de restaurants</b> et <b>les agences</b>.",
+ "essai": {
+  "titre": "Une reprise récente près de vous",
+  "champ": "Métier",
+  "place": "Métier et ville",
+  "bouton": "Recevoir une reprise",
+  "promesse": "Sous 24 h ouvrées, par mail : un commerce repris récemment, et ce qu'on lui écrirait. Si on n'en voit pas, on vous le dit."
+ },
+ "carte": {
+  "titre": "Le prix",
+  "sous": "20 commerces repris",
+  "lignes": [
+   [
+    "Liste triée et vérifiée",
+    "comprise"
+   ],
+   [
+    "Votre présentation d'une page",
+    "comprise"
+   ],
+   [
+    "Un mail et une relance",
+    "compris"
+   ],
+   [
+    "Toutes les réponses transmises",
+    "compris"
+   ]
+  ],
+  "total": "La campagne",
+  "prix": "dès 190 €",
+  "suite": "une fois, sans abonnement",
+  "note": "Les appels se prévoient au devis. TVA non applicable, article 293 B du CGI."
+ },
+ "montre": {
+  "h2": "Le même repreneur, trois métiers",
+  "lead": "On écrit sur son projet, pas sur la vente.",
+  "fictif": "Exemple fictif : noms et situations inventés.",
+  "onglets": [
+   [
+    "Nettoyage",
+    [
+     "Le fait",
+     [
+      "Un restaurant de 60 places repris à Villeurbanne"
+     ]
+    ],
+    [
+     "Le message",
+     [
+      "Bonjour Karim,",
+      "Bienvenue rue des Charmettes.",
+      "Avant l'ouverture, on peut remettre à neuf la cuisine, la hotte et la salle en deux nuits.",
+      "Vous rouvrez quand ?"
+     ]
+    ]
+   ],
+   [
+    "Enseigne",
+    [
+     "Le fait",
+     [
+      "Une boulangerie qui change de nom à Bron"
+     ]
+    ],
+    [
+     "Le message",
+     [
+      "Bonjour Claire,",
+      "Votre nouveau nom mérite mieux que l'ancien panneau.",
+      "Je peux passer mesurer la façade et vous montrer deux idées.",
+      "Vous gardez les couleurs actuelles ?"
+     ]
+    ]
+   ],
+   [
+    "Caisse",
+    [
+     "Le fait",
+     [
+      "Une épicerie reprise à Oullins"
+     ]
+    ],
+    [
+     "Le message",
+     [
+      "Bonjour Samir,",
+      "Reprendre une caisse, c'est parfois reprendre un contrat qu'on n'a pas choisi.",
+      "Je peux relire le vôtre et vous dire quoi garder.",
+      "Vous l'avez sous la main ?"
+     ]
+    ]
+   ]
+  ]
+ },
+ "repere": {
+  "h2": "Le moment change tout",
+  "tetes": [
+   "Un fichier acheté",
+   "Une prospection large",
+   "Les reprises"
+  ],
+  "lignes": [
+   [
+    "La raison d'écrire",
+    "Aucune",
+    "À trouver",
+    "Il vient de reprendre"
+   ],
+   [
+    "Le nombre",
+    "Beaucoup",
+    "Réglable",
+    "Peu, mais utiles"
+   ],
+   [
+    "Le message",
+    "Le même pour tous",
+    "Par métier",
+    "Par commerce"
+   ],
+   [
+    "Vos concurrents",
+    "Même fichier",
+    "Variable",
+    "Un seul client par métier chez nous"
+   ]
+  ]
+ },
+ "bloc": {
+  "h2": "Peu de contacts, une vraie raison",
+  "intro": [
+   "Les ventes de commerces sont publiées officiellement. Beaucoup ne sont pas de vraies reprises : on trie.",
+   "On ne parle jamais du prix payé au repreneur. On parle de ce qu'il va devoir faire."
+  ],
+  "points": [
+   [
+    "Vérifié",
+    "On contrôle que le commerce est bien ouvert ou va l'être."
+   ],
+   [
+    "Au bon moment",
+    "Ni le jour de la signature, ni six mois après."
+   ],
+   [
+    "Avec tact",
+    "Pas de félicitations copiées."
+   ],
+   [
+    "Sans doublon",
+    "Un seul client par métier et par département."
+   ]
+  ]
+ },
+ "etapes": [
+  [
+   "Votre cible",
+   "Les commerces qui vous intéressent, et où."
+  ],
+  [
+   "Le tri",
+   "On écarte les ventes entre sociétés du même groupe."
+  ],
+  [
+   "Le contact",
+   "On écrit en votre nom et on relance une fois."
+  ],
+  [
+   "Le relais",
+   "Vous recevez les réponses et vous chiffrez."
+  ]
+ ],
+ "oui": [
+  "Le repérage et le tri",
+  "Le mail et la relance",
+  "Les réponses transmises",
+  "Un bilan à la fin"
+ ],
+ "non": [
+  "Les devis et les visites",
+  "La prestation",
+  "Le conseil juridique sur la reprise"
+ ],
+ "faq": [
+  [
+   "Et s'il n'y a pas 20 reprises près de chez moi ?",
+   "On vous donne le nombre réel avant de commencer. On élargit la zone, ou on attend les suivantes."
+  ],
+  [
+   "D'où viennent les informations ?",
+   "Des annonces légales, qui sont publiques, puis de nos vérifications."
+  ],
+  [
+   "Le repreneur peut-il refuser d'être contacté ?",
+   "Oui. Un seul mot de sa part et on ne lui écrit plus."
+  ],
+  [
+   "Et les commerces qui ouvrent ?",
+   "On peut les ajouter. C'est précisé au devis."
+  ],
+  [
+   "Et si je veux continuer ?",
+   "On relance une campagne quand vous voulez. Pour une recherche de clients toute l'année, il y a la prospection au mois, dès 490 €."
+  ]
+ ],
+ "service": "Prospection commerciale auprès des repreneurs de commerces",
+ "offre": "190",
+ "proches": [
+  "/pages/prospection-automatisee",
+  "/pages/trouver-clients-entreprise-nettoyage",
+  "/pages/commercial-externalise",
+  "/pages/reponse-appels-offres",
+  "/pages/avis-google-et-relance-clients",
+  "/pages/nos-services"
+ ]
+}

@@ -2,12 +2,12 @@
  "url": "/pages/prospection-marque-blanche",
  "axe": "services",
  "zone_ld": "FR",
- "lien": "Prospection en marque blanche",
- "title": "Prospection B2B en marque blanche pour agences · Novyance",
- "description": "Agence web, communication ou conseil : proposez la prospection commerciale à vos clients sans recruter. On travaille sous votre nom, dès 390 € par mois.",
- "kick": "Prospection en marque blanche",
- "h1": "Vendez la prospection, on la fait",
- "lead": "Vos clients ont un nouveau site et vous demandent comment trouver des clients. Répondez oui. On prépare les listes, les messages et les relances sous votre nom. Vous gardez la relation et vous fixez votre prix.",
+ "lien": "Prospection pour les agences",
+ "title": "Prospection en marque blanche pour agences · Novyance",
+ "description": "Votre client veut des prospects ? On fait la prospection, sous le nom de votre agence. Vous fixez votre prix. Dès 390 € par mois et par client.",
+ "kick": "Marque blanche, pour les agences",
+ "h1": "Votre client veut des prospects ? Dites oui",
+ "lead": "On fait la prospection, votre agence la signe. Votre client ne change pas d'interlocuteur : c'est vous. Vous nous payez dès 390 € par mois et vous lui facturez le prix que vous voulez.",
  "pour": "Pour <b>les agences web</b>, <b>les agences de communication</b>, <b>les consultants</b> et <b>les cabinets</b>.",
  "carte": {
   "titre": "Le prix",
@@ -90,6 +90,10 @@
   "La facturation de vos clients"
  ],
  "faq": [
+  [
+   "Concrètement, ça veut dire quoi « marque blanche » ?",
+   "On fait le travail, et il porte votre nom. Votre client reçoit les messages types et les bilans de votre agence."
+  ],
   [
    "Mon client saura-t-il que vous existez ?",
    "C'est vous qui choisissez. Si des données personnelles nous sont confiées, le contrat entre vous et lui doit mentionner un sous-traitant."

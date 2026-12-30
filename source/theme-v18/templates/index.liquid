@@ -11,7 +11,7 @@
 <title>Prospection commerciale et e-commerce à Lyon · Novyance</title>
 <meta name="description" content="Novyance, à Lyon : prospection commerciale externalisée pour TPE et PME, création et gestion de boutiques en ligne pour les marques et les commerces.">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta property="og:title" content="On cherche vos clients. On gère votre boutique en ligne.">
+<meta property="og:title" content="On cherche vos clients. Vous allez au rendez-vous.">
 <meta property="og:description" content="Novyance, à Lyon : prospection commerciale externalisée pour TPE et PME, création et gestion de boutiques en ligne pour les marques et les commerces.">
 <meta property="og:site_name" content="Novyance">
 <meta property="og:image" content="https:{{ 'nv-og.png' | asset_url }}">
@@ -33,9 +33,7 @@
 {"@type":"WebSite","@id":"https://novyance.fr/#site","name":"Novyance","url":"https://novyance.fr/","inLanguage":"fr-FR","publisher":{"@id":"https://novyance.fr/#novyance"}},
 {"@type":"ProfessionalService","name":"Novyance","url":"https://novyance.fr/","email":"contact@novyance.fr","telephone":"+33786523681","@id":"https://novyance.fr/#novyance","address":{"@type":"PostalAddress","streetAddress":"304 avenue Jean Jaurès","addressLocality":"Lyon","postalCode":"69007","addressCountry":"FR"},"logo":{{ 'nv-apple-touch.png' | asset_url | prepend: 'https:' | json }},"image":{{ 'nv-og.png' | asset_url | prepend: 'https:' | json }},"makesOffer":[{"@type":"Offer","name":"Prospection commerciale externalisée","description":"Au mois, mise en route comprise, sans commission : à partir de 490 €. 3 mois puis un mois de préavis. Ou à la commission : mise en route à partir de 490 €, une fois, puis 15 % des ventes signées (montant HT) avec les entreprises contactées, pendant 12 mois après le premier contact. Prix confirmé au devis, TVA non applicable (art. 293 B du CGI)."},{"@type":"Offer","name":"Gestion e-commerce","url":"https://novyance.fr/pages/gestion-e-commerce","description":"Gestion de boutique en ligne clé en main : à partir de 290 € par mois + un pourcentage de votre marge, fixé au devis. Création de la boutique à partir de 690 €."},{"@type":"Offer","name":"Sites et outils sur mesure","description":"Sites internet et outils métier sur mesure."}],"identifier":{"@type":"PropertyValue","propertyID":"SIRET","value":"94055304300032"},"founder":{"@type":"Person","name":"Aurélien Ruotte","jobTitle":"Fondateur de Novyance"},"description":"Agence lyonnaise à deux métiers : prospection commerciale externalisée pour TPE et PME, création et gestion de boutiques en ligne pour les marques et les commerces.","areaServed":"FR","priceRange":"Prospection : à partir de 490 € par mois sans commission, ou 490 € puis 15 % des ventes signées"},
 {"@type":"FAQPage","mainEntity":[
-{"@type": "Question", "name": "Combien coûte la gestion d'une boutique en ligne ?", "acceptedAnswer": {"@type": "Answer", "text": "La gestion clé en main démarre à 290 € par mois, plus un pourcentage de votre marge sur les ventes en ligne, fixé au devis selon vos produits. Produits, offres, référencement, mails aux clients, Google Shopping, suivi technique et bilan : tout est compris, sans limite de volume. Si vous n'avez pas encore de boutique, la création démarre à 690 €."}},
 {"@type":"Question","name":"C'est un robot qui écrit à mes prospects ?","acceptedAnswer":{"@type":"Answer","text":"Un agent IA prépare et envoie les messages. Vous validez les messages types avant le premier envoi. Aurélien répond aux intéressés."}},
-{"@type":"Question","name":"À la commission, comment savoir qu'une vente vient de vous ?","acceptedAnswer":{"@type":"Answer","text":"On tient un registre daté de chaque entreprise contactée, et vous y avez accès. Si vous signez avec l'une d'elles dans les 12 mois après notre premier contact, la vente compte."}},
 {"@type":"Question","name":"Combien de clients vais-je avoir ?","acceptedAnswer":{"@type":"Answer","text":"On ne vous donnera pas de chiffre, parce que personne ne peut le connaître d'avance. On fixe un volume de contacts, on mesure les réponses et on vous montre les résultats chaque mois."}},
 {"@type":"Question","name":"Et si ça ne marche pas chez moi ?","acceptedAnswer":{"@type":"Answer","text":"On le voit ensemble dans les bilans : contacts, réponses, rendez-vous. Si votre métier ou votre message ne prend pas, on change de cible ou de texte. Au bout de 3 mois, vous décidez de continuer ou d'arrêter, avec un mois de préavis."}},
 {"@type":"Question","name":"Est-ce que ça peut abîmer mon image ?","acceptedAnswer":{"@type":"Answer","text":"C'est pour ça que vous validez les messages types et que vous donnez les noms à ne pas contacter. On écrit à peu d'entreprises, avec une vraie raison de les contacter. Celles qui disent non ne reçoivent plus rien."}},
@@ -421,6 +419,27 @@ dialog .x{position:absolute;top:14px;right:16px;border:0;background:none;font-si
   .mbar .g{background:var(--accent);color:#fff}
   footer{padding-bottom:96px}
 }
+
+/* accueil court : une promesse, un exemple, un prix */
+.une{padding-block:clamp(28px,4.5vw,64px) clamp(56px,7vw,88px)}
+.une-g{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(32px,5vw,72px);align-items:center}
+.une h1{font-size:clamp(38px,4.7vw,64px)}
+.une .doc .body{font-size:16px;line-height:1.5;min-height:0}
+.une .tablier{right:-14px;bottom:-44px;width:150px}
+.une .doc .pj{max-width:calc(100% - 110px)}
+.pas{list-style:none;counter-reset:p;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.pas li{counter-increment:p;border-top:2px solid var(--ink);padding-top:18px;color:var(--muted)}
+.pas li::before{content:counter(p);display:block;font:700 44px/1 var(--f-display);color:var(--accent-d);margin-bottom:14px}
+.pas h3{color:var(--ink);font-size:24px;margin-bottom:8px}
+#tarif h2{font-size:clamp(30px,3.6vw,46px)}
+.aussi{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,64px);border-top:2px solid var(--ink)}
+.aussi a{display:grid;gap:4px;padding:20px 0;border-bottom:1px solid var(--line);text-decoration:none;height:100%}
+.aussi b{font:700 23px/1.2 var(--f-display);letter-spacing:-.015em}.aussi a:hover b{color:var(--accent-d)}
+.aussi span{color:var(--muted)}
+.qui{grid-template-columns:130px minmax(0,1fr);gap:28px;margin-bottom:44px}.qui img{height:auto;aspect-ratio:1}.qui [href^=tel]{white-space:nowrap}#travail,#tarif,#aussi,#questions{padding-block:clamp(52px,6.5vw,88px)}.une .doc .pj span.f{padding:6px 9px}.qui h2{font-size:clamp(28px,3.4vw,42px)}.qui .lead{margin-top:10px}
+#aussi h2,#travail h2{font-size:clamp(32px,4vw,52px)}
+@media (max-width:960px){.une-g{grid-template-columns:minmax(0,1fr)}.une .hero-form{grid-template-columns:minmax(0,1fr)}.une .tablier{display:none}.une .doc .pj{max-width:none}}
+@media (max-width:760px){.pas,.aussi{grid-template-columns:minmax(0,1fr)}.pas{gap:26px}.pas li{display:grid;grid-template-columns:44px minmax(0,1fr);padding-top:16px}.pas li::before{grid-row:1/3;margin:0;font-size:32px}.pas p{grid-column:2}.qui{grid-template-columns:84px minmax(0,1fr);gap:18px;margin-bottom:28px}}
 </style>
 {{ content_for_header }}
 </head>
@@ -429,92 +448,28 @@ dialog .x{position:absolute;top:14px;right:16px;border:0;background:none;font-si
   <div class="wrap">
     <a class="logo" href="#haut" aria-label="Novyance, accueil">novyance<span class="dot">.</span></a>
     <button class="menu-b" id="menu-b" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
-    <nav class="links" id="menu" aria-label="Sections">
-      <a href="/pages/prospection-automatisee">Prospection</a>
-      <a href="/pages/gestion-e-commerce">E-commerce</a>
+    <nav class="links" id="menu" aria-label="Menu">
+      <a href="#travail">Comment ça marche</a>
       <a href="#tarif">Prix</a>
-      <a href="#site">Sites et outils</a>
       <a href="#questions">Questions</a>
-      <a href="#appel">Réserver un appel</a>
+      <a href="/pages/gestion-e-commerce">E-commerce</a>
+      <a href="/pages/nos-services">Tous nos services</a>
     </nav>
     <a class="btn" href="#haut">Recevoir mon exemple</a>
   </div>
 </header>
 
 <main id="haut">
-  <section class="hero" id="promesse">
-    <div class="wrap">
-      <div class="hero-t">
-        <h1>On cherche vos clients. <em>On gère votre boutique en ligne.</em></h1>
-        <p class="lead">Novyance a deux métiers : la prospection commerciale externalisée pour les entreprises qui vendent aux pros, et l'e-commerce pour les marques et les commerces. Vous prenez l'un, l'autre ou les deux.</p>
+  <section class="hero une" id="promesse">
+    <div class="wrap une-g">
+      <div>
+        <h1>On cherche vos clients. <em>Vous allez au rendez&#8209;vous.</em></h1>
+        <p class="lead">On trouve les entreprises qui peuvent acheter chez vous, on leur écrit en votre nom et on les relance. Vous recevez celles qui sont intéressées.</p>
+        {% form 'contact', id: 'f-demo', class: 'hero-form' %}<input type="hidden" name="contact[Demande]" value="Exemple sous 24 h (haut de page)"><label for="d-site" hidden>Adresse de votre site</label><input id="d-site" name="contact[Site]" placeholder="votre-site.fr" autocomplete="url" inputmode="url" required><label for="d-mail" hidden>Votre email</label><input id="d-mail" type="email" name="contact[email]" placeholder="Votre email" autocomplete="email" required><button class="btn" type="submit">Recevoir mon exemple sous 24 h</button><div class="hp" aria-hidden="true"><label for="f-demo-hp">Ne pas remplir</label><input type="text" id="f-demo-hp" name="_gotcha" tabindex="-1" autocomplete="off"></div>{% if form.errors %}<div class="ok-msg err">Une erreur s'est produite. Vérifiez votre adresse email, ou écrivez à contact@novyance.fr.</div>{% endif %}{% endform %}
+        <p class="hero-note">Sous 24 h : une vraie entreprise à contacter et le mail qu'elle recevrait.</p>
+        <div id="ok1" class="demo-out" hidden><p><b>C'est noté.</b> Votre exemple arrive par mail sous 24 h : un vrai prospect, le mail qu'il recevrait et vos premières cibles. Pensez à regarder dans vos indésirables.</p></div>
       </div>
-      <div class="portes">
-        <div class="porte">
-          <h2>Prospection commerciale</h2>
-          <p>Vous êtes chez un client, et quelqu'un cherche déjà le suivant. Nos agents IA repèrent les entreprises, leur écrivent en votre nom et les relancent. Aurélien répond aux intéressées, vous allez aux rendez&#8209;vous.</p>
-          {% form 'contact', id: 'f-demo', class: 'hero-form' %}<input type="hidden" name="contact[Demande]" value="Exemple sous 24 h (haut de page)"><label for="d-site" hidden>Adresse de votre site</label><input id="d-site" name="contact[Site]" placeholder="votre-site.fr" autocomplete="url" inputmode="url" required><label for="d-mail" hidden>Votre email</label><input id="d-mail" type="email" name="contact[email]" placeholder="Votre email" autocomplete="email" required><button class="btn" type="submit">Recevoir mon exemple sous 24 h</button><div class="hp" aria-hidden="true"><label for="f-demo-hp">Ne pas remplir</label><input type="text" id="f-demo-hp" name="_gotcha" tabindex="-1" autocomplete="off"></div>{% if form.errors %}<div class="ok-msg err">Une erreur s'est produite. Vérifiez votre adresse email, ou écrivez à contact@novyance.fr.</div>{% endif %}{% endform %}
-          <p class="hero-note">Un vrai prospect, le mail qu'il recevrait et vos premières cibles. Demandé maintenant, votre exemple arrive avant <b data-limite-texte>demain</b>.</p>
-          <p class="hero-note">Envie de payer selon vos ventes ? C'est possible, après une mise en route à partir de 490 €. Ou un forfait clé en main, dès 490 € par mois. <a href="#tarif">Voir l'offre</a></p>
-          <div id="ok1" class="demo-out" hidden><p><b>C'est noté.</b> Votre exemple arrive par mail sous 24 h : un vrai prospect, le mail qu'il recevrait et vos premières cibles. Pensez à regarder dans vos indésirables.</p></div>
-        </div>
-        <div class="porte sombre">
-          <h2>Gestion e-commerce</h2>
-          <p>Vos produits sont bons, votre boutique en ligne dort ou n'existe pas encore. On la crée, on la fait connaître et on s'en occupe chaque mois.</p>
-          <ul>
-            <li><a href="/pages/creation-site-e-commerce">Créer une boutique en ligne</a></li>
-            <li><a href="/pages/referencement-shopify">Être trouvé sur Google et par les IA</a></li>
-            <li><a href="/pages/vendre-sur-amazon">Vendre sur Amazon</a></li>
-          </ul>
-          <a class="btn" href="/pages/gestion-e-commerce">Voir la gestion e-commerce</a>
-          <p class="hero-note">Clé en main : à partir de 290 € par mois + un pourcentage de votre marge, fixé au devis. Création de la boutique dès 690 €.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="film" aria-label="Film de présentation, 28 secondes">
-    <div class="cadre">
-      <video id="film" autoplay muted loop playsinline preload="metadata" poster="{{ 'nv-affiche-16x9.jpg' | asset_url }}" data-v="{{ 'nv-novyance-9x16.mp4' | asset_url }}" data-vp="{{ 'nv-affiche-9x16.jpg' | asset_url }}" data-h="{{ 'nv-novyance-16x9.mp4' | asset_url }}">
-        <source src="{{ 'nv-novyance-16x9.mp4' | asset_url }}" type="video/mp4">
-      </video>
-      <div class="bas">
-        <button class="son" id="son" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path id="son-onde" d="m16 9 5 6m0-6-5 6"/></svg><span id="son-t">Activer le son</span></button>
-      </div>
-    </div>
-    <a class="descendre" href="#travail">Voir comment ça marche <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14m-6-6 6 6 6-6"/></svg></a>
-  </section>
-
-  <div class="band">
-    <div class="wrap">
-      <p>Ils travaillent avec nous</p>
-      <ul class="logos" aria-label="Références">
-        <li><img src="{{ 'nv-logo-vangart.png' | asset_url }}" alt="VANGART" height="22"></li>
-        <li class="gota"><svg viewBox="0 0 2295.97 2121.16" role="img" aria-label="Studio Göta" fill="currentColor"><path d="M 1210.23925252,194.393519838 c 125.21,1.23 126.16,-196.37 0,-194.35 c -126.72,-3.43 -125.8,197.04 0,194.35 Z"/><path d="M 751.929252523,194.393519838 c 125.43,1.28 126.38,-196.42 0,-194.35 c -126.68,-3.36 -125.76,196.97 0,194.35 Z"/><path d="M 2135.94925252,747.593519838 c -463.2,-398.65 -686.49,734.81 -636.16,-46.72 c 121.82,7.96 220.67,14.48 229.97,-85.99 c 4.18,-45.15 -34.17,-83.78 -79.48,-82.15 c -120.48,4.31 -176.55,-31.26 -158.77,-173.88 c 2.55,-20.42 -15.6,-39.19 -35.85,-35.51 c -42.97,7.82 -92.42,47.73 -135.81,85.62 c -39.48,34.48 -95.45,42.17 -142.42,18.89 c -185.86,-92.12 -610.28,-52.73 -791.62,-58.61 c -442.72,-14.35 -368.56,381.48 -319.44,694.04 c 24.74,157.41 4.92,316.67 -40.43,469.42 c -101.14,340.69 96.52,710.14 539.9,549.89 c 103.37,-37.36 195.52,-104.97 251.19,-199.75 c 168.06,-286.13 -273.84,-350.84 -487.04,-496.51 c -69.59,-47.54 -84.84,-145.49 -31.02,-210.34 c 235.14,-283.32 691.24,122.1 945.8,-164.08 c 34.21,-38.46 75.57,-181.99 81.15,-62.71 c 14.08,301.14 519.39,594.36 797.05,418.54 c 21.22,-13.44 49.46,-10.93 66.86,7.18 c 140.19,146.02 100.76,-389.83 101.76,-573.47 c 0.16,-29.86 -23.76,-53.87 -53.62,-53.87 c -46.37,0 -102.03,0 -102.03,0 Z M 293.589252523,1627.88351984 c 163.06,-72.97 526.55,101.84 288.7,265.39 c -217.64,175.56 -681.65,-83.53 -288.7,-265.39 Z M 574.069252523,826.023519838 c -100.1,246.85 -482.78,83.23 -376.39,-159.04 c 100.59,-243.63 482.9,-82.57 376.39,159.04 Z M 1164.15925252,825.503519838 c -126.58,293.95 -532.68,-1.74 -318.55,-223.42 c 146.44,-162.59 406.09,32.88 318.55,223.42 Z M 2100.19925252,1132.11351984 c -97.67,246.93 -464.26,78 -361.03,-157.72 c 97.6,-246.9 450.84,-96.12 361.03,157.72 Z"/>
-</svg></li>
-        <li class="sf"><img src="{{ 'nv-logo-silverframe.png' | asset_url }}" alt="" height="40"><span>SilverFrame</span></li>
-        <li class="mira"><img src="{{ 'nv-logo-mira.png' | asset_url }}" alt="Mira" height="26"></li>
-        <li class="mj"><img src="{{ 'nv-logo-misterjam.png' | asset_url }}" alt="Mister JAM" height="40"></li>
-        <li class="anon">et d'autres</li>
-      </ul>
-    </div>
-  </div>
-
-  <section class="ecrit" id="exemple">
-    <div class="piste" id="piste-mail">
-      <div class="scene">
-        <div class="wrap grille">
-          <div>
-            <h2>Un vrai prospect, choisi pour vous</h2>
-            <p class="lead" style="margin-top:20px">Donnez l'adresse de votre site. On regarde ce que vous vendez, puis on vous envoie :</p>
-            <div class="raisons" id="raisons">
-              <div><h3>Une entreprise réelle</h3><p>Avec la raison de la contacter maintenant.</p></div>
-              <div><h3>Le mail</h3><p>Celui qu'elle recevrait de votre part.</p></div>
-              <div><h3>Un échantillon</h3><p>Votre travail, préparé à son nom quand votre métier s'y prête.</p></div>
-              <div><h3>Une première liste</h3><p>D'autres entreprises à contacter ensuite.</p></div>
-            </div>
-            <a class="btn" href="#haut" style="margin-top:30px">Recevoir mon exemple</a>
-          </div>
-          <div class="doc" aria-label="Exemple de mail envoyé à un prospect (fictif)">
+      <div class="doc" aria-label="Exemple de mail envoyé à un prospect (fictif)">
             <span class="ex">Exemple fictif</span>
             <div class="meta"><span>De</span><b>helene@domaine-morvalle.fr</b><span>À</span><b>Sophie Garnier, Lorcet Ingénierie</b><span>Objet</span><b>les 20 ans de Lorcet</b></div>
             <div class="body" id="mail-corps" data-texte="Bonjour Sophie,
@@ -535,191 +490,75 @@ On en parle 10 minutes ?
 
 Hélène, Domaine de Morvalle</div>
             <div class="pj" id="mail-pj"><span class="f"><img src="{{ 'nv-domaine-terrasse.jpg' | asset_url }}" alt="" width="34" height="34">morvalle.fr/lorcet</span><span class="f"><img src="{{ 'nv-domaine-exterieur.jpg' | asset_url }}" alt="" width="34" height="34">3 idées</span></div>
-            <div class="tablier" id="tablier"><img src="{{ 'nv-domaine-terrasse.jpg' | asset_url }}" alt="La terrasse du Domaine de Morvalle, sur la page de Lorcet" width="460" height="460"><span>Sa page, à son nom</span></div>
-          </div>
-        </div>
-      </div>
+            <div class="tablier" id="tablier"><img src="{{ 'nv-domaine-terrasse.jpg' | asset_url }}" alt="La terrasse du Domaine de Morvalle, sur la page de Lorcet" width="460" height="460"><span>Sa page, à son nom</span></div></div>
     </div>
   </section>
+
+  <div class="band">
+    <div class="wrap">
+      <p>Ils travaillent avec nous</p>
+      <ul class="logos" aria-label="Références">
+        <li><img src="{{ 'nv-logo-vangart.png' | asset_url }}" alt="VANGART" height="22"></li>
+        <li class="gota"><svg viewBox="0 0 2295.97 2121.16" role="img" aria-label="Studio Göta" fill="currentColor"><path d="M 1210.23925252,194.393519838 c 125.21,1.23 126.16,-196.37 0,-194.35 c -126.72,-3.43 -125.8,197.04 0,194.35 Z"/><path d="M 751.929252523,194.393519838 c 125.43,1.28 126.38,-196.42 0,-194.35 c -126.68,-3.36 -125.76,196.97 0,194.35 Z"/><path d="M 2135.94925252,747.593519838 c -463.2,-398.65 -686.49,734.81 -636.16,-46.72 c 121.82,7.96 220.67,14.48 229.97,-85.99 c 4.18,-45.15 -34.17,-83.78 -79.48,-82.15 c -120.48,4.31 -176.55,-31.26 -158.77,-173.88 c 2.55,-20.42 -15.6,-39.19 -35.85,-35.51 c -42.97,7.82 -92.42,47.73 -135.81,85.62 c -39.48,34.48 -95.45,42.17 -142.42,18.89 c -185.86,-92.12 -610.28,-52.73 -791.62,-58.61 c -442.72,-14.35 -368.56,381.48 -319.44,694.04 c 24.74,157.41 4.92,316.67 -40.43,469.42 c -101.14,340.69 96.52,710.14 539.9,549.89 c 103.37,-37.36 195.52,-104.97 251.19,-199.75 c 168.06,-286.13 -273.84,-350.84 -487.04,-496.51 c -69.59,-47.54 -84.84,-145.49 -31.02,-210.34 c 235.14,-283.32 691.24,122.1 945.8,-164.08 c 34.21,-38.46 75.57,-181.99 81.15,-62.71 c 14.08,301.14 519.39,594.36 797.05,418.54 c 21.22,-13.44 49.46,-10.93 66.86,7.18 c 140.19,146.02 100.76,-389.83 101.76,-573.47 c 0.16,-29.86 -23.76,-53.87 -53.62,-53.87 c -46.37,0 -102.03,0 -102.03,0 Z M 293.589252523,1627.88351984 c 163.06,-72.97 526.55,101.84 288.7,265.39 c -217.64,175.56 -681.65,-83.53 -288.7,-265.39 Z M 574.069252523,826.023519838 c -100.1,246.85 -482.78,83.23 -376.39,-159.04 c 100.59,-243.63 482.9,-82.57 376.39,159.04 Z M 1164.15925252,825.503519838 c -126.58,293.95 -532.68,-1.74 -318.55,-223.42 c 146.44,-162.59 406.09,32.88 318.55,223.42 Z M 2100.19925252,1132.11351984 c -97.67,246.93 -464.26,78 -361.03,-157.72 c 97.6,-246.9 450.84,-96.12 361.03,157.72 Z"/>
+</svg></li>
+        <li class="sf"><img src="{{ 'nv-logo-silverframe.png' | asset_url }}" alt="" height="40"><span>SilverFrame</span></li>
+        <li class="mira"><img src="{{ 'nv-logo-mira.png' | asset_url }}" alt="Mira" height="26"></li>
+        <li class="mj"><img src="{{ 'nv-logo-misterjam.png' | asset_url }}" alt="Mister JAM" height="40"></li>
+        <li class="anon">et d'autres</li>
+      </ul>
+    </div>
+  </div>
 
   <section id="travail">
     <div class="wrap">
-      <div class="sec-head">
-        <h2>Des agents pour chercher, une personne pour répondre</h2>
-        <p class="lead">Nos agents sont des programmes qui lisent, vérifient et écrivent toute la semaine, dans un cadre fixé avec vous. Dès qu'une entreprise répond, c'est une personne qui prend le relais.</p>
-      </div>
-      <div class="split trois">
-        <div class="us">
-          <h3>Nos agents</h3>
-          <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>cherchent les entreprises qui peuvent acheter chez vous</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>vérifient les informations avant d'écrire</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>écrivent et relancent en votre nom</li>
-          </ul>
-        </div>
-        <div class="you">
-          <h3>Aurélien</h3>
-          <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>prépare la mission avec vous</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>relit les messages types</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>répond aux intéressés</li>
-          </ul>
-        </div>
-        <div class="you">
-          <h3>Vous</h3>
-          <ul>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>dites qui sont vos bons clients</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>donnez la liste des entreprises à ne pas contacter</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>validez les messages types avant le premier envoi</li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>allez aux rendez-vous et signez</li>
-          </ul>
-        </div>
-      </div>
+      <div class="sec-head"><h2>Comment ça marche</h2></div>
+      <ol class="pas">
+        <li><h3>On prépare</h3><p>Vous dites qui sont vos bons clients. On écrit les messages, vous les validez.</p></li>
+        <li><h3>On contacte</h3><p>Nos agents IA cherchent, vérifient, écrivent et relancent. Toujours en votre nom.</p></li>
+        <li><h3>Vous signez</h3><p>Aurélien répond aux intéressés et cale les rendez-vous. Vous y allez.</p></li>
+      </ol>
     </div>
   </section>
 
-  <section class="visage">
-    <div class="wrap founder">
-      <img src="{{ 'nv-aurelien-avatar.svg' | asset_url }}" alt="Aurélien Ruotte, fondateur de Novyance" width="300" height="300" loading="lazy">
-      <div>
-        <blockquote>« Cette méthode, on l'a d'abord rodée sur nos propres activités, puis pour nos premiers clients. On applique chez vous ce qu'on a appris chez nous. »</blockquote>
-        <div class="sig"><b>Aurélien Ruotte</b><span><a href="/pages/a-propos">Fondateur de Novyance</a>, à Lyon</span><span>Une question ? <a href="tel:+33786523681">07 86 52 36 81</a>, c'est lui qui répond.</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="alt" id="demarrage">
+  <section class="alt" id="tarif">
     <div class="wrap">
-      <div class="sec-head">
-        <h2>Comment on démarre</h2>
-      </div>
-      <div class="frise">
-        <div class="etapes quatre">
-          <div class="etape"><span class="quand">1</span><h3>Votre exemple</h3><p>Sous 24 h, vous voyez ce qu'on ferait pour vous.</p></div>
-          <div class="etape"><span class="quand">2</span><h3>Un appel de 20 minutes</h3><p>On regarde vos clients, vos marges et votre zone. Si on ne peut pas vous aider, on vous le dit.</p></div>
-          <div class="etape"><span class="quand">3</span><h3>La préparation</h3><p>On crée la mission avec vous. Comptez environ deux semaines, moins si tout est déjà en place.</p></div>
-          <div class="etape"><span class="quand">4</span><h3>Les premiers contacts</h3><p>On vous transmet les entreprises intéressées et les rendez-vous. Chaque mois, vous recevez un bilan.</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="tarif">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>Vous travaillez. Pendant ce temps, on cherche votre prochain client.</h2>
-        <p class="lead">Toute la semaine, nos agents IA repèrent des entreprises, leur écrivent en votre nom et les relancent. Vous gardez le meilleur&nbsp;: le rendez&#8209;vous et la signature.</p>
-      </div>
       <div class="formule forte offre">
         <div>
-          <h3>La prospection, clé en main</h3>
+          <h2>Un prix, au mois</h2>
           <p class="prix">À partir de<br><b>490 €</b> par mois</p>
           <a class="btn" href="#haut">Recevoir mon exemple</a>
         </div>
-        <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Un nombre d'entreprises contactées chaque mois, écrit dans l'accord</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>On écrit en votre nom, vous validez les messages types</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Chaque entreprise intéressée a une réponse sous 24&nbsp;h ouvrées</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Les rendez-vous calés, vous n'avez plus qu'à y aller</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Un bilan écrit chaque mois&nbsp;: contacts, réponses et rendez&#8209;vous</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Mise en route comprise, aucune commission</li></ul>
+        <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg><span>Mise en route comprise, aucune commission</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg><span>Un volume de contacts écrit dans l'accord</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg><span>Un seul client par métier et par zone</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg><span>Un bilan écrit chaque mois</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg><span>3 mois, puis un mois de préavis</span></li></ul>
       </div>
-      <div class="embauche">
-        <h3>Et si vous embauchiez ?</h3>
-        <div class="duo">
-          <div><span>Un salarié à 2&nbsp;000&nbsp;€ brut</span><b>≈&nbsp;2&nbsp;250&nbsp;€</b><span>par mois, charges comprises. Il négocie et suit aussi vos clients.</span></div>
-          <div class="nous"><span>Novyance</span><b>dès 490&nbsp;€</b><span>par mois. La recherche, les messages et les premiers échanges.</span></div>
-        </div>
-        <p class="fine">Coût du salarié : simulateur de l'Urssaf, décembre 2026, CDI à temps plein, hors prime et matériel.</p>
-      </div>
-      <p class="calcul"><b>Vous préférez payer selon vos ventes ?</b> C'est possible : à partir de 490 € une fois, puis 15&nbsp;%&nbsp;HT des ventes signées avec les entreprises contactées, pendant 12 mois après le premier contact. À partir d'environ 3&nbsp;300&nbsp;€ HT de ventes par mois, le forfait revient moins cher.</p>
-      <p class="fine">Dans les deux cas : 3 mois, puis un mois de préavis. Un seul client par métier et par zone. Volume de contacts écrit dans l'accord. Prix confirmé au devis. TVA non applicable, art. 293 B du CGI.</p>
+      <p class="fine">Vous préférez payer selon vos ventes ? À partir de 490 € une fois, puis 15 % HT des ventes signées, pendant 12 mois après le premier contact. <a href="/pages/prospection-automatisee">Voir le détail</a>. TVA non applicable, art. 293 B du CGI.</p>
     </div>
   </section>
 
-  <section class="main-g" id="garanties">
+  <section id="aussi">
     <div class="wrap">
-      <h2>Vous gardez la main</h2>
-      <p class="lead">Confier ses clients à quelqu'un, ça se décide en confiance. Voici ce qui est écrit dès le départ.</p>
-      <ul>
-        <li><b>Vous voyez avant de décider</b>Pour la prospection, votre exemple arrive d'abord. Vous décidez ensuite si on continue.</li>
-        <li><b>Aucun message sans votre accord</b>Vous validez les messages types et la liste des entreprises à ne jamais contacter.</li>
-        <li><b>Le prix est écrit</b>Il est confirmé au devis. Rien ne s'ajoute sans votre oui.</li>
-        <li><b>Une seule personne en face</b>Aurélien prépare votre dossier, le suit et répond au téléphone.</li>
-        <li><b>Pas de concurrent à côté</b>En prospection, on prend un seul client par métier et par zone.</li>
-        <li><b>On sait dire non</b>Si on ne peut pas vous aider, on vous le dit dès le premier appel.</li>
+      <div class="sec-head"><h2>Vous cherchez autre chose ?</h2></div>
+      <ul class="aussi">
+        <li><a href="/pages/gestion-e-commerce"><b>Vendre en ligne</b><span>On crée votre boutique et on s'en occupe.</span></a></li>
+        <li><a href="/pages/reponse-appels-offres"><b>Répondre à un appel d'offres</b><span>On trouve le marché et on monte le dossier.</span></a></li>
+        <li><a href="/pages/site-internet"><b>Refaire votre site</b><span>Clair, rapide et lisible sur téléphone.</span></a></li>
+        <li><a href="/pages/dossier-rge"><b>Préparer votre dossier RGE</b><span>Les pièces, la relecture et le dépôt avec vous.</span></a></li>
+        <li><a href="/pages/prospection-marque-blanche"><b>Vous êtes une agence</b><span>On prospecte pour vos clients, sous votre nom.</span></a></li>
+        <li><a href="/pages/nos-services"><b>Tous nos services</b><span>La liste complète, avec les prix.</span></a></li>
       </ul>
     </div>
   </section>
 
-  <section class="alt" id="pour-qui">
+  <section class="alt" id="questions">
     <div class="wrap">
-      <div class="sec-head">
-        <h2>Vous vendez quoi, et à qui ?</h2>
-        <p class="lead">Des montres, des formations, des travaux ou du thé : le métier compte moins que vos clients. Partez de votre situation.</p>
-      </div>
-      <div class="index">
-        <ul>
-          <li><b><a href="/pages/prospection-automatisee">Aux entreprises</a></b><span>Services, matériel, travaux, conseil, formation : on cherche vos prochains clients et on leur écrit.</span></li>
-          <li><b><a href="/pages/gestion-e-commerce">Aux particuliers</a></b><span>Mode, bijoux, montres, maison, épicerie : on crée votre boutique en ligne et on s'en occupe.</span></li>
-          <li><b><a href="/pages/trouver-des-revendeurs">À des boutiques</a></b><span>Vous avez une marque ou un atelier : on trouve des magasins pour vendre vos produits.</span></li>
-          <li><b><a href="/pages/site-internet">Dans votre quartier</a></b><span>Commerce, artisan, cabinet : un site clair pour qu'on vous trouve et qu'on vous appelle.</span></li>
-        </ul>
-      </div>
-      <p class="franc"><b>Votre métier n'est pas là ?</b><span>Écrivez-nous quand même en deux lignes. Si on ne peut pas vous aider, ou si vous n'avez pas la place de prendre de nouvelles commandes, on vous le dit. <a href="#appel">Poser ma question</a></span></p>
-    </div>
-  </section>
-
-  <section class="eco" id="e-commerce">
-    <div class="wrap">
-      <div class="eco-g">
-        <div class="formule-nue">
-          <h2>Votre boutique en ligne, clé en main</h2>
-          <p class="lead" style="margin-top:20px">On s'occupe de toute la boutique, sans compter les heures ni les produits. Vous gardez les colis et les échanges avec vos clients.</p>
-          <p class="prix">À partir de<br><b>290 €</b> par mois<br>+ un pourcentage de votre marge, fixé au devis</p>
-          <a class="btn" href="/pages/gestion-e-commerce#devis">Parler de ma boutique</a>
-        </div>
-        <ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Tous vos produits, vos prix et vos offres, sans limite de nombre</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Le référencement sur Google et dans ChatGPT</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Les mails à vos clients, relus par vous</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Google Shopping et le suivi technique</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Un bilan écrit chaque mois</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>La boutique et le fichier clients restent à votre nom</li></ul>
-      </div>
-      <p class="calcul"><b>Pas encore de boutique ?</b> On la crée à partir de 690 €, en trois semaines environ : <a href="/pages/creation-site-e-commerce">création de site e-commerce</a>. Vous voulez surtout un site pour vous présenter ? <a href="/pages/site-internet">Site internet à partir de 400 €</a>.</p>
-    </div>
-  </section>
-
-  <section class="option" id="site">
-    <div class="wrap opt-grid">
-      <div class="sec-head" style="margin-bottom:0">
-        <h2>On fait aussi vos sites et vos outils</h2>
-        <p class="lead">Un prospect intéressé va voir votre site. S'il est daté ou illisible sur téléphone, on peut le refaire. Chaque offre se prend séparément. SAV, suivi des revendeurs, appels d'offres, facture électronique, formation IA : <a href="/pages/nos-services">voir tous nos services</a>.</p>
-      </div>
-      <div class="opt-cartes">
-        <div class="opt-carte forte">
-          <h3>Site internet</h3>
-          <p class="opt-prix"><b>À partir de 400&nbsp;€</b>puis à partir de 29 € par mois</p>
-          <p>Un site clair, lisible sur téléphone, avec un moyen simple de vous contacter.</p>
-          <a class="btn" href="/pages/site-internet">Voir les sites</a>
-        </div>
-        <div class="opt-carte forte">
-          <h3>Outil sur mesure</h3>
-          <p class="opt-prix"><b>À partir de 590&nbsp;€</b>puis à partir de 89 € par mois</p>
-          <p>Pour vos devis, votre planning ou vos chiffres, construit pour votre métier.</p>
-          <a class="btn" href="/pages/outils-metier">Voir les outils</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="questions">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>Questions fréquentes</h2>
+      <div class="founder qui">
+        <img src="{{ 'nv-aurelien-avatar.svg' | asset_url }}" alt="Aurélien Ruotte, fondateur de Novyance" width="300" height="300" loading="lazy">
+        <div><h2>C'est Aurélien qui vous répond</h2><p class="lead"><a href="/pages/a-propos">Fondateur de Novyance</a>, à Lyon. Une question ? <a href="tel:+33786523681">07 86 52 36 81</a></p></div>
       </div>
       <div class="faq">
-        <details><summary>Combien coûte la gestion d'une boutique en ligne ?</summary><p>La gestion clé en main démarre à 290 € par mois, plus un pourcentage de votre marge sur les ventes en ligne, fixé au devis selon vos produits. Produits, offres, référencement, mails aux clients, Google Shopping, suivi technique et bilan : tout est compris, sans limite de volume. Si vous n'avez pas encore de boutique, la création démarre à 690 €.</p></details>
-        <details><summary>C'est un robot qui écrit à mes prospects ?</summary><p>Un agent IA prépare et envoie les messages. Vous validez les messages types avant le premier envoi. Aurélien répond aux intéressés.</p></details>
-        <details><summary>À la commission, comment savoir qu'une vente vient de vous ?</summary><p>On tient un registre daté de chaque entreprise contactée, et vous y avez accès. Si vous signez avec l'une d'elles dans les 12 mois après notre premier contact, la vente compte.</p></details>
-        <details><summary>Combien de clients vais-je avoir ?</summary><p>On ne vous donnera pas de chiffre, parce que personne ne peut le connaître d'avance. On fixe un volume de contacts, on mesure les réponses et on vous montre les résultats chaque mois.</p></details>
-        <details><summary>Et si ça ne marche pas chez moi ?</summary><p>On le voit ensemble dans les bilans : contacts, réponses, rendez-vous. Si votre métier ou votre message ne prend pas, on change de cible ou de texte. Au bout de 3 mois, vous décidez de continuer ou d'arrêter, avec un mois de préavis.</p></details>
-        <details><summary>Est-ce que ça peut abîmer mon image ?</summary><p>C'est pour ça que vous validez les messages types et que vous donnez les noms à ne pas contacter. On écrit à peu d'entreprises, avec une vraie raison de les contacter. Celles qui disent non ne reçoivent plus rien.</p></details>
-        <details><summary>A-t-on le droit de prospecter par mail ?</summary><p>Oui, entre professionnels, quand le message concerne l'activité du destinataire. Il sait qui lui écrit et peut refuser les prochains messages. On applique les refus tout de suite.</p></details>
-        <details><summary>Que se passe-t-il si j'arrête ?</summary><p>On fait le point ensemble à 3 mois. Ensuite, un mois de préavis. Au mois, vous ne devez plus rien après le préavis. À la commission, notre part reste due sur les ventes signées avec les entreprises déjà contactées, dans les 12 mois qui suivent le premier contact.</p></details>
+        <details><summary>C'est un robot qui écrit à mes prospects ?</summary><p>Un agent IA prépare et envoie les messages. Vous validez les messages types avant le premier envoi. Aurélien répond aux intéressés.</p></details><details><summary>Combien de clients vais-je avoir ?</summary><p>On ne vous donnera pas de chiffre, parce que personne ne peut le connaître d'avance. On fixe un volume de contacts, on mesure les réponses et on vous montre les résultats chaque mois.</p></details><details><summary>Et si ça ne marche pas chez moi ?</summary><p>On le voit ensemble dans les bilans : contacts, réponses, rendez-vous. Si votre métier ou votre message ne prend pas, on change de cible ou de texte. Au bout de 3 mois, vous décidez de continuer ou d'arrêter, avec un mois de préavis.</p></details><details><summary>Est-ce que ça peut abîmer mon image ?</summary><p>C'est pour ça que vous validez les messages types et que vous donnez les noms à ne pas contacter. On écrit à peu d'entreprises, avec une vraie raison de les contacter. Celles qui disent non ne reçoivent plus rien.</p></details><details><summary>A-t-on le droit de prospecter par mail ?</summary><p>Oui, entre professionnels, quand le message concerne l'activité du destinataire. Il sait qui lui écrit et peut refuser les prochains messages. On applique les refus tout de suite.</p></details><details><summary>Que se passe-t-il si j'arrête ?</summary><p>On fait le point ensemble à 3 mois. Ensuite, un mois de préavis. Au mois, vous ne devez plus rien après le préavis. À la commission, notre part reste due sur les ventes signées avec les entreprises déjà contactées, dans les 12 mois qui suivent le premier contact.</p></details>
       </div>
     </div>
   </section>
-
 
   <section class="end" id="appel">
     <div class="wrap end-grid">

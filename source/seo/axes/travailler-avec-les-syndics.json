@@ -1,0 +1,227 @@
+{
+ "url": "/pages/travailler-avec-les-syndics",
+ "axe": "services",
+ "zone_ld": "FR",
+ "attente": true,
+ "lien": "Travailler avec les syndics",
+ "title": "Travailler avec les syndics de copropriété · Novyance",
+ "description": "Un syndic gère plusieurs immeubles et cherche des entreprises qui répondent. On vous présente aux cabinets de votre zone. Dès 190 € la campagne.",
+ "kick": "Syndics de copropriété",
+ "h1": "Un syndic, plusieurs immeubles",
+ "lead": "Le gestionnaire veut une entreprise qui rappelle, qui passe et qui envoie son devis. On repère les cabinets de votre zone, on vous présente et on relance au bon moment.",
+ "pour": "Pour <b>le nettoyage</b>, <b>le chauffage</b>, <b>la plomberie</b>, <b>l'électricité</b>, <b>la toiture</b> et <b>les espaces verts</b>.",
+ "essai": {
+  "titre": "Deux syndics près de chez vous",
+  "champ": "Métier",
+  "place": "Métier et ville",
+  "bouton": "Recevoir mes deux syndics",
+  "promesse": "Sous 24 h ouvrées, par mail : deux cabinets à contacter, et le nombre d'immeubles qu'on leur connaît."
+ },
+ "carte": {
+  "titre": "Le prix",
+  "sous": "20 cabinets ou agences de syndic",
+  "lignes": [
+   [
+    "Liste choisie dans votre zone",
+    "comprise"
+   ],
+   [
+    "Votre présentation d'une page",
+    "comprise"
+   ],
+   [
+    "Un mail et une relance",
+    "compris"
+   ],
+   [
+    "Toutes les réponses transmises",
+    "compris"
+   ]
+  ],
+  "total": "La campagne",
+  "prix": "dès 190 €",
+  "suite": "une fois, sans abonnement",
+  "note": "Les appels se prévoient au devis. TVA non applicable, article 293 B du CGI."
+ },
+ "montre": {
+  "h2": "On parle au gestionnaire de son immeuble",
+  "lead": "Pas de plaquette. Un problème qu'il connaît.",
+  "fictif": "Exemple fictif : noms et situations inventés.",
+  "onglets": [
+   [
+    "Nettoyage",
+    [
+     "Le contexte",
+     [
+      "Un cabinet qui gère douze immeubles à Bron"
+     ]
+    ],
+    [
+     "Le mail",
+     [
+      "Bonjour Madame Faure,",
+      "On entretient des halls et des locaux poubelles à dix minutes de vos immeubles de Bron.",
+      "Après chaque passage, vous recevez une photo.",
+      "Un immeuble vous vaut des plaintes en ce moment ?"
+     ]
+    ]
+   ],
+   [
+    "Chauffage",
+    [
+     "Le contexte",
+     [
+      "Des immeubles des années 70 au chauffage collectif"
+     ]
+    ],
+    [
+     "Le mail",
+     [
+      "Bonjour Monsieur Adam,",
+      "On intervient sur les chaufferies collectives de Villeurbanne.",
+      "Je peux passer voir la plus ancienne avant l'hiver et vous dire ce qui presse.",
+      "Laquelle vous inquiète ?"
+     ]
+    ]
+   ],
+   [
+    "Toiture",
+    [
+     "Le contexte",
+     [
+      "Un cabinet avec beaucoup de petites copropriétés"
+     ]
+    ],
+    [
+     "Le mail",
+     [
+      "Bonjour Madame Salvi,",
+      "On fait les petites réparations de toiture que les grosses entreprises refusent.",
+      "Un devis avec photos, lisible en assemblée.",
+      "Vous en avez une en attente ?"
+     ]
+    ]
+   ]
+  ]
+ },
+ "repere": {
+  "h2": "Ce que regarde un gestionnaire",
+  "tetes": [
+   "Ce qui le fatigue",
+   "Ce qui le rassure",
+   "Ce qu'on prépare"
+  ],
+  "lignes": [
+   [
+    "Le devis",
+    "Il arrive trop tard",
+    "Il arrive vite, avec photos",
+    "Un modèle de devis clair"
+   ],
+   [
+    "Le suivi",
+    "Il doit relancer",
+    "On le prévient",
+    "Un message après chaque passage"
+   ],
+   [
+    "Les papiers",
+    "Une attestation périmée",
+    "Tout est à jour",
+    "Un dossier prêt à envoyer"
+   ],
+   [
+    "Le contact",
+    "Un numéro qui sonne",
+    "Une personne",
+    "Un nom et une ligne directe"
+   ]
+  ]
+ },
+ "bloc": {
+  "h2": "Le bon moment compte",
+  "intro": [
+   "Les gros travaux se votent en assemblée générale. Le petit entretien peut aller plus vite.",
+   "On commence donc souvent par une petite intervention, bien faite."
+  ],
+  "points": [
+   [
+    "Un pied dans la porte",
+    "Un petit devis avant le gros contrat."
+   ],
+   [
+    "Avant l'assemblée",
+    "Le gestionnaire a besoin des devis en amont."
+   ],
+   [
+    "Pas de cadeau",
+    "Aucune commission ni avantage versé au syndic."
+   ],
+   [
+    "Sans doublon",
+    "Un seul client par métier et par zone."
+   ]
+  ]
+ },
+ "etapes": [
+  [
+   "Votre zone",
+   "On fixe les communes et les immeubles qui vous vont."
+  ],
+  [
+   "Votre dossier",
+   "Fiche, attestations et photos de chantiers."
+  ],
+  [
+   "Les cabinets",
+   "On écrit aux gestionnaires et on les relance."
+  ],
+  [
+   "Les devis",
+   "Vous recevez les réponses et vous passez voir."
+  ]
+ ],
+ "oui": [
+  "Le repérage des cabinets",
+  "La présentation d'une page",
+  "Le mail et la relance",
+  "Les réponses transmises"
+ ],
+ "non": [
+  "Les visites et les devis",
+  "Les travaux",
+  "Les assurances"
+ ],
+ "faq": [
+  [
+   "Vous garantissez des contrats ?",
+   "Non. On garantit les contacts pris, la relance et un bilan à la fin."
+  ],
+  [
+   "D'où viennent les immeubles ?",
+   "Du registre national des copropriétés, qui est public. Il indique souvent le cabinet."
+  ],
+  [
+   "Combien de temps faut-il ?",
+   "Souvent plusieurs mois : les travaux passent en assemblée. Les petites interventions peuvent arriver avant."
+  ],
+  [
+   "Et les syndics bénévoles ?",
+   "On les écarte par défaut. Ce sont des habitants, pas des cabinets."
+  ],
+  [
+   "Et si je veux continuer ?",
+   "On relance une campagne quand vous voulez. Pour une recherche de clients toute l'année, il y a la prospection au mois, dès 490 €."
+  ]
+ ],
+ "service": "Prospection commerciale auprès des syndics de copropriété",
+ "offre": "190",
+ "proches": [
+  "/pages/trouver-clients-entreprise-nettoyage",
+  "/pages/trouver-clients-climatisation",
+  "/pages/prospection-automatisee",
+  "/pages/commercial-externalise",
+  "/pages/logiciel-relance-devis",
+  "/pages/nos-services"
+ ]
+}

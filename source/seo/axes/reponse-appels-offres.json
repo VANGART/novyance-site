@@ -216,6 +216,10 @@
   [
    "Vous répondez aussi aux appels d'offres privés ?",
    "Oui, avec la même méthode."
+  ],
+  [
+   "Et si on perd ?",
+   "On demande à l'acheteur les raisons du refus et on corrige votre prochain dossier. C'est compris."
   ]
  ],
  "service": "Aide à la réponse aux appels d'offres",

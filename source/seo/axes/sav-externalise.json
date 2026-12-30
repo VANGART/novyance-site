@@ -3,8 +3,8 @@
  "axe": "services",
  "zone_ld": "FR",
  "lien": "SAV externalisé",
- "title": "SAV externalisé pour petite boutique, dès 390 € · Novyance",
- "description": "On répond à vos clients à votre place : suivi de colis, retours, échanges, réclamations. Pour petites boutiques en ligne, dès 390 € par mois.",
+ "title": "SAV externalisé pour petite boutique, dès 190 € · Novyance",
+ "description": "On répond à vos clients à votre place : suivi de colis, retours, échanges, réclamations. Pour petites boutiques en ligne, dès 190 € par mois.",
  "kick": "SAV externalisé",
  "h1": "Vos clients attendent une réponse, pas vous un dimanche",
  "lead": "Où est mon colis, comment échanger, pourquoi ce n'est pas la bonne taille : on répond à vos clients avec vos règles et votre ton. Vous ne voyez que ce qui demande votre avis.",
@@ -18,7 +18,7 @@
  },
  "carte": {
   "titre": "Le prix",
-  "sous": "Jusqu'à 100 demandes par mois",
+  "sous": "Jusqu'à 50 demandes par mois",
   "lignes": [
    [
     "Mails et messages de la boutique",
@@ -38,9 +38,9 @@
    ]
   ],
   "total": "Au mois",
-  "prix": "dès 390 €",
+  "prix": "dès 190 €",
   "suite": "par mois",
-  "note": "Au-delà de 100 demandes, le prix est écrit au devis. Engagement de 3 mois, puis un mois de préavis. TVA non applicable, article 293 B du CGI."
+  "note": "Jusqu'à 100 demandes : dès 350 € par mois. Engagement de 3 mois, puis un mois de préavis. TVA non applicable, article 293 B du CGI."
  },
  "montre": {
   "h2": "Une demande, une vraie réponse",
@@ -207,5 +207,5 @@
   ]
  ],
  "service": "Service après-vente externalisé pour boutiques en ligne",
- "offre": "390"
+ "offre": "190"
 }

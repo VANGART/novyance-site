@@ -4,7 +4,7 @@
  "zone_ld": "FR",
  "lien": "Relance de devis",
  "title": "Logiciel de relance de devis pour artisan et PME · Novyance",
- "description": "Vos devis sans réponse, relancés au bon moment avec vos mots. L'outil s'arrête dès que le client répond. Dès 590 €, puis 89 € par mois.",
+ "description": "Vos devis sans réponse, relancés au bon moment avec vos mots. L'outil s'arrête dès que le client répond. Dès 190 €, puis 29 € par mois.",
  "kick": "Logiciel de relance de devis",
  "h1": "Vos devis sans réponse ne sont pas tous perdus",
  "lead": "Vous envoyez un devis, le client ne répond pas, un autre chantier commence. L'outil repère les devis en attente et les relance avec vos mots. Dès que le client répond, il s'arrête et vous prévient.",
@@ -23,7 +23,7 @@
   "lignes": [
    [
     "Mise en place avec vos devis",
-    "dès 590 €"
+    "dès 190 €"
    ],
    [
     "Vos messages, écrits avec vous",
@@ -39,7 +39,7 @@
    ]
   ],
   "total": "Puis",
-  "prix": "dès 89 €",
+  "prix": "dès 29 €",
   "suite": "par mois",
   "note": "Prix pour l'entreprise, pas par utilisateur. Engagement de 3 mois, puis un mois de préavis. TVA non applicable, article 293 B du CGI."
  },
@@ -216,5 +216,5 @@
   ]
  ],
  "service": "Outil de relance de devis",
- "offre": "590"
+ "offre": "190"
 }

@@ -115,7 +115,7 @@ MENU = """<nav class="nvm" id="nvm" aria-label="Menu">
   <a href="/pages/site-internet">Sites internet<small>À partir de 400 €, en ligne en 10 jours ouvrés</small></a>
   <a href="/pages/outils-metier">Outils sur mesure<small>À partir de 590 €, puis 89 € par mois</small></a>
   <a href="/pages/automatisation-ia-entreprise">Automatisation et IA<small>Ce qui se répète, on l'automatise</small></a>
-  <a href="/pages/nos-services">Tous nos services<small>SAV, revendeurs, appels d'offres, facture électronique</small></a>
+  <a href="/pages/nos-services">Tous nos services<small>La liste complète, avec les prix</small></a>
   <a href="/blogs/blog">Blog</a>
   <div class="nvm-ct">
     <a href="tel:+33786523681" class="nvm-tel">07 86 52 36 81</a>
@@ -133,10 +133,12 @@ PIED = [("/pages/prospection-automatisee", "Agence de prospection B2B"), ("/page
         ("/pages/a-propos", "Qui est Novyance"), ("/pages/logiciel-traiteur", "Logiciel pour traiteur"),
         ("/pages/nos-services", "Tous nos services"), ("/pages/standard-telephonique-ia", "Standard téléphonique IA"),
         ("/pages/avis-google-et-relance-clients", "Avis Google et relance clients"), ("/pages/formation-ia-entreprise-lyon", "Formation IA à Lyon"),
-        ("/pages/prospection-marque-blanche", "Prospection en marque blanche"), ("/pages/fiches-produits-shopify", "Fiches produits Shopify"),
+        ("/pages/prospection-marque-blanche", "Prospection pour les agences"), ("/pages/fiches-produits-shopify", "Fiches produits Shopify"),
         ("/pages/logiciel-relance-devis", "Relance de devis"), ("/pages/gestion-revendeurs", "Gestion des revendeurs"),
         ("/pages/sav-externalise", "SAV externalisé"), ("/pages/reponse-appels-offres", "Réponse aux appels d'offres"),
-        ("/pages/facture-electronique-tpe", "Facture électronique")]
+        ("/pages/facture-electronique-tpe", "Facture électronique"),
+        ("/pages/dossier-rge", "Dossier RGE"), ("/pages/travailler-avec-les-syndics", "Travailler avec les syndics"),
+        ("/pages/artisans-mairies", "Travailler avec les mairies"), ("/pages/commerces-repris", "Commerces repris")]
 # pages écrites mais pas encore proposées (« attente » dans seo/axes) : construites seulement avec --tout, sans aucun lien vers elles sinon
 ATTENTE = set() if "--tout" in sys.argv else {d["url"] for d in (json.loads(f.read_text(encoding="utf-8")) for f in (RACINE / "seo/axes").glob("*.json")) if d.get("attente")}
 PIED = [x for x in PIED if x[0] not in ATTENTE]
@@ -159,9 +161,10 @@ def deux_axes(t):
 # pied de page rangé par besoin, le même partout (accueil compris)
 COLONNES = [
     ("Trouver des clients", ["prospection-automatisee", "agence-prospection-b2b-lyon", "commercial-externalise", "trouver-des-revendeurs", "reponse-appels-offres", "prospection-marque-blanche",
+                             "travailler-avec-les-syndics", "artisans-mairies", "commerces-repris",
                              "trouver-clients-climatisation", "trouver-clients-entreprise-nettoyage", "trouver-clients-production-video"]),
     ("Vendre en ligne", ["gestion-e-commerce", "creation-site-e-commerce", "agence-e-commerce-lyon", "agence-shopify-lyon", "referencement-shopify", "fiches-produits-shopify", "vendre-sur-amazon"]),
-    ("Gagner du temps", ["gestion-revendeurs", "sav-externalise", "logiciel-relance-devis", "avis-google-et-relance-clients", "facture-electronique-tpe", "formation-ia-entreprise-lyon", "logiciel-traiteur", "standard-telephonique-ia"]),
+    ("Gagner du temps", ["gestion-revendeurs", "sav-externalise", "logiciel-relance-devis", "avis-google-et-relance-clients", "facture-electronique-tpe", "dossier-rge", "formation-ia-entreprise-lyon", "logiciel-traiteur", "standard-telephonique-ia"]),
 ]
 
 
@@ -183,7 +186,19 @@ def pied_de_page():
             % "".join('<div><b>%s</b><ul>%s</ul></div>' % (x, "".join(lien(u, l) for u, l in y)) for x, y in cols))
 
 
+def insecables(t):
+    """Espace insécable avant ? ! : ; » € % et après « : ces signes ne passent jamais seuls à la ligne. Le code et les attributs ne bougent pas."""
+    bouts, brut = re.split(r"(<[^>]*>)", t), 0
+    for i, b in enumerate(bouts):
+        if i % 2:
+            brut += 1 if re.match(r"<(script|style|textarea|pre)\b", b) else -1 if re.match(r"</(script|style|textarea|pre)>", b) else 0
+        elif not brut:
+            bouts[i] = re.sub(r"« ", "«\u00a0", re.sub(r" (?=[?!:;»€%])", "\u00a0", b))
+    return "".join(bouts)
+
+
 def ecrire(sortie, url, contenu):
+    contenu = insecables(contenu)
     if url != "/":  # l'accueil a son propre menu et son propre pied de page
         contenu = deux_axes(contenu)
     else:
@@ -492,7 +507,7 @@ def pages_axes(sortie):
                    % "".join('<li><a href="%s">%s</a></li>' % (u, e(dict(PIED).get(u, "Tous nos services"))) for u in proches))
         demo = lire(d["demo"]) if d.get("demo") else ""
         sommaire = ('<section class="somm"><div class="wrap"><h2>Tous les services<span class="dot">.</span></h2><div class="somm-g">%s</div></div></section>'
-                    % "".join('<div><h3>%s</h3><ul>%s</ul></div>' % (e(g), "".join('<li><a href="%s"><b>%s</b></a><span>%s</span><em>%s</em></li>' % (u, e(n), e(x), e(p)) for n, u, x, p in [(n, "#devis", x, "au devis") if u in ATTENTE else (n, u, x, p) for n, u, x, p in l])) for g, l in d["sommaire"])) if d.get("sommaire") else ""
+                    % "".join('<div><h3>%s</h3><ul>%s</ul></div>' % (e(g), "".join('<li><a href="%s"><b>%s</b></a><span>%s</span><em>%s</em></li>' % (u, e(n), e(x), e(p)) for n, u, x, p in [(n, "#devis", x, p) if u in ATTENTE else (n, u, x, p) for n, u, x, p in l])) for g, l in d["sommaire"])) if d.get("sommaire") else ""
         main = top + sommaire + demo + montre(d.get("montre")) + repere(d.get("repere")) + bloc + etapes + perim + faq + voisins
         t = re.sub(r'<section class="top">.*(?=<section class="end")', lambda m: main + "\n  ", t, count=1, flags=re.S)
         t = re.sub(r'<h2>Votre devis, demain.*?</p>', lambda m: '<h2>Parlons-en<span class="dot">.</span></h2><p class="lead">Dites-nous en deux lignes ce que vous vendez et ce qui vous manque. Aurélien vous répond sous 24 h ouvrées.</p>', t, count=1, flags=re.S)
@@ -654,16 +669,20 @@ LLMS = """# Novyance
 - [Création de site e-commerce](https://novyance.fr/pages/creation-site-e-commerce) : à partir de 690 €, puis dès 39 € par mois. Environ trois semaines. Suivi : engagement de 6 mois, puis un mois de préavis.
 - [Référencement Shopify et e-commerce](https://novyance.fr/pages/referencement-shopify) : à partir de 99 € par mois.
 
-- [Gestion des revendeurs](https://novyance.fr/pages/gestion-revendeurs) : suivi quotidien des boutiques d'une marque (commandes, réassort, retours). Dès 690 € par mois, dès 990 € avec la recherche de boutiques.
-- [SAV externalisé](https://novyance.fr/pages/sav-externalise) : réponses aux clients des petites boutiques en ligne, les jours ouvrés. Dès 390 € par mois jusqu'à 100 demandes.
+- [Gestion des revendeurs](https://novyance.fr/pages/gestion-revendeurs) : suivi quotidien des boutiques d'une marque (commandes, réassort, retours). Dès 390 € par mois jusqu'à 15 boutiques, dès 790 € avec la recherche de boutiques.
+- [SAV externalisé](https://novyance.fr/pages/sav-externalise) : réponses aux clients des petites boutiques en ligne, les jours ouvrés. Dès 190 € par mois jusqu'à 50 demandes.
 - [Réponse aux appels d'offres](https://novyance.fr/pages/reponse-appels-offres) : tri des marchés, dossier et mémoire technique. Dès 390 € le dossier, puis 5 % du montant de la première année si le marché est gagné, avec un plafond.
 - [Facture électronique](https://novyance.fr/pages/facture-electronique-tpe) : choix de la plateforme, réglages et première facture. Dès 290 €.
-- [Relance de devis](https://novyance.fr/pages/logiciel-relance-devis) : l'outil relance les devis sans réponse et s'arrête dès que le client répond. Dès 590 €, puis dès 89 € par mois.
+- [Relance de devis](https://novyance.fr/pages/logiciel-relance-devis) : l'outil relance les devis sans réponse et s'arrête dès que le client répond. Dès 190 €, puis dès 29 € par mois.
+- [Dossier RGE](https://novyance.fr/pages/dossier-rge) : pièces, relecture et dépôt avec l'artisan, à la fin des quatre ans. Dès 290 € la qualification.
+- [Travailler avec les syndics](https://novyance.fr/pages/travailler-avec-les-syndics) : présentation à 20 cabinets de syndic, un mail et une relance. Dès 190 € la campagne.
+- [Travailler avec les mairies](https://novyance.fr/pages/artisans-mairies) : présentation à 20 mairies, écoles ou bailleurs. Dès 190 € la campagne.
+- [Contacter les commerces repris](https://novyance.fr/pages/commerces-repris) : présentation à 20 commerces qui changent de patron. Dès 190 € la campagne.
 - [Tous nos services](https://novyance.fr/pages/nos-services) : la liste complète, avec la vidéo et la publicité au devis.
 - [Standard téléphonique IA](https://novyance.fr/pages/standard-telephonique-ia) : à partir de 99 € par mois. Réponse aux mails et formulaires seule : à partir de 99 € par mois.
-- [Avis Google et relance d'anciens clients](https://novyance.fr/pages/avis-google-et-relance-clients) : à partir de 59 € par mois ; relance à partir de 390 € la campagne.
+- [Avis Google et relance d'anciens clients](https://novyance.fr/pages/avis-google-et-relance-clients) : à partir de 79 € par mois ; relance à partir de 390 € la campagne.
 - [Formation IA à Lyon](https://novyance.fr/pages/formation-ia-entreprise-lyon) : à partir de 690 € la demi-journée pour le groupe.
-- [Prospection en marque blanche](https://novyance.fr/pages/prospection-marque-blanche) : à partir de 390 € par mois et par client suivi.
+- [Prospection en marque blanche, pour les agences](https://novyance.fr/pages/prospection-marque-blanche) : la prospection faite sous le nom de l'agence. à partir de 390 € par mois et par client suivi.
 - [Fiches produits Shopify](https://novyance.fr/pages/fiches-produits-shopify) : à partir de 9 € la fiche, par lot de 50.
 
 ## Pages utiles
@@ -690,7 +709,7 @@ LLMS = """# Novyance
 
 
 def plan_du_site(urls, dates):
-    # Date seulement quand on connaît la vraie (articles) : une date du jour partout est fausse et Google l'ignore.
+    # Date seulement quand on connaît la vraie (articles, et seo/dates.json à tenir à jour quand on change une page) : une date du jour partout est fausse et Google l'ignore.
     corps = "".join("<url><loc>%s%s</loc>%s</url>" % (SITE, u, "<lastmod>%s</lastmod>" % dates[u] if u in dates else "") for u in urls)
     return '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">%s</urlset>' % corps
 
@@ -742,7 +761,7 @@ def main():
     for a in liste:
         ecrire(sortie, "/blogs/blog/" + a["handle"], page_article(a, liste))
         urls.append("/blogs/blog/" + a["handle"])
-    (sortie / "sitemap.xml").write_text(plan_du_site(urls, {"/blogs/blog/" + a["handle"]: a["date"].date().isoformat() for a in liste}), encoding="utf-8")
+    (sortie / "sitemap.xml").write_text(plan_du_site(urls, json.loads(lire("seo/dates.json")) | {"/blogs/blog/" + a["handle"]: a["date"].date().isoformat() for a in liste}), encoding="utf-8")
     (sortie / "robots.txt").write_text("User-agent: *\nAllow: /\nDisallow: /pages/exemple\nDisallow: /pages/recommande\nDisallow: /source/\nSitemap: %s/sitemap.xml\n" % SITE, encoding="utf-8")
     (sortie / "404.html").write_text('<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><link rel="icon" href="/assets/nv-favicon-48.png"><title>Page introuvable · Novyance</title>'
                                      '<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">'

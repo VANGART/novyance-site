@@ -4,30 +4,30 @@
  "zone_ld": "FR",
  "lien": "Nos services",
  "title": "Tous nos services pour TPE et marques · Novyance",
- "description": "Prospection, revendeurs, SAV, appels d'offres, facture électronique, relance de devis, avis Google, formation IA : tous nos services, avec leurs prix.",
+ "description": "Trouver des clients, vendre en ligne, répondre à vos clients, préparer un dossier : tous nos services pour TPE et marques, avec leurs prix.",
  "kick": "Nos services",
  "h1": "Dites ce qui bloque, on vous dit quoi faire",
- "lead": "Trouver des clients, puis s'en occuper. Répondre, relancer, suivre, livrer un dossier à l'heure : on fait aussi le quotidien. Chaque service se prend seul.",
+ "lead": "On cherche vos clients, c'est notre métier. Et on fait aussi ce qui vient avec : les dossiers, les réponses, la boutique en ligne. Chaque service se prend seul.",
  "pour": "Pour <b>les artisans</b>, <b>les commerces</b>, <b>les marques</b> et <b>les entreprises de services</b>.",
  "carte": {
   "titre": "Les prix",
   "sous": "Pour situer",
   "lignes": [
    [
-    "Gestion des revendeurs",
-    "dès 690 € / mois"
+    "Présentation à 20 contacts",
+    "dès 190 €"
    ],
    [
-    "SAV externalisé",
-    "dès 390 € / mois"
-   ],
-   [
-    "Appel d'offres",
+    "Dossier d'appel d'offres",
     "dès 390 € + 5 % si gagné"
    ],
    [
-    "Facture électronique",
-    "dès 290 €"
+    "SAV externalisé",
+    "dès 190 € / mois"
+   ],
+   [
+    "Site internet",
+    "dès 400 €"
    ]
   ],
   "total": "Prospection",
@@ -52,103 +52,97 @@
      "dès 490 € par mois"
     ],
     [
-     "Réponse aux appels d'offres",
+     "Prospection pour les agences",
+     "/pages/prospection-marque-blanche",
+     "Votre client veut des prospects : on le fait, sous votre nom.",
+     "dès 390 € par mois"
+    ]
+   ]
+  ],
+  [
+   "Être présenté au bon moment",
+   [
+    [
+     "Aux syndics",
+     "/pages/travailler-avec-les-syndics",
+     "20 cabinets qui gèrent des immeubles près de chez vous.",
+     "dès 190 € la campagne"
+    ],
+    [
+     "Aux mairies",
+     "/pages/artisans-mairies",
+     "Pour les petits travaux et services, souvent sans appel d'offres.",
+     "dès 190 € la campagne"
+    ],
+    [
+     "Aux commerces repris",
+     "/pages/commerces-repris",
+     "Un nouveau patron revoit ses fournisseurs. On lui parle de vous.",
+     "dès 190 € la campagne"
+    ],
+    [
+     "Aux entreprises qui recrutent",
+     "#devis",
+     "Elles cherchent un salarié pour ce que vous savez faire.",
+     "dès 190 € la campagne"
+    ],
+    [
+     "Aux gagnants de marchés publics",
+     "#devis",
+     "Ils ont parfois besoin d'un sous-traitant.",
+     "dès 90 € + 5 % si signé"
+    ]
+   ]
+  ],
+  [
+   "Préparer un dossier",
+   [
+    [
+     "Appel d'offres",
      "/pages/reponse-appels-offres",
      "Le tri, le dossier et le mémoire technique.",
      "dès 390 € + 5 % si gagné"
     ],
     [
-     "Marque blanche pour agences",
-     "/pages/prospection-marque-blanche",
-     "Vous vendez la prospection à vos clients, on la fait.",
-     "dès 390 € par mois"
+     "Dossier RGE",
+     "/pages/dossier-rge",
+     "Les pièces, la relecture et le dépôt avec vous.",
+     "dès 290 €"
     ],
     [
-     "Salon professionnel",
-     "#devis",
-     "Des rendez-vous calés avant le salon, des relances juste après.",
-     "au devis"
-    ],
-    [
-     "Vente sur Ankorstore et Faire",
-     "#devis",
-     "Votre catalogue mis en ligne et suivi sur ces places de marché pour boutiques.",
-     "au devis"
+     "Facture électronique",
+     "/pages/facture-electronique-tpe",
+     "Votre outil choisi, réglé et essayé avec vous.",
+     "dès 290 €"
     ]
    ]
   ],
   [
-   "Gérer le quotidien",
+   "Répondre à vos clients",
    [
-    [
-     "Gestion des revendeurs",
-     "/pages/gestion-revendeurs",
-     "Commandes, réassort, soucis : vos boutiques sont suivies.",
-     "dès 690 € par mois"
-    ],
     [
      "SAV externalisé",
      "/pages/sav-externalise",
      "On répond à vos clients avec vos règles et votre ton.",
+     "dès 190 € par mois"
+    ],
+    [
+     "Gestion des revendeurs",
+     "/pages/gestion-revendeurs",
+     "Commandes, réassort, soucis : vos boutiques sont suivies.",
      "dès 390 € par mois"
     ],
-    [
-     "Dossier d'aide ou de subvention",
-     "#devis",
-     "On cherche les aides possibles et on prépare le dossier.",
-     "au devis"
-    ],
-    [
-     "Fichier clients remis au propre",
-     "#devis",
-     "Doublons, adresses, historique : une liste enfin utilisable.",
-     "au devis"
-    ]
-   ]
-  ],
-  [
-   "Ne plus perdre de demandes",
-   [
     [
      "Relance de devis",
      "/pages/logiciel-relance-devis",
      "Vos devis sans réponse, relancés avec vos mots.",
-     "dès 590 €, puis 89 € par mois"
+     "dès 190 €, puis 29 € par mois"
     ],
-    [
-     "Standard téléphonique IA",
-     "/pages/standard-telephonique-ia",
-     "Il répond quand vous êtes occupé et vous envoie le résumé.",
-     "dès 99 € par mois"
-    ],
-    [
-     "Réponse aux demandes",
-     "/pages/standard-telephonique-ia",
-     "Une première réponse rapide à vos formulaires et à vos mails.",
-     "dès 99 € par mois"
-    ]
-   ]
-  ],
-  [
-   "Faire revenir vos clients",
-   [
     [
      "Avis Google",
      "/pages/avis-google-et-relance-clients",
-     "Chaque client reçoit une demande d'avis, chaque avis une réponse.",
-     "dès 59 € par mois"
-    ],
-    [
-     "Relance d'anciens clients",
-     "/pages/avis-google-et-relance-clients",
-     "Un message utile à ceux qui ont déjà acheté chez vous.",
-     "dès 390 € la campagne"
-    ],
-    [
-     "Mails à vos clients",
-     "#devis",
-     "Un message utile par mois, écrit et envoyé en votre nom.",
-     "au devis"
+     "Une demande à chaque client, une réponse à chaque avis.",
+     "dès 79 € par mois"
     ]
    ]
   ],
@@ -182,54 +176,13 @@
    ]
   ],
   [
-   "Se faire voir",
+   "Site, outils et IA",
    [
     [
      "Site internet",
      "/pages/site-internet",
      "Un site clair, lisible sur téléphone.",
      "dès 400 €"
-    ],
-    [
-     "Être cité par ChatGPT et les IA",
-     "#devis",
-     "Un site et des informations que les assistants peuvent lire.",
-     "au devis"
-    ],
-    [
-     "Vidéo courte",
-     "#devis",
-     "Vidéos pour LinkedIn, votre site ou vos fiches produits.",
-     "au devis"
-    ],
-    [
-     "Publicité en ligne",
-     "#devis",
-     "Mise en place et suivi de vos campagnes. Le budget est payé directement à la plateforme.",
-     "au devis"
-    ],
-    [
-     "Fiche Google",
-     "#devis",
-     "Horaires, photos, services : à jour toute l'année.",
-     "au devis"
-    ],
-    [
-     "Publications LinkedIn",
-     "#devis",
-     "On vous interroge 20 minutes, on écrit vos publications du mois.",
-     "au devis"
-    ]
-   ]
-  ],
-  [
-   "Gagner du temps",
-   [
-    [
-     "Facture électronique",
-     "/pages/facture-electronique-tpe",
-     "Votre outil choisi, réglé et essayé avec vous.",
-     "dès 290 €"
     ],
     [
      "Outil sur mesure",
@@ -247,6 +200,41 @@
      "Automatisation",
      "/pages/automatisation-ia-entreprise",
      "Ce qui se répète, on l'automatise.",
+     "au devis"
+    ]
+   ]
+  ],
+  [
+   "Sur demande",
+   [
+    [
+     "Vidéo, publicité et LinkedIn",
+     "#devis",
+     "Le budget publicitaire est payé directement à la plateforme.",
+     "au devis"
+    ],
+    [
+     "Salons, Ankorstore et Faire",
+     "#devis",
+     "Des rendez-vous avant le salon, votre catalogue en ligne pour les boutiques.",
+     "au devis"
+    ],
+    [
+     "Fichier clients et mails",
+     "#devis",
+     "Une liste propre et un message utile chaque mois.",
+     "au devis"
+    ],
+    [
+     "Dossier d'aide",
+     "#devis",
+     "On cherche les aides possibles et on prépare le dossier.",
+     "au devis"
+    ],
+    [
+     "Google et ChatGPT",
+     "#devis",
+     "Votre fiche Google à jour et un site que les IA savent lire.",
      "au devis"
     ]
    ]

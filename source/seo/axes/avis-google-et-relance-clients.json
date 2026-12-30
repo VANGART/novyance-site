@@ -3,8 +3,8 @@
  "axe": "services",
  "zone_ld": "FR",
  "lien": "Avis Google et relance clients",
- "title": "Gestion des avis Google, dès 59 € par mois · Novyance",
- "description": "Une demande d'avis à chaque client, une réponse prête pour chaque avis Google, bon ou mauvais. Vous validez, c'est publié. Dès 59 € par mois.",
+ "title": "Gestion des avis Google, dès 79 € par mois · Novyance",
+ "description": "Une demande d'avis à chaque client, une réponse prête pour chaque avis Google, bon ou mauvais. Vous validez, c'est publié. Dès 79 € par mois.",
  "kick": "Avis Google et relance clients",
  "h1": "Vos clients sont contents, et personne ne le sait",
  "lead": "Un client satisfait laisse rarement un avis si on ne le lui demande pas. On le demande pour vous, au bon moment, et on prépare une réponse à chaque avis. Vous validez.",
@@ -31,7 +31,7 @@
    ]
   ],
   "total": "Au mois",
-  "prix": "dès 59 €",
+  "prix": "dès 79 €",
   "suite": "par mois",
   "note": "Relance d'anciens clients : dès 390 € la campagne, sur votre fichier. TVA non applicable, article 293 B du CGI."
  },
@@ -108,7 +108,7 @@
   ]
  ],
  "service": "Gestion des avis Google et relance de clients existants",
- "offre": "59",
+ "offre": "79",
  "essai": {
   "titre": "Trois réponses prêtes à publier",
   "champ": "Entreprise",

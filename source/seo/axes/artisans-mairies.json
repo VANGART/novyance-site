@@ -1,0 +1,227 @@
+{
+ "url": "/pages/artisans-mairies",
+ "axe": "services",
+ "zone_ld": "FR",
+ "attente": true,
+ "lien": "Se faire connaître des mairies",
+ "title": "Travailler avec les mairies, sans appel d'offres · Novyance",
+ "description": "Pour les petits travaux et services, une mairie peut choisir une entreprise directement. On vous présente aux mairies autour de vous. Dès 190 € la campagne.",
+ "kick": "Travailler avec les mairies",
+ "h1": "La mairie d'à côté ne vous connaît pas encore",
+ "lead": "Pour beaucoup de petits travaux et de services, elle peut demander un devis directement, sans annonce. Encore faut-il qu'elle ait votre nom. On vous présente, on relance et on vous transmet les réponses.",
+ "pour": "Pour <b>les artisans du bâtiment</b>, <b>le nettoyage</b>, <b>les espaces verts</b> et <b>les traiteurs</b>.",
+ "essai": {
+  "titre": "Trois mairies près de chez vous",
+  "champ": "Métier",
+  "place": "Métier et commune",
+  "bouton": "Recevoir mes trois mairies",
+  "promesse": "Sous 24 h ouvrées, par mail : trois mairies à contacter, et pourquoi elles."
+ },
+ "carte": {
+  "titre": "Le prix",
+  "sous": "20 mairies, écoles ou bailleurs",
+  "lignes": [
+   [
+    "Liste choisie autour de vous",
+    "comprise"
+   ],
+   [
+    "Votre présentation d'une page",
+    "comprise"
+   ],
+   [
+    "Un mail et une relance",
+    "compris"
+   ],
+   [
+    "Toutes les réponses transmises",
+    "compris"
+   ]
+  ],
+  "total": "La campagne",
+  "prix": "dès 190 €",
+  "suite": "une fois, sans abonnement",
+  "note": "Les appels se prévoient au devis. TVA non applicable, article 293 B du CGI."
+ },
+ "montre": {
+  "h2": "Ce que la mairie reçoit",
+  "lead": "Court, local et facile à classer.",
+  "fictif": "Exemple fictif : noms et situations inventés.",
+  "onglets": [
+   [
+    "Premier mail",
+    [
+     "Objet",
+     [
+      "Un peintre à 9 km de votre école"
+     ]
+    ],
+    [
+     "Le mail",
+     [
+      "Bonjour Madame Roche,",
+      "Je peins des salles de classe et des logements communaux, avec une équipe de quatre personnes.",
+      "Ma fiche est jointe : assurance, références, délais.",
+      "Qui s'occupe des petits travaux chez vous ?"
+     ]
+    ]
+   ],
+   [
+    "La fiche",
+    [
+     "Une page",
+     [
+      "Métier et zone",
+      "Trois chantiers avec photos",
+      "Assurance et attestations à jour"
+     ]
+    ],
+    [
+     "Le plus utile",
+     [
+      "Un délai réaliste pour un devis",
+      "Un seul numéro",
+      "Ce que l'entreprise ne fait pas"
+     ]
+    ]
+   ],
+   [
+    "La relance",
+    [
+     "Six semaines après",
+     [
+      "Avant les vacances scolaires, quand les travaux se préparent."
+     ]
+    ],
+    [
+     "Le message",
+     [
+      "Bonjour Madame Roche,",
+      "Avez-vous des salles à reprendre cet été ?",
+      "Je peux passer les voir en mai et vous envoyer un devis dans la semaine."
+     ]
+    ]
+   ]
+  ]
+ },
+ "repere": {
+  "h2": "Trois façons d'y arriver",
+  "tetes": [
+   "Attendre",
+   "Les appels d'offres",
+   "Se présenter"
+  ],
+  "lignes": [
+   [
+    "Qui vous trouve",
+    "Le bouche-à-oreille",
+    "Personne : vous répondez à l'annonce",
+    "La mairie a votre fiche"
+   ],
+   [
+    "Le dossier",
+    "Aucun",
+    "Souvent long",
+    "Un devis, le plus souvent"
+   ],
+   [
+    "Les concurrents",
+    "Inconnus",
+    "Tous ceux qui ont lu l'annonce",
+    "Ceux que la mairie connaît"
+   ],
+   [
+    "Le bon moment",
+    "Au hasard",
+    "La date limite",
+    "Avant le besoin"
+   ]
+  ]
+ },
+ "bloc": {
+  "h2": "Ce que dit la règle",
+  "intro": [
+   "Sous 60 000 € HT pour un service et 140 000 € HT pour des travaux depuis janvier 2027, une mairie peut acheter sans publier d'annonce.",
+   "Elle reste libre de comparer. Elle doit bien utiliser l'argent public et ne pas toujours choisir la même entreprise."
+  ],
+  "points": [
+   [
+    "Pas de passe-droit",
+    "On vous présente. La mairie décide."
+   ],
+   [
+    "Pas de commission",
+    "Un prix fixe, que vous signiez ou non."
+   ],
+   [
+    "Des papiers prêts",
+    "Assurance et attestations à jour avant le premier mail."
+   ],
+   [
+    "Vos factures",
+    "Les factures passent par Chorus Pro. On peut vous aider à le régler."
+   ]
+  ]
+ },
+ "etapes": [
+  [
+   "Votre zone",
+   "On fixe la distance et les chantiers que vous voulez."
+  ],
+  [
+   "Votre fiche",
+   "Une page, avec vos vraies références."
+  ],
+  [
+   "Les contacts",
+   "On écrit et on relance, commune par commune."
+  ],
+  [
+   "Les devis",
+   "Vous recevez les réponses et vous chiffrez."
+  ]
+ ],
+ "oui": [
+  "La liste et les bons contacts",
+  "La présentation d'une page",
+  "Le mail et la relance",
+  "Les réponses transmises"
+ ],
+ "non": [
+  "Les visites et les devis",
+  "Les travaux",
+  "Les assurances et attestations"
+ ],
+ "faq": [
+  [
+   "Vous garantissez des commandes ?",
+   "Non. On garantit le travail fait : les contacts pris, la relance et un bilan à la fin."
+  ],
+  [
+   "Est-ce légal ?",
+   "Oui. Se présenter à une mairie est permis. Le choix lui appartient, et elle suit les règles de l'achat public."
+  ],
+  [
+   "Combien de temps avant une première demande ?",
+   "Ça dépend des budgets et de la saison. Comptez plusieurs mois, pas plusieurs jours."
+  ],
+  [
+   "Et si le montant dépasse le seuil ?",
+   "Il y a une annonce. On peut monter le dossier avec vous, c'est un autre service."
+  ],
+  [
+   "Et si je veux continuer ?",
+   "On relance une campagne quand vous voulez. Pour une recherche de clients toute l'année, il y a la prospection au mois, dès 490 €."
+  ]
+ ],
+ "service": "Prospection commerciale auprès des mairies et acheteurs publics",
+ "offre": "190",
+ "proches": [
+  "/pages/reponse-appels-offres",
+  "/pages/prospection-automatisee",
+  "/pages/commercial-externalise",
+  "/pages/trouver-clients-entreprise-nettoyage",
+  "/pages/facture-electronique-tpe",
+  "/pages/nos-services"
+ ]
+}

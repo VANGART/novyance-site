@@ -1,0 +1,216 @@
+{
+ "url": "/pages/dossier-rge",
+ "axe": "services",
+ "zone_ld": "FR",
+ "lien": "Dossier RGE des artisans",
+ "title": "Dossier RGE : révision et renouvellement, dès 290 € · Novyance",
+ "description": "Votre qualification RGE arrive à quatre ans ? On rassemble les pièces, on relit tout et on dépose le dossier avec vous. Dès 290 € la qualification.",
+ "kick": "Dossier RGE",
+ "h1": "Votre RGE se prépare avant la date de fin",
+ "lead": "Attestations, références de chantiers, assurance, référent : au bout de quatre ans, l'organisme réexamine le dossier. On rassemble les pièces et on dépose avec vous, pendant que vous êtes en chantier.",
+ "pour": "Pour <b>les chauffagistes</b>, <b>les électriciens</b>, <b>les installateurs solaires</b> et <b>les menuisiers</b>.",
+ "essai": {
+  "titre": "Votre date d'envoi",
+  "champ": "Entreprise",
+  "place": "Nom de l'entreprise",
+  "bouton": "Recevoir ma date",
+  "promesse": "Sous 24 h ouvrées, par mail : la date de fin affichée dans la liste publique, et quand s'y mettre."
+ },
+ "carte": {
+  "titre": "Le prix",
+  "sous": "Une qualification",
+  "lignes": [
+   [
+    "Liste des pièces à fournir",
+    "comprise"
+   ],
+   [
+    "Relances assureur et comptable",
+    "comprises"
+   ],
+   [
+    "Relecture complète",
+    "comprise"
+   ],
+   [
+    "Dépôt et réponses à l'organisme",
+    "compris"
+   ]
+  ],
+  "total": "Le dossier",
+  "prix": "dès 290 €",
+  "suite": "une fois",
+  "note": "Frais de l'organisme et de l'audit en plus, payés par vous. TVA non applicable, article 293 B du CGI."
+ },
+ "montre": {
+  "h2": "Trois pièces qui coincent",
+  "lead": "Ce qu'on relève en relisant un dossier.",
+  "fictif": "Exemple fictif : noms et situations inventés.",
+  "onglets": [
+   [
+    "Assurance",
+    [
+     "Ce qu'on voit",
+     [
+      "L'attestation décennale parle de plomberie, pas de pompe à chaleur"
+     ]
+    ],
+    [
+     "Ce qu'on fait",
+     [
+      "On écrit à l'assureur le mot exact à faire figurer.",
+      "On vérifie la nouvelle attestation avant le dépôt."
+     ]
+    ]
+   ],
+   [
+    "Chantiers",
+    [
+     "Ce qu'on voit",
+     [
+      "Une facture sans la marque ni le modèle posé"
+     ]
+    ],
+    [
+     "Ce qu'on fait",
+     [
+      "On choisit un autre chantier, mieux documenté.",
+      "On vous dit quelles photos et quels papiers retrouver."
+     ]
+    ]
+   ],
+   [
+    "Référent",
+    [
+     "Ce qu'on voit",
+     [
+      "Le salarié formé a quitté l'entreprise en mars"
+     ]
+    ],
+    [
+     "Ce qu'on fait",
+     [
+      "On vous prévient tout de suite : une formation peut être nécessaire.",
+      "On regarde les dates avec vous avant d'aller plus loin."
+     ]
+    ]
+   ]
+  ]
+ },
+ "repere": {
+  "h2": "Seul, ou avec nous",
+  "tetes": [
+   "Suivi annuel",
+   "Première demande",
+   "Fin des quatre ans"
+  ],
+  "lignes": [
+   [
+    "Le travail",
+    "Quelques pièces à jour",
+    "Tout est à créer",
+    "Le dossier est réexaminé"
+   ],
+   [
+    "Seul ?",
+    "Oui, souvent",
+    "Difficile sans méthode",
+    "Possible, mais long"
+   ],
+   [
+    "Quand commencer",
+    "À la demande de l'organisme",
+    "Avant la formation",
+    "Environ six mois avant"
+   ],
+   [
+    "Notre prix",
+    "On vous dit comment faire",
+    "Sur devis",
+    "Dès 290 €"
+   ]
+  ]
+ },
+ "bloc": {
+  "h2": "Ce qu'on ne promet pas",
+  "intro": [
+   "L'organisme décide seul. Un bon dossier évite les allers-retours, il n'achète pas une qualification.",
+   "Novyance est indépendante de Qualit'EnR, Qualibat et Qualifelec."
+  ],
+  "points": [
+   [
+    "Rien d'inventé",
+    "Uniquement vos vrais chantiers et vos vraies attestations."
+   ],
+   [
+    "Vous signez",
+    "On prépare, vous validez chaque pièce."
+   ],
+   [
+    "Vos accès restent à vous",
+    "Le dépôt se fait avec vous, à l'écran."
+   ],
+   [
+    "Une réponse franche",
+    "Si une pièce bloque, vous le savez avant de payer le reste."
+   ]
+  ]
+ },
+ "etapes": [
+  [
+   "Votre date",
+   "On regarde la fin de validité et la qualification."
+  ],
+  [
+   "Les pièces",
+   "On vous envoie une liste courte, on relance les autres."
+  ],
+  [
+   "La relecture",
+   "On compare tout avec les demandes de l'organisme."
+  ],
+  [
+   "Le dépôt",
+   "On envoie avec vous et on suit les questions."
+  ]
+ ],
+ "oui": [
+  "La liste et la collecte des pièces",
+  "Les relances",
+  "La relecture",
+  "Le suivi jusqu'à la décision"
+ ],
+ "non": [
+  "La formation du référent",
+  "L'audit de chantier",
+  "Les frais de l'organisme"
+ ],
+ "faq": [
+  [
+   "La qualification est-elle garantie ?",
+   "Non. L'organisme décide. On garantit un dossier relu et des réponses suivies."
+  ],
+  [
+   "Et pour le suivi annuel ?",
+   "Il se fait souvent seul, avec quelques pièces à jour. On ne vous vendra pas un dossier complet pour ça."
+  ],
+  [
+   "Quand faut-il s'y mettre ?",
+   "Environ six mois avant la date de fin, pour avoir le temps de corriger une pièce."
+  ],
+  [
+   "Ma qualification est déjà expirée ?",
+   "Dites-le-nous. On regarde ce que l'organisme demande dans votre cas avant de vous donner un prix."
+  ]
+ ],
+ "service": "Accompagnement administratif au dossier RGE",
+ "offre": "290",
+ "proches": [
+  "/pages/site-internet-artisan",
+  "/pages/trouver-clients-climatisation",
+  "/pages/logiciel-relance-devis",
+  "/pages/standard-telephonique-ia",
+  "/pages/reponse-appels-offres",
+  "/pages/nos-services"
+ ]
+}
