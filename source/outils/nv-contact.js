@@ -16,6 +16,10 @@
         var m = c.name && c.name.match(/^contact\[(.+)\]$/);
         if (m && c.value) champs[m[1]] = c.value;
       });
+      /* le QG lit « body » : on y met la réponse des formulaires courts (Besoin, Métier, Logiciel, Tâche...) */
+      if (!champs.body) champs.body = Object.keys(champs).filter(function (k) { return !/^(email|Demande|Nom|Telephone|Creneau)$/.test(k); })
+        .map(function (k) { return k === "Besoin" ? champs[k] : k + " : " + champs[k]; }).join(". ");
+      if (!champs.body) delete champs.body;
       var bouton = f.querySelector("button[type=submit],button:not([type])");
       if (bouton) bouton.disabled = true;
       var erreur = f.querySelector("[data-err]");
