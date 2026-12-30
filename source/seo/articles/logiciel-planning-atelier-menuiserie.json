@@ -1,24 +1,25 @@
 {
   "statut": "récupéré du site en ligne le 02/11/2026",
-  "title": "Logiciel de planning pour atelier de menuiserie : comment bien choisir",
+  "title": "Logiciel de planning menuiserie : atelier, chantiers et pose",
   "handle": "logiciel-planning-atelier-menuiserie",
   "author": "Aurélien Ruotte",
   "isPublished": true,
   "publishDate": "2026-09-28T09:00:05+02:00",
-  "summary": "<p>Excel, logiciel du marché ou outil sur mesure : ce qu'un planning d'atelier de menuiserie doit vraiment gérer, les pièges classiques et cinq questions à poser avant de choisir.</p>",
+  "summary": "<p>Atelier, chantiers et pose sur un seul planning : ce qu'un logiciel de menuiserie doit vraiment gérer, les pièges classiques et cinq questions à poser avant de choisir.</p>",
   "body_html_file": "logiciel-planning-atelier-menuiserie.html",
   "metafields": [
     {
       "namespace": "global",
       "key": "title_tag",
       "type": "single_line_text_field",
-      "value": "Logiciel planning menuiserie : choisir pour son atelier"
+      "value": "Logiciel planning menuiserie : atelier, chantier et pose"
     },
     {
       "namespace": "global",
       "key": "description_tag",
       "type": "single_line_text_field",
-      "value": "Planning d'atelier de menuiserie : Excel, logiciel du marché ou outil sur mesure ? Ce qu'il doit gérer, les pièges et 5 questions à poser avant de choisir."
+      "value": "Logiciel de planning pour menuiserie : atelier par machine, chantiers et pose sur un seul suivi. Excel, logiciel du marché ou sur mesure, et 5 questions."
     }
-  ]
+  ],
+  "maj": "2026-12-30"
 }
