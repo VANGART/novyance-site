@@ -238,15 +238,20 @@ footer a:hover{color:var(--accent-d)}
 @media (max-width:860px){.metier-g,.voisins-g{grid-template-columns:1fr}}
 
 .somm{padding:clamp(64px,9vw,120px) 0}
-.somm-g{columns:2;column-gap:clamp(28px,5vw,64px);margin-top:40px}.somm-g>div{break-inside:avoid;padding-bottom:44px}
-.somm h3{font-size:24px;color:var(--ink2);margin:0 0 6px}
-.somm ul{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink2)}
+.somm-l{margin-top:32px;border-top:2px solid var(--ink2)}.somm details{border-bottom:1px solid var(--line)}
+.somm summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;cursor:pointer;list-style:none;font:700 23px/1.2 var(--f-display);color:var(--ink2)}.somm summary::-webkit-details-marker{display:none}
+.somm summary:after{content:"+";font-weight:500;font-size:30px;line-height:1;color:var(--accent-d)}.somm details[open] summary:after{content:"\2212"}.somm summary:hover{color:var(--accent-d)}
+.somm ul{list-style:none;margin:0;padding:0 0 20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,64px)}
+.cas{padding:clamp(56px,8vw,104px) 0 0}.cas ul{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,64px);border-top:2px solid var(--ink2)}
+.cas li{display:flex;flex-direction:column;padding:26px 0;border-bottom:1px solid var(--line)}.cas h3{font-size:clamp(22px,2.4vw,27px);color:var(--ink2)}.cas li p{margin:8px 0 0;color:var(--muted)}
+.cas li .cas-p{font-weight:600;color:var(--accent-d)}.cas li .cas-a{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;margin-top:auto;padding-top:18px}.cas-a a:not(.btn){color:var(--ink2);padding:10px 0}
+.exf textarea{min-height:120px}
 .somm li{padding:16px 0;border-bottom:1px solid var(--line);color:var(--muted)}
 .somm li a{color:var(--ink2);font-size:18px}
 .somm li a:hover{color:var(--accent-d)}
 .somm li span,.somm li em{display:block;margin-top:3px}
 .somm li em{font-style:normal;font-weight:600;color:var(--accent-d)}
-@media (max-width:860px){.somm-g{columns:1}}
+@media (max-width:860px){.somm ul,.cas ul{grid-template-columns:minmax(0,1fr)}}
 .top h1{font-size:clamp(38px,5.2vw,68px)}
 .fil{font-size:14px;color:var(--muted);margin-bottom:26px}
 .fil a{text-decoration:none}

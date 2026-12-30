@@ -40,6 +40,18 @@
       : "Une erreur s'est produite. Vérifiez votre adresse email, ou écrivez à contact@novyance.fr.";
   }
 
+  /* « C'est mon cas » : écrit le problème dans la demande, le visiteur complète */
+  [].forEach.call(document.querySelectorAll("[data-besoin]"), function (a) {
+    a.addEventListener("click", function (e) {
+      var c = document.querySelector("textarea[data-demande],.exf textarea");
+      if (!c) return;
+      e.preventDefault();
+      if (!c.value || c.value === c.getAttribute("data-auto")) { c.value = a.getAttribute("data-besoin"); c.setAttribute("data-auto", c.value); }
+      c.focus({ preventScroll: true });
+      c.form.scrollIntoView({ block: "center", behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth" });
+    });
+  });
+
   /* exemples en onglets */
   [].forEach.call(document.querySelectorAll(".mo"), function (s) {
     var b = [].slice.call(s.querySelectorAll(".mo-b button")), g = [].slice.call(s.querySelectorAll(".mo-g"));
