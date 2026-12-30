@@ -60,31 +60,31 @@
    ]
   ],
   [
-   "Une campagne ciblée, jusqu'à 100 contacts",
+   "Veille et mails chaque mois",
    [
     [
      "Travailler avec les syndics",
      "/pages/travailler-avec-les-syndics",
-     "Les cabinets qui gèrent des immeubles près de chez vous.",
-     "dès 190 € la campagne"
+     "Les cabinets près de chez vous, contactés et relancés.",
+     "dès 190 € par mois"
     ],
     [
      "Travailler avec les mairies",
      "/pages/artisans-mairies",
-     "Pour les petits travaux et services, souvent sans appel d'offres.",
-     "dès 190 € la campagne"
+     "Mairies, écoles, bailleurs : pour les petits travaux et services.",
+     "dès 190 € par mois"
     ],
     [
      "Contacter les commerces repris",
      "/pages/commerces-repris",
-     "Un nouveau patron revoit ses fournisseurs. On lui parle de vous.",
-     "dès 190 € la campagne"
+     "Chaque mois, les nouveaux patrons de votre zone. On leur parle de vous.",
+     "dès 190 € par mois"
     ],
     [
      "Contacter ceux qui recrutent",
      "#devis",
-     "Ils cherchent un salarié pour ce que vous savez faire.",
-     "dès 190 € la campagne"
+     "Chaque mois, ceux qui cherchent un salarié pour ce que vous savez faire.",
+     "dès 190 € par mois"
     ]
    ]
   ],
@@ -289,8 +289,8 @@
  "cas": [
   [
    "Je manque de clients",
-   "On choisit les entreprises qui peuvent acheter chez vous, on leur écrit en votre nom et on les relance.",
-   "Dès 490 € par mois, ou 190 € pour une campagne",
+   "On cherche les entreprises qui peuvent acheter chez vous, on leur écrit et on les relance, chaque mois.",
+   "Dès 190 € par mois pour une seule cible, dès 490 € avec les rendez-vous",
    "/pages/prospection-automatisee",
    "Je manque de clients. Mon métier et ma ville : ",
    "C'est mon cas"

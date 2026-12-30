@@ -684,9 +684,9 @@ LLMS = """# Novyance
 - [Facture électronique](https://novyance.fr/pages/facture-electronique-tpe) : choix de la plateforme, réglages et première facture. Dès 290 €.
 - [Relance de devis](https://novyance.fr/pages/logiciel-relance-devis) : l'outil relance les devis sans réponse et s'arrête dès que le client répond. Dès 190 €, puis dès 29 € par mois.
 - [Dossier RGE](https://novyance.fr/pages/dossier-rge) : pièces, relecture et dépôt avec l'artisan, à la fin des quatre ans. Dès 290 € la qualification.
-- [Travailler avec les syndics](https://novyance.fr/pages/travailler-avec-les-syndics) : présentation à 100 cabinets de syndic au maximum, un mail et une relance. Dès 190 € la campagne.
-- [Travailler avec les mairies](https://novyance.fr/pages/artisans-mairies) : présentation à 100 mairies, écoles ou bailleurs au maximum. Dès 190 € la campagne.
-- [Contacter les commerces repris](https://novyance.fr/pages/commerces-repris) : présentation à 100 commerces au maximum qui changent de patron. Dès 190 € la campagne.
+- [Travailler avec les syndics](https://novyance.fr/pages/travailler-avec-les-syndics) : chaque mois, les cabinets de la zone contactés et relancés. Dès 190 € par mois.
+- [Travailler avec les mairies](https://novyance.fr/pages/artisans-mairies) : chaque mois, mairies, écoles et bailleurs contactés et relancés. Dès 190 € par mois.
+- [Contacter les commerces repris](https://novyance.fr/pages/commerces-repris) : veille chaque mois des commerces qui changent de patron, un mail et une relance. Dès 190 € par mois.
 - [Tous nos services](https://novyance.fr/pages/nos-services) : la liste complète, avec la vidéo et la publicité au devis.
 - [Standard téléphonique IA](https://novyance.fr/pages/standard-telephonique-ia) : à partir de 99 € par mois. Réponse aux mails et formulaires seule : à partir de 99 € par mois.
 - [Avis Google et relance d'anciens clients](https://novyance.fr/pages/avis-google-et-relance-clients) : à partir de 79 € par mois ; relance à partir de 390 € la campagne.
