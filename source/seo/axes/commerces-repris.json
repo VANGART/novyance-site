@@ -19,7 +19,7 @@
  },
  "carte": {
   "titre": "Le prix",
-  "sous": "20 commerces repris",
+  "sous": "Jusqu'à 100 commerces repris",
   "lignes": [
    [
     "Liste triée et vérifiée",
@@ -194,7 +194,7 @@
  ],
  "faq": [
   [
-   "Et s'il n'y a pas 20 reprises près de chez moi ?",
+   "Et s'il y a peu de reprises près de chez moi ?",
    "On vous donne le nombre réel avant de commencer. On élargit la zone, ou on attend les suivantes."
   ],
   [

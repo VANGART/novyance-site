@@ -6,34 +6,34 @@
  "title": "Tous nos services pour TPE et marques · Novyance",
  "description": "Trouver des clients, vendre en ligne, répondre à vos clients, préparer un dossier : tous nos services pour TPE et marques, avec leurs prix.",
  "kick": "Nos services",
- "h1": "Dites ce qui bloque, on vous dit quoi faire",
- "lead": "On cherche vos clients, c'est notre métier. Et on fait aussi ce qui vient avec : les dossiers, les réponses, la boutique en ligne. Chaque service se prend seul.",
+ "h1": "Dites-nous ce qui bloque. On s'en occupe",
+ "lead": "Trouver des clients, vendre en ligne, répondre à vos clients, monter un dossier. Expliquez votre problème avec vos mots : on vous dit ce qu'on ferait, et à quel prix.",
  "pour": "Pour <b>les artisans</b>, <b>les commerces</b>, <b>les marques</b> et <b>les entreprises de services</b>.",
  "carte": {
-  "titre": "Les prix",
-  "sous": "Pour situer",
+  "titre": "Ce que vous recevez",
+  "sous": "Exemple fictif",
   "lignes": [
    [
-    "Présentation à 20 contacts",
-    "dès 190 €"
+    "Votre problème",
+    "mes devis restent sans réponse"
    ],
    [
-    "Dossier d'appel d'offres",
-    "dès 390 € + 5 % si gagné"
+    "Ce qu'on ferait",
+    "trois relances avec vos mots"
    ],
    [
-    "SAV externalisé",
-    "dès 190 € / mois"
+    "Ce qu'il nous faut",
+    "vos devis en attente"
    ],
    [
-    "Site internet",
-    "dès 400 €"
+    "Le délai",
+    "écrit dans la réponse"
    ]
   ],
-  "total": "Prospection",
-  "prix": "dès 490 €",
-  "suite": "par mois, sans commission",
-  "note": "Prix confirmés au devis. TVA non applicable, article 293 B du CGI."
+  "total": "Le prix",
+  "prix": "dès 190 €",
+  "suite": "puis 29 € par mois",
+  "note": "Vous dites oui ou non. TVA non applicable, article 293 B du CGI."
  },
  "sommaire": [
   [
@@ -60,37 +60,31 @@
    ]
   ],
   [
-   "Être présenté au bon moment",
+   "Une campagne ciblée, jusqu'à 100 contacts",
    [
     [
-     "Aux syndics",
+     "Travailler avec les syndics",
      "/pages/travailler-avec-les-syndics",
-     "20 cabinets qui gèrent des immeubles près de chez vous.",
+     "Les cabinets qui gèrent des immeubles près de chez vous.",
      "dès 190 € la campagne"
     ],
     [
-     "Aux mairies",
+     "Travailler avec les mairies",
      "/pages/artisans-mairies",
      "Pour les petits travaux et services, souvent sans appel d'offres.",
      "dès 190 € la campagne"
     ],
     [
-     "Aux commerces repris",
+     "Contacter les commerces repris",
      "/pages/commerces-repris",
      "Un nouveau patron revoit ses fournisseurs. On lui parle de vous.",
      "dès 190 € la campagne"
     ],
     [
-     "Aux entreprises qui recrutent",
+     "Contacter ceux qui recrutent",
      "#devis",
-     "Elles cherchent un salarié pour ce que vous savez faire.",
+     "Ils cherchent un salarié pour ce que vous savez faire.",
      "dès 190 € la campagne"
-    ],
-    [
-     "Aux gagnants de marchés publics",
-     "#devis",
-     "Ils ont parfois besoin d'un sous-traitant.",
-     "dès 90 € + 5 % si signé"
     ]
    ]
   ],
@@ -102,6 +96,12 @@
      "/pages/reponse-appels-offres",
      "Le tri, le dossier et le mémoire technique.",
      "dès 390 € + 5 % si gagné"
+    ],
+    [
+     "Sous-traitant d'un marché public",
+     "#devis",
+     "On vous présente à l'entreprise qui vient de gagner.",
+     "dès 90 € + 5 % si signé"
     ],
     [
      "Dossier RGE",
@@ -158,7 +158,7 @@
     [
      "Création de boutique",
      "/pages/creation-site-e-commerce",
-     "Une boutique prête à vendre, en trois semaines environ.",
+     "Une boutique prête à vendre, en une semaine maximum.",
      "dès 690 €"
     ],
     [
@@ -240,59 +240,23 @@
    ]
   ]
  ],
- "bloc": {
-  "h2": "Par où commencer",
-  "intro": [
-   "Prenez un seul service, celui qui règle votre problème du moment. On ajoute le reste plus tard, si le premier vous sert.",
-   "Si aucun ne vous convient, on vous le dit au téléphone."
-  ],
-  "points": [
-   [
-    "Vous manquez de clients",
-    "La prospection, si vous vendez à des entreprises ou à des boutiques."
-   ],
-   [
-    "Vos devis restent sans réponse",
-    "La relance de devis, avant de chercher de nouveaux clients."
-   ],
-   [
-    "Vos clients ne reviennent pas",
-    "Les avis Google et la relance d'anciens clients."
-   ],
-   [
-    "Vous manquez de temps",
-    "Un outil sur mesure ou une demi-journée de formation."
-   ]
-  ]
- },
  "etapes": [
   [
-   "Un appel de 20 minutes",
-   "Vous dites ce qui coince. On vous conseille un service, ou aucun."
+   "Vous écrivez",
+   "Votre problème, avec vos mots, et votre mail."
   ],
   [
-   "Un devis écrit",
-   "Le prix, ce qui est compris et ce qui ne l'est pas."
+   "On vous répond",
+   "Ce qu'on ferait, le prix et le délai. Sous 24 h ouvrées."
   ],
   [
-   "La mise en route",
-   "On prépare, vous validez avant le lancement."
+   "Vous décidez",
+   "Un devis écrit. On commence seulement si vous dites oui."
   ],
   [
-   "Un bilan chaque mois",
-   "Pour les services au mois : ce qui a été fait et ce que ça donne."
+   "On s'en occupe",
+   "Vous relisez avant le lancement, puis on vous tient au courant."
   ]
- ],
- "oui": [
-  "La mise en place",
-  "Les réglages et les corrections",
-  "Le suivi des services au mois",
-  "Une réponse sous 24 h ouvrées"
- ],
- "non": [
-  "Le budget publicitaire",
-  "Vos photos et vos informations",
-  "Les abonnements à vos propres logiciels"
  ],
  "faq": [
   [
@@ -315,10 +279,77 @@
  "service": "Services commerciaux et numériques pour petites entreprises",
  "offre": null,
  "essai": {
-  "titre": "Par où commencer ?",
+  "titre": "Quel est votre problème ?",
+  "long": 1,
   "champ": "Besoin",
-  "place": "Ce qui vous manque",
-  "bouton": "Recevoir une réponse",
-  "promesse": "Sous 24 h ouvrées, par mail : le service utile, son prix, ou un non si on ne peut pas aider."
- }
+  "place": "Exemple : je suis peintre à Bron et je manque de chantiers pour mars.",
+  "bouton": "Envoyer ma demande",
+  "promesse": "Aurélien vous répond par mail sous 24 h ouvrées. Si ce n'est pas pour nous, il vous le dit."
+ },
+ "cas": [
+  [
+   "Je manque de clients",
+   "On choisit les entreprises qui peuvent acheter chez vous, on leur écrit en votre nom et on les relance.",
+   "Dès 490 € par mois, ou 190 € pour une campagne",
+   "/pages/prospection-automatisee",
+   "Je manque de clients. Mon métier et ma ville : ",
+   "C'est mon cas"
+  ],
+  [
+   "Je veux vendre en ligne",
+   "Votre boutique est prête en une semaine maximum, une fois vos produits et vos photos réunis. Ensuite, on peut s'en occuper.",
+   "Dès 690 €",
+   "/pages/creation-site-e-commerce",
+   "Je veux vendre en ligne. Mes produits : ",
+   "C'est mon cas"
+  ],
+  [
+   "Mon site ne m'apporte rien",
+   "On refait un site clair, lisible sur téléphone, avec un moyen simple de vous joindre.",
+   "Dès 400 €",
+   "/pages/site-internet",
+   "Je veux refaire mon site. Son adresse : ",
+   "C'est mon cas"
+  ],
+  [
+   "Mes devis restent sans réponse",
+   "Ils sont relancés avec vos mots, puis tout s'arrête dès que le client répond.",
+   "Dès 190 €, puis 29 € par mois",
+   "/pages/logiciel-relance-devis",
+   "Mes devis restent sans réponse. Nombre de devis par mois : ",
+   "C'est mon cas"
+  ],
+  [
+   "Je passe mon temps à répondre",
+   "On répond à vos clients ou à vos boutiques, avec vos règles et votre ton.",
+   "Dès 190 € par mois",
+   "/pages/sav-externalise",
+   "Je passe trop de temps à répondre à mes clients. Nombre de demandes par semaine : ",
+   "C'est mon cas"
+  ],
+  [
+   "J'ai un dossier à rendre",
+   "Appel d'offres, RGE, facture électronique : on réunit les pièces, on rédige et on relit avec vous.",
+   "Dès 290 €",
+   "/pages/reponse-appels-offres",
+   "J'ai un dossier à rendre. Lequel, et pour quelle date : ",
+   "C'est mon cas"
+  ],
+  [
+   "Je refais toujours les mêmes tâches",
+   "On construit un outil pour votre métier, ou on vous apprend à utiliser l'IA.",
+   "Dès 590 €",
+   "/pages/outils-metier",
+   "Je perds du temps sur une tâche qui revient : ",
+   "C'est mon cas"
+  ],
+  [
+   "C'est autre chose",
+   "Écrivez-le quand même. Si on sait le faire, vous recevez un prix. Sinon, on vous le dit.",
+   "Prix écrit avant de commencer",
+   "",
+   "Mon problème : ",
+   "Expliquer mon problème"
+  ]
+ ]
 }
