@@ -3,7 +3,7 @@
  "axe": "prospection",
  "lien": "Clients pour société de vidéo",
  "title": "Production vidéo : trouver des clients · Novyance",
- "description": "Vidéaste ou société de production : on cherche les marques et agences qui ont un film à faire, on leur montre votre travail. Dès 490 € par mois.",
+ "description": "Vidéaste ou société de production : on cherche les marques et agences qui ont un film à faire, on leur montre votre travail. Dès 390 € par mois.",
  "kick": "Trouver des clients en vidéo",
  "h1": "Vos films sont bons. Encore faut-il que les marques les voient",
  "lead": "Entre deux tournages, personne ne prospecte. On cherche pour vous les marques et les agences qui ont un lancement, un salon ou un anniversaire à filmer, et on leur montre le bon extrait de votre travail.",
@@ -30,9 +30,9 @@
    ]
   ],
   "total": "Au mois",
-  "prix": "dès 490 €",
+  "prix": "dès 390 €",
   "suite": "par mois, sans commission",
-  "note": "Ou à la commission : mise en route dès 490 €, puis 15 % HT des ventes signées avec les entreprises contactées, pendant 12 mois. TVA non applicable, article 293 B du CGI."
+  "note": "Ou à la commission : 490 € au lancement, puis 15 % HT des ventes signées avec les entreprises contactées, pendant 12 mois. TVA non applicable, article 293 B du CGI."
  },
  "bloc": {
   "h2": "Un film se vend avec une idée, pas avec un tarif",
@@ -104,7 +104,7 @@
   ],
   [
    "Au mois ou à la commission ?",
-   "Au mois, à partir de 490 €, vous gardez toutes vos ventes et la mise en route est comprise. À la commission, vous payez une mise en route à partir de 490 €, puis 15 % HT des ventes signées avec les entreprises contactées, pendant 12 mois. À partir d'environ 3 300 € HT de ventes par mois, le mensuel revient moins cher."
+   "Au mois, à partir de 390 €, vous gardez toutes vos ventes et la mise en route est comprise. À la commission, vous payez 490 € au lancement, puis 15 % HT des ventes signées avec les entreprises contactées, pendant 12 mois. À partir d'environ 2 600 € HT de ventes par mois, le mensuel revient moins cher."
   ],
   [
    "Vous travaillez pour mon concurrent ?",
@@ -116,7 +116,7 @@
   ]
  ],
  "service": "Prospection commerciale pour sociétés de production vidéo",
- "offre": "490",
+ "offre": "390",
  "zone_ld": "FR",
  "essai": {
   "mode": "exemple",

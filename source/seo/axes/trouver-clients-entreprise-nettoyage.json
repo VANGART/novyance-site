@@ -3,7 +3,7 @@
  "axe": "prospection",
  "lien": "Clients pour entreprise de nettoyage",
  "title": "Entreprise de nettoyage : trouver des contrats · Novyance",
- "description": "Entreprise de nettoyage : on cherche les bureaux, commerces et syndics de votre zone, on leur écrit, vous faites la visite et le devis. Dès 490 € par mois.",
+ "description": "Entreprise de nettoyage : on cherche les bureaux, commerces et syndics de votre zone, on leur écrit, vous faites la visite et le devis. Dès 390 € par mois.",
  "kick": "Trouver des contrats de nettoyage",
  "h1": "Des bureaux à nettoyer chaque semaine, pas un chantier de temps en temps",
  "lead": "Un contrat régulier vaut mieux que dix remises en état. On contacte pour vous les entreprises de votre zone, on répond à celles qui veulent changer ou comparer, et vous allez faire la visite.",
@@ -30,9 +30,9 @@
    ]
   ],
   "total": "Au mois",
-  "prix": "dès 490 €",
+  "prix": "dès 390 €",
   "suite": "par mois, sans commission",
-  "note": "Ou à la commission : mise en route dès 490 €, puis 15 % HT des ventes signées avec les entreprises contactées, pendant 12 mois. TVA non applicable, article 293 B du CGI."
+  "note": "Ou à la commission : 490 € au lancement, puis 15 % HT des ventes signées avec les entreprises contactées, pendant 12 mois. TVA non applicable, article 293 B du CGI."
  },
  "bloc": {
   "h2": "Pourquoi une entreprise change de prestataire",
@@ -104,7 +104,7 @@
   ],
   [
    "Au mois ou à la commission ?",
-   "Au mois, à partir de 490 €, vous gardez toutes vos ventes et la mise en route est comprise. À la commission, vous payez une mise en route à partir de 490 €, puis 15 % HT des ventes signées avec les entreprises contactées, pendant 12 mois. À partir d'environ 3 300 € HT de ventes par mois, le mensuel revient moins cher."
+   "Au mois, à partir de 390 €, vous gardez toutes vos ventes et la mise en route est comprise. À la commission, vous payez 490 € au lancement, puis 15 % HT des ventes signées avec les entreprises contactées, pendant 12 mois. À partir d'environ 2 600 € HT de ventes par mois, le mensuel revient moins cher."
   ],
   [
    "Vous travaillez pour mon concurrent ?",
@@ -116,7 +116,7 @@
   ]
  ],
  "service": "Prospection commerciale pour entreprises de nettoyage",
- "offre": "490",
+ "offre": "390",
  "zone_ld": "FR",
  "essai": {
   "mode": "exemple",
