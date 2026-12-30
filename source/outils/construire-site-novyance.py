@@ -245,6 +245,7 @@ def articles(tout):
             continue
         champs = {m["key"]: m["value"] for m in meta.get("metafields", [])}
         liste.append({"handle": meta["handle"], "titre": meta["title"], "date": d, "resume": meta.get("summary", ""),
+                      "maj": datetime.datetime.fromisoformat(meta["maj"] + "T09:00:00").replace(tzinfo=PARIS) if meta.get("maj") else d,
                       "titre_seo": champs.get("title_tag", meta["title"]), "desc": champs.get("description_tag", ""),
                       "corps": corps.read_text(encoding="utf-8")})
     return sorted(liste, key=lambda a: a["date"], reverse=True)
@@ -291,8 +292,8 @@ def page_article(a, tous):
     for k, v in rempl.items():
         t = t.replace(k, v)
     t = re.sub(r"\{\{\s*article\.published_at \| date: '%Y-%m-%dT%H:%M:%S%z' \| json\s*\}\}", ld(iso), t)
-    t = re.sub(r"\{\{\s*article\.updated_at \| date: '%Y-%m-%dT%H:%M:%S%z' \| json\s*\}\}", ld(iso), t)
-    t = re.sub(r"\{\{\s*article\.published_at \| date: '%d/%m/%Y'\s*\}\}", date_fr(a["date"]), t)
+    t = re.sub(r"\{\{\s*article\.updated_at \| date: '%Y-%m-%dT%H:%M:%S%z' \| json\s*\}\}", ld(max(a["maj"], a["date"]).isoformat()), t)
+    t = re.sub(r"\{\{\s*article\.published_at \| date: '%d/%m/%Y'\s*\}\}", date_fr(a["date"]) + (" · mis à jour le " + date_fr(a["maj"]) if a["maj"].date() > a["date"].date() else ""), t)
     minutes = max(1, len(texte(a["corps"]).split()) // 220)
     t = re.sub(r"\{\{\s*article\.content \| strip_html.*?\}\}", str(minutes), t)
     t = re.sub(r"\{% if article\.excerpt != blank %\}(.*?)\{% endif %\}", lambda m: m.group(1).replace("{{ article.excerpt | strip_html }}", html.escape(texte(a["resume"]))), t, flags=re.S)
@@ -303,6 +304,10 @@ def page_article(a, tous):
     if faq:
         bloc = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in faq]}
         t = t.replace("</head>", '<script type="application/ld+json">%s</script>\n</head>' % json.dumps(bloc, ensure_ascii=False), 1)
+    # Google coupe vers 60 caractères : le nom de la marque ne s'ajoute que s'il tient
+    if len(ttl) > 49:
+        t = t.replace("<title>%s · Novyance</title>" % html.escape(ttl), "<title>%s</title>" % html.escape(ttl))
+    t = t.replace("Il cherche des clients pour les petites entreprises, gère des boutiques en ligne", '<a href="/pages/prospection-automatisee">Il cherche des clients pour les petites entreprises</a>, <a href="/pages/gestion-e-commerce">gère des boutiques en ligne</a>')
     return liquid(t, url)
 
 
@@ -802,7 +807,7 @@ def main():
     for a in liste:
         ecrire(sortie, "/blogs/blog/" + a["handle"], page_article(a, liste))
         urls.append("/blogs/blog/" + a["handle"])
-    (sortie / "sitemap.xml").write_text(plan_du_site(urls, json.loads(lire("seo/dates.json")) | {"/blogs/blog/" + a["handle"]: a["date"].date().isoformat() for a in liste}), encoding="utf-8")
+    (sortie / "sitemap.xml").write_text(plan_du_site(urls, json.loads(lire("seo/dates.json")) | {"/blogs/blog/" + a["handle"]: max(a["maj"], a["date"]).date().isoformat() for a in liste}), encoding="utf-8")
     (sortie / "robots.txt").write_text("User-agent: *\nAllow: /\nDisallow: /pages/exemple\nDisallow: /pages/recommande\nDisallow: /source/\nSitemap: %s/sitemap.xml\n" % SITE, encoding="utf-8")
     (sortie / "404.html").write_text('<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><link rel="icon" href="/assets/nv-favicon-48.png"><title>Page introuvable · Novyance</title>'
                                      '<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">'

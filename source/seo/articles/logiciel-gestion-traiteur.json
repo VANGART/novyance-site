@@ -1,7 +1,7 @@
 {
   "statut": "créé dans Shopify le 05/10, programmé jeudi 08/10 9 h (gid://shopify/Article/623023325526)",
   "blogId": "gid://shopify/Blog/129686995286",
-  "title": "Logiciel de gestion traiteur : choisir selon vos modifications de dernière minute",
+  "title": "Logiciel traiteur : devis, couverts et quantités sans tout refaire",
   "handle": "logiciel-gestion-traiteur",
   "author": "Aurélien Ruotte",
   "templateSuffix": "nv",
@@ -13,14 +13,15 @@
       "namespace": "global",
       "key": "title_tag",
       "type": "single_line_text_field",
-      "value": "Logiciel de gestion traiteur : devis, quantités, acomptes"
+      "value": "Logiciel traiteur : devis, gestion, prix, comment choisir"
     },
     {
       "namespace": "global",
       "key": "description_tag",
       "type": "single_line_text_field",
-      "value": "Quel logiciel de gestion pour un traiteur de 2 à 10 personnes ? Fiche événement, quantités qui suivent le nombre de couverts, achats, acomptes. Les critères pour choisir."
+      "value": "Logiciel traiteur : ce qu'il doit gérer, du devis aux quantités, les prix affichés en décembre 2026, le gratuit, l'ERP ou le sur mesure. Comment choisir."
     }
   ],
-  "publishDate": "2026-10-08T09:00:00+02:00"
+  "publishDate": "2026-10-08T09:00:00+02:00",
+  "maj": "2026-12-30"
 }
