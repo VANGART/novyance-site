@@ -692,7 +692,7 @@ LLMS = """# Novyance
 - [Standard téléphonique IA](https://novyance.fr/pages/standard-telephonique-ia) : à partir de 99 € par mois. Réponse aux mails et formulaires seule : à partir de 99 € par mois.
 - [Avis Google et relance d'anciens clients](https://novyance.fr/pages/avis-google-et-relance-clients) : à partir de 79 € par mois ; relance à partir de 390 € la campagne.
 - [Formation IA à Lyon](https://novyance.fr/pages/formation-ia-entreprise-lyon) : à partir de 690 € la demi-journée pour le groupe.
-- [Prospection en marque blanche, pour les agences](https://novyance.fr/pages/prospection-marque-blanche) : la prospection faite sous le nom de l'agence. À partir de 290 € par mois et par client suivi.
+- [Prospection en marque blanche, pour les agences](https://novyance.fr/pages/prospection-marque-blanche) : la prospection faite sous le nom de l'agence. À partir de 390 € par mois et par client suivi.
 - [Fiches produits Shopify](https://novyance.fr/pages/fiches-produits-shopify) : à partir de 9 € la fiche, par lot de 50.
 
 ## Pages utiles

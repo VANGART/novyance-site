@@ -69,7 +69,7 @@
         i.parentNode.querySelector("output").textContent = i.name === "m" || i.name === "p" ? e(+i.value) : i.value;
       });
       if (c.getAttribute("data-calc") === "devis") { r.dort = e(Math.round(v.n * v.m * v.s / 10 * 12)); r.un = e(v.m * 12) + " par an"; }
-      else { r.ca = e(v.n * v.p) + " par mois"; r.cout = "dès " + e(v.n * 290); r.reste = e(v.n * (v.p - 290)) + " par mois"; }
+      else { r.ca = e(v.n * v.p) + " par mois"; r.cout = "dès " + e(v.n * 390); r.reste = e(v.n * (v.p - 390)) + " par mois"; }
       for (var k in r) c.querySelector('[data-r="' + k + '"]').textContent = r[k];
     }
     c.addEventListener("input", maj); maj();
