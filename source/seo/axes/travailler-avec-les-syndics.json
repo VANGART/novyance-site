@@ -5,7 +5,7 @@
  "attente": true,
  "lien": "Travailler avec les syndics",
  "title": "Travailler avec les syndics de copropriété · Novyance",
- "description": "Un syndic gère plusieurs immeubles et cherche des entreprises qui répondent. On vous présente aux cabinets de votre zone. Dès 190 € la campagne.",
+ "description": "Un syndic gère plusieurs immeubles et cherche des entreprises qui répondent. On vous présente aux cabinets de votre zone. Dès 190 € par mois.",
  "kick": "Syndics de copropriété",
  "h1": "Un syndic, plusieurs immeubles",
  "lead": "Le gestionnaire veut une entreprise qui rappelle, qui passe et qui envoie son devis. On repère les cabinets de votre zone, on vous présente et on relance au bon moment.",
@@ -19,29 +19,29 @@
  },
  "carte": {
   "titre": "Le prix",
-  "sous": "20 cabinets ou agences de syndic",
+  "sous": "Cabinets de syndic",
   "lignes": [
    [
-    "Liste choisie dans votre zone",
-    "comprise"
+    "Veille dans votre zone",
+    "chaque mois"
    ],
    [
-    "Votre présentation d'une page",
-    "comprise"
+    "Contacts",
+    "jusqu'à 100 par mois"
    ],
    [
     "Un mail et une relance",
     "compris"
    ],
    [
-    "Toutes les réponses transmises",
-    "compris"
+    "Les réponses et un bilan",
+    "transmis"
    ]
   ],
-  "total": "La campagne",
+  "total": "Au mois",
   "prix": "dès 190 €",
-  "suite": "une fois, sans abonnement",
-  "note": "Les appels se prévoient au devis. TVA non applicable, article 293 B du CGI."
+  "suite": "par mois",
+  "note": "Présentation d'une page comprise. Engagement de 3 mois, puis un mois de préavis. TVA non applicable, article 293 B du CGI."
  },
  "montre": {
   "h2": "On parle au gestionnaire de son immeuble",
@@ -210,8 +210,8 @@
    "On les écarte par défaut. Ce sont des habitants, pas des cabinets."
   ],
   [
-   "Et si je veux continuer ?",
-   "On relance une campagne quand vous voulez. Pour une recherche de clients toute l'année, il y a la prospection au mois, dès 490 €."
+   "Quelle différence avec la prospection à 490 € ?",
+   "Ici, on suit une seule cible et on vous transmet les réponses. À partir de 490 € par mois, on cherche plusieurs types de clients, on répond aux intéressés et on cale les rendez-vous."
   ]
  ],
  "service": "Prospection commerciale auprès des syndics de copropriété",

@@ -433,13 +433,15 @@ dialog .x{position:absolute;top:14px;right:16px;border:0;background:none;font-si
 .pas h3{color:var(--ink);font-size:24px;margin-bottom:8px}
 #tarif h2{font-size:clamp(30px,3.6vw,46px)}
 .aussi{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,64px);border-top:2px solid var(--ink)}
+.autre{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}.autre .aussi{grid-template-columns:minmax(0,1fr)}
+.autre form{display:grid;gap:12px;background:#fff;border-radius:20px;padding:clamp(20px,3vw,32px)}.autre form>label[for=b-txt]{font:700 22px/1.2 var(--f-display)}.autre textarea{width:100%;min-height:130px;resize:vertical;font:400 16px/1.4 var(--f-body);color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:14px;padding:14px 18px}.autre .mini{margin:0}
 .aussi a{display:grid;gap:4px;padding:20px 0;border-bottom:1px solid var(--line);text-decoration:none;height:100%}
 .aussi b{font:700 23px/1.2 var(--f-display);letter-spacing:-.015em}.aussi a:hover b{color:var(--accent-d)}
 .aussi span{color:var(--muted)}
 .qui{grid-template-columns:130px minmax(0,1fr);gap:28px;margin-bottom:44px}.qui img{height:auto;aspect-ratio:1}.qui [href^=tel]{white-space:nowrap}#travail,#tarif,#aussi,#questions{padding-block:clamp(52px,6.5vw,88px)}.une .doc .pj span.f{padding:6px 9px}.qui h2{font-size:clamp(28px,3.4vw,42px)}.qui .lead{margin-top:10px}
 #aussi h2,#travail h2{font-size:clamp(32px,4vw,52px)}
 @media (max-width:960px){.une-g{grid-template-columns:minmax(0,1fr)}.une .hero-form{grid-template-columns:minmax(0,1fr)}.une .tablier{display:none}.une .doc .pj{max-width:none}}
-@media (max-width:760px){.pas,.aussi{grid-template-columns:minmax(0,1fr)}.pas{gap:26px}.pas li{display:grid;grid-template-columns:44px minmax(0,1fr);padding-top:16px}.pas li::before{grid-row:1/3;margin:0;font-size:32px}.pas p{grid-column:2}.qui{grid-template-columns:84px minmax(0,1fr);gap:18px;margin-bottom:28px}}
+@media (max-width:760px){.pas,.aussi,.autre{grid-template-columns:minmax(0,1fr)}.pas{gap:26px}.pas li{display:grid;grid-template-columns:44px minmax(0,1fr);padding-top:16px}.pas li::before{grid-row:1/3;margin:0;font-size:32px}.pas p{grid-column:2}.qui{grid-template-columns:84px minmax(0,1fr);gap:18px;margin-bottom:28px}}
 </style>
 {{ content_for_header }}
 </head>
@@ -536,15 +538,17 @@ Hélène, Domaine de Morvalle</div>
 
   <section id="aussi">
     <div class="wrap">
-      <div class="sec-head"><h2>Vous cherchez autre chose ?</h2></div>
-      <ul class="aussi">
-        <li><a href="/pages/gestion-e-commerce"><b>Vendre en ligne</b><span>On crée votre boutique et on s'en occupe.</span></a></li>
-        <li><a href="/pages/reponse-appels-offres"><b>Répondre à un appel d'offres</b><span>On trouve le marché et on monte le dossier.</span></a></li>
-        <li><a href="/pages/site-internet"><b>Refaire votre site</b><span>Clair, rapide et lisible sur téléphone.</span></a></li>
-        <li><a href="/pages/dossier-rge"><b>Préparer votre dossier RGE</b><span>Les pièces, la relecture et le dépôt avec vous.</span></a></li>
-        <li><a href="/pages/prospection-marque-blanche"><b>Vous êtes une agence</b><span>On prospecte pour vos clients, sous votre nom.</span></a></li>
-        <li><a href="/pages/nos-services"><b>Tous nos services</b><span>La liste complète, avec les prix.</span></a></li>
-      </ul>
+      <div class="sec-head"><h2>Un autre problème ? Écrivez-le</h2></div>
+      <div class="autre">
+        <ul class="aussi">
+          <li><a href="/pages/creation-site-e-commerce"><b>Je veux vendre en ligne</b><span>Votre boutique en une semaine maximum, une fois vos produits et vos photos prêts.</span></a></li>
+          <li><a href="/pages/site-internet"><b>Mon site ne m'apporte rien</b><span>On le refait : clair et lisible sur téléphone.</span></a></li>
+          <li><a href="/pages/reponse-appels-offres"><b>J'ai un appel d'offres à rendre</b><span>On trie les pièces et on rédige avec vous.</span></a></li>
+          <li><a href="/pages/dossier-rge"><b>Mon RGE arrive à sa fin</b><span>On prépare le dossier et on le dépose avec vous.</span></a></li>
+          <li><a href="/pages/nos-services"><b>Tous nos services</b><span>La liste complète, avec les prix.</span></a></li>
+        </ul>
+        {% form 'contact', id: 'f-besoin' %}<input type="hidden" name="contact[Demande]" value="Problème à régler (accueil)"><label for="b-txt">Quel est votre problème ?</label><textarea id="b-txt" name="contact[Besoin]" data-demande placeholder="Exemple : je passe mes soirées à répondre à mes clients." required maxlength="900"></textarea><label for="b-mail" hidden>Votre email</label><input id="b-mail" type="email" name="contact[email]" placeholder="Votre email" autocomplete="email" required><button class="btn" type="submit">Envoyer ma demande</button><p class="mini">Réponse d'Aurélien sous 24 h ouvrées : ce qu'on ferait, et à quel prix.</p><div class="hp" aria-hidden="true"><label for="b-hp">Ne pas remplir</label><input type="text" id="b-hp" name="_gotcha" tabindex="-1" autocomplete="off"></div>{% endform %}
+      </div>
     </div>
   </section>
 

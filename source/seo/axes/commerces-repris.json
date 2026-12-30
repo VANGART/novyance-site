@@ -5,7 +5,7 @@
  "attente": true,
  "lien": "Contacter les commerces repris",
  "title": "Contacter les commerces repris près de vous · Novyance",
- "description": "Un commerce change de patron : il revoit ses fournisseurs. On repère les reprises près de vous et on leur parle de vous. Dès 190 € la campagne.",
+ "description": "Un commerce change de patron : il revoit ses fournisseurs. On repère les reprises près de vous et on leur parle de vous. Dès 190 € par mois.",
  "kick": "Commerces repris",
  "h1": "Nouveau patron, nouveaux fournisseurs",
  "lead": "Un restaurant ou une boutique vient d'être repris. Le nouveau patron revoit tout : ménage, enseigne, caisse, travaux, site. On repère ces reprises et on lui parle de vous à ce moment-là.",
@@ -19,29 +19,29 @@
  },
  "carte": {
   "titre": "Le prix",
-  "sous": "20 commerces repris",
+  "sous": "Commerces repris",
   "lignes": [
    [
-    "Liste triée et vérifiée",
-    "comprise"
+    "Veille dans votre zone",
+    "chaque mois"
    ],
    [
-    "Votre présentation d'une page",
-    "comprise"
+    "Contacts",
+    "jusqu'à 100 par mois"
    ],
    [
     "Un mail et une relance",
     "compris"
    ],
    [
-    "Toutes les réponses transmises",
-    "compris"
+    "Les réponses et un bilan",
+    "transmis"
    ]
   ],
-  "total": "La campagne",
+  "total": "Au mois",
   "prix": "dès 190 €",
-  "suite": "une fois, sans abonnement",
-  "note": "Les appels se prévoient au devis. TVA non applicable, article 293 B du CGI."
+  "suite": "par mois",
+  "note": "Présentation d'une page comprise. Engagement de 3 mois, puis un mois de préavis. TVA non applicable, article 293 B du CGI."
  },
  "montre": {
   "h2": "Le même repreneur, trois métiers",
@@ -194,7 +194,7 @@
  ],
  "faq": [
   [
-   "Et s'il n'y a pas 20 reprises près de chez moi ?",
+   "Et s'il y a peu de reprises près de chez moi ?",
    "On vous donne le nombre réel avant de commencer. On élargit la zone, ou on attend les suivantes."
   ],
   [
@@ -210,8 +210,8 @@
    "On peut les ajouter. C'est précisé au devis."
   ],
   [
-   "Et si je veux continuer ?",
-   "On relance une campagne quand vous voulez. Pour une recherche de clients toute l'année, il y a la prospection au mois, dès 490 €."
+   "Quelle différence avec la prospection à 490 € ?",
+   "Ici, on suit une seule cible et on vous transmet les réponses. À partir de 490 € par mois, on cherche plusieurs types de clients, on répond aux intéressés et on cale les rendez-vous."
   ]
  ],
  "service": "Prospection commerciale auprès des repreneurs de commerces",

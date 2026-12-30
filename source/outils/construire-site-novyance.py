@@ -403,13 +403,14 @@ def formulaire_exemple(x, url):
     e = html.escape
     return ('<form id="f-exemple" class="exf"%s%s data-merci="C\'est noté. Votre réponse arrive par mail sous 24 h ouvrées. Pensez à regarder dans vos indésirables."><p class="exf-t">%s</p>'
             '<input type="hidden" name="contact[Demande]" value="%s">'
-            '<div class="exf-c"><label for="x-c" class="sr">%s</label><input id="x-c" name="contact[%s]" placeholder="%s" required maxlength="300"%s>'
+            '<div class="exf-c"><label for="x-c" class="sr">%s</label>%s'
             '<label for="x-m" class="sr">Votre email</label><input id="x-m" type="email" name="contact[email]" placeholder="Votre email" autocomplete="email" required></div>'
             '<button class="btn" type="submit">%s</button><p class="mini">%s</p>'
             '<div class="hp" aria-hidden="true"><label for="x-hp">Ne pas remplir</label><input id="x-hp" name="_gotcha" tabindex="-1" autocomplete="off"></div></form>'
             '<p class="exf-tel">Ou au téléphone : <a href="tel:+33786523681">07 86 52 36 81</a></p>'
-            % (ENTETE_FORM, ' data-exemple="%s"' % url.split("/")[-1][:40] if x.get("mode") == "exemple" else "", e(x["titre"]), e(x["titre"]), e(x["place"]), e(x["champ"]), e(x["place"]),
-               ' inputmode="url"' if x["champ"] == "Site" else "", e(x["bouton"]), e(x["promesse"])))
+            % (ENTETE_FORM, ' data-exemple="%s"' % url.split("/")[-1][:40] if x.get("mode") == "exemple" else "", e(x["titre"]), e(x["titre"]), e(x["place"]),
+               '<textarea id="x-c" name="contact[%s]" placeholder="%s" required maxlength="900"></textarea>' % (e(x["champ"]), e(x["place"])) if x.get("long") else
+               '<input id="x-c" name="contact[%s]" placeholder="%s" required maxlength="300"%s>' % (e(x["champ"]), e(x["place"]), ' inputmode="url"' if x["champ"] == "Site" else ""), e(x["bouton"]), e(x["promesse"])))
 
 
 def montre(m):
@@ -484,7 +485,7 @@ def pages_axes(sortie):
     tetes = {"prospection": ("Prospection", "/pages/prospection-automatisee"), "ecommerce": ("E-commerce", "/pages/gestion-e-commerce"), "outils": ("Outils sur mesure", "/pages/outils-metier"), "services": ("Nos services", "/pages/nos-services")}
     urls = []
     for d in donnees:
-        url, c, b = d["url"], d["carte"], d["bloc"]
+        url, c, b = d["url"], d["carte"], d.get("bloc")
         axe, tete = tetes[d["axe"]]
         t = liquid(lire("theme-v18/templates/page.sites.liquid"), url)
         carte = ('<div class="devis" aria-label="%s"><div class="devis-h"><b>%s</b><span>%s</span></div>%s<div class="total"><span>%s</span><div><b>%s</b><small>%s</small></div></div><p class="devis-p">%s</p></div>'
@@ -495,20 +496,23 @@ def pages_axes(sortie):
                '%s<p class="pour">%s</p></div>%s</div></section>'
                % (fil, e(d["kick"]), e(d["h1"]), e(d["lead"]), formulaire_exemple(d["essai"], url) if d.get("essai") else ACTES, d["pour"], carte))
         bloc = ('<section class="metier"><div class="wrap"><h2>%s<span class="dot">.</span></h2><div class="metier-g"><div class="metier-i">%s</div><ul>%s</ul></div></div></section>'
-                % (e(b["h2"]), "".join("<p>%s</p>" % e(p) for p in b["intro"]), "".join("<li><b>%s</b>%s</li>" % (e(x), e(y)) for x, y in b["points"])))
+                % (e(b["h2"]), "".join("<p>%s</p>" % e(p) for p in b["intro"]), "".join("<li><b>%s</b>%s</li>" % (e(x), e(y)) for x, y in b["points"]))) if b else ""
         etapes = ('<section class="pas"><div class="wrap"><h2>Comment ça se passe<span class="dot">.</span></h2><ol>%s</ol></div></section>'
                   % "".join("<li><b>%s</b>%s</li>" % (e(x), e(y)) for x, y in d["etapes"]))
         perim = ('<section class="perim"><div class="wrap"><h2>Qui fait quoi<span class="dot">.</span></h2><div class="perim-g"><div><h3>On s\'en occupe</h3><ul>%s</ul></div><div class="non"><h3>%s</h3><ul>%s</ul></div></div></div></section>'
-                 % ("".join("<li>%s</li>" % e(x) for x in d["oui"]), "Ça reste chez vous" if d["axe"] == "prospection" else "À part ou chez vous", "".join("<li>%s</li>" % e(x) for x in d["non"])))
+                 % ("".join("<li>%s</li>" % e(x) for x in d["oui"]), "Ça reste chez vous" if d["axe"] == "prospection" else "À part ou chez vous", "".join("<li>%s</li>" % e(x) for x in d["non"]))) if d.get("oui") else ""
         faq = ('<section class="faq"><div class="wrap"><h2>Les questions qu\'on nous pose<span class="dot">.</span></h2><div class="faq-l">%s</div></div></section>'
                % "".join("<details><summary>%s</summary><p>%s</p></details>" % (e(q), e(r)) for q, r in d["faq"]))
         proches = [u for u in d.get("proches") or PROCHES[d["axe"]] if u != url and u not in ATTENTE][:6]
         voisins = "" if url == "/pages/nos-services" else ('<section class="voisins"><div class="wrap"><h2>À voir aussi<span class="dot">.</span></h2><ul class="voisins-l">%s</ul></div></section>'
                    % "".join('<li><a href="%s">%s</a></li>' % (u, e(dict(PIED).get(u, "Tous nos services"))) for u in proches))
         demo = lire(d["demo"]) if d.get("demo") else ""
-        sommaire = ('<section class="somm"><div class="wrap"><h2>Tous les services<span class="dot">.</span></h2><div class="somm-g">%s</div></div></section>'
-                    % "".join('<div><h3>%s</h3><ul>%s</ul></div>' % (e(g), "".join('<li><a href="%s"><b>%s</b></a><span>%s</span><em>%s</em></li>' % (u, e(n), e(x), e(p)) for n, u, x, p in [(n, "#devis", x, p) if u in ATTENTE else (n, u, x, p) for n, u, x, p in l])) for g, l in d["sommaire"])) if d.get("sommaire") else ""
-        main = top + sommaire + demo + montre(d.get("montre")) + repere(d.get("repere")) + bloc + etapes + perim + faq + voisins
+        sommaire = ('<section class="somm"><div class="wrap"><h2>Tous les services et leurs prix<span class="dot">.</span></h2><div class="somm-l">%s</div></div></section>'
+                    % "".join('<details><summary>%s</summary><ul>%s</ul></details>' % (e(g), "".join('<li><a href="%s"><b>%s</b></a><span>%s</span><em>%s</em></li>' % (u, e(n), e(x), e(p)) for n, u, x, p in [(n, "#devis", x, p) if u in ATTENTE else (n, u, x, p) for n, u, x, p in l])) for g, l in d["sommaire"])) if d.get("sommaire") else ""
+        cas = ('<section class="cas"><div class="wrap"><h2>Vous vous reconnaissez ?</h2><ul>%s</ul></div></section>'
+               % "".join('<li><h3>%s</h3><p>%s</p><p class="cas-p">%s</p><p class="cas-a"><a class="btn" href="#f-exemple" data-besoin="%s">%s</a>%s</p></li>'
+                         % (e(q), e(r), e(p), e(m), e(b), '<a href="%s">En savoir plus<span class="sr"> : %s</span></a>' % (u, e(q)) if u else "") for q, r, p, u, m, b in d["cas"])) if d.get("cas") else ""
+        main = top + cas + sommaire + demo + montre(d.get("montre")) + repere(d.get("repere")) + bloc + etapes + perim + faq + voisins
         t = re.sub(r'<section class="top">.*(?=<section class="end")', lambda m: main + "\n  ", t, count=1, flags=re.S)
         t = re.sub(r'<h2>Votre devis, demain.*?</p>', lambda m: '<h2>Parlons-en<span class="dot">.</span></h2><p class="lead">Dites-nous en deux lignes ce que vous vendez et ce qui vous manque. Aurélien vous répond sous 24 h ouvrées.</p>', t, count=1, flags=re.S)
         t = t.replace("Recevoir mon devis sous 24 h", "Envoyer ma demande").replace('class="g">Devis sous 24 h', 'class="g">Écrire').replace("Votre devis arrive sous 24 h, par mail.", "Aurélien vous répond sous 24 h ouvrées.")
@@ -563,15 +567,20 @@ CSS_DEMO = """
 
 CSS_AXES = """
 .somm{padding:clamp(64px,9vw,120px) 0}
-.somm-g{columns:2;column-gap:clamp(28px,5vw,64px);margin-top:40px}.somm-g>div{break-inside:avoid;padding-bottom:44px}
-.somm h3{font-size:24px;color:var(--ink2);margin:0 0 6px}
-.somm ul{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink2)}
+.somm-l{margin-top:32px;border-top:2px solid var(--ink2)}.somm details{border-bottom:1px solid var(--line)}
+.somm summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;cursor:pointer;list-style:none;font:700 23px/1.2 var(--f-display);color:var(--ink2)}.somm summary::-webkit-details-marker{display:none}
+.somm summary:after{content:"+";font-weight:500;font-size:30px;line-height:1;color:var(--accent-d)}.somm details[open] summary:after{content:"\\2212"}.somm summary:hover{color:var(--accent-d)}
+.somm ul{list-style:none;margin:0;padding:0 0 20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,64px)}
+.cas{padding:clamp(56px,8vw,104px) 0 0}.cas ul{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,64px);border-top:2px solid var(--ink2)}
+.cas li{display:flex;flex-direction:column;padding:26px 0;border-bottom:1px solid var(--line)}.cas h3{font-size:clamp(22px,2.4vw,27px);color:var(--ink2)}.cas li p{margin:8px 0 0;color:var(--muted)}
+.cas li .cas-p{font-weight:600;color:var(--accent-d)}.cas li .cas-a{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;margin-top:auto;padding-top:18px}.cas-a a:not(.btn){color:var(--ink2);padding:10px 0}
+.exf textarea{min-height:120px}
 .somm li{padding:16px 0;border-bottom:1px solid var(--line);color:var(--muted)}
 .somm li a{color:var(--ink2);font-size:18px}
 .somm li a:hover{color:var(--accent-d)}
 .somm li span,.somm li em{display:block;margin-top:3px}
 .somm li em{font-style:normal;font-weight:600;color:var(--accent-d)}
-@media (max-width:860px){.somm-g{columns:1}}
+@media (max-width:860px){.somm ul,.cas ul{grid-template-columns:minmax(0,1fr)}}
 .top h1{font-size:clamp(38px,5.2vw,68px)}
 .fil{font-size:14px;color:var(--muted);margin-bottom:26px}
 .fil a{text-decoration:none}
@@ -666,7 +675,7 @@ LLMS = """# Novyance
 - [Refonte d'un site existant](https://novyance.fr/pages/refonte-site-internet) : même prix, le nom de domaine et les adresses mail sont conservés.
 - [Outils métier sur mesure](https://novyance.fr/pages/outils-metier) : à partir de 590 € de mise en place, puis 89 € par mois. Prix par entreprise, pas par utilisateur. Engagement de 3 mois.
 - [Gestion e-commerce](https://novyance.fr/pages/gestion-e-commerce) : clé en main (produits, référencement, mails aux clients, suivi technique et bilan) : à partir de 290 € par mois + un pourcentage de la marge sur les ventes en ligne, fixé au devis selon les produits, sans limite d'heures ni de produits. 3 mois, puis un mois de préavis.
-- [Création de site e-commerce](https://novyance.fr/pages/creation-site-e-commerce) : à partir de 690 €, puis dès 39 € par mois. Environ trois semaines. Suivi : engagement de 6 mois, puis un mois de préavis.
+- [Création de site e-commerce](https://novyance.fr/pages/creation-site-e-commerce) : à partir de 690 €, puis dès 39 € par mois. En ligne en une semaine maximum, une fois les produits et les photos prêts. Suivi : engagement de 6 mois, puis un mois de préavis.
 - [Référencement Shopify et e-commerce](https://novyance.fr/pages/referencement-shopify) : à partir de 99 € par mois.
 
 - [Gestion des revendeurs](https://novyance.fr/pages/gestion-revendeurs) : suivi quotidien des boutiques d'une marque (commandes, réassort, retours). Dès 390 € par mois jusqu'à 15 boutiques, dès 790 € avec la recherche de boutiques.
@@ -675,9 +684,9 @@ LLMS = """# Novyance
 - [Facture électronique](https://novyance.fr/pages/facture-electronique-tpe) : choix de la plateforme, réglages et première facture. Dès 290 €.
 - [Relance de devis](https://novyance.fr/pages/logiciel-relance-devis) : l'outil relance les devis sans réponse et s'arrête dès que le client répond. Dès 190 €, puis dès 29 € par mois.
 - [Dossier RGE](https://novyance.fr/pages/dossier-rge) : pièces, relecture et dépôt avec l'artisan, à la fin des quatre ans. Dès 290 € la qualification.
-- [Travailler avec les syndics](https://novyance.fr/pages/travailler-avec-les-syndics) : présentation à 20 cabinets de syndic, un mail et une relance. Dès 190 € la campagne.
-- [Travailler avec les mairies](https://novyance.fr/pages/artisans-mairies) : présentation à 20 mairies, écoles ou bailleurs. Dès 190 € la campagne.
-- [Contacter les commerces repris](https://novyance.fr/pages/commerces-repris) : présentation à 20 commerces qui changent de patron. Dès 190 € la campagne.
+- [Travailler avec les syndics](https://novyance.fr/pages/travailler-avec-les-syndics) : chaque mois, les cabinets de la zone contactés et relancés. Dès 190 € par mois.
+- [Travailler avec les mairies](https://novyance.fr/pages/artisans-mairies) : chaque mois, mairies, écoles et bailleurs contactés et relancés. Dès 190 € par mois.
+- [Contacter les commerces repris](https://novyance.fr/pages/commerces-repris) : veille chaque mois des commerces qui changent de patron, un mail et une relance. Dès 190 € par mois.
 - [Tous nos services](https://novyance.fr/pages/nos-services) : la liste complète, avec la vidéo et la publicité au devis.
 - [Standard téléphonique IA](https://novyance.fr/pages/standard-telephonique-ia) : à partir de 99 € par mois. Réponse aux mails et formulaires seule : à partir de 99 € par mois.
 - [Avis Google et relance d'anciens clients](https://novyance.fr/pages/avis-google-et-relance-clients) : à partir de 79 € par mois ; relance à partir de 390 € la campagne.
