@@ -4,7 +4,7 @@
 
 ## Offres et prix (toujours « à partir de », TVA non applicable, art. 293 B du CGI)
 
-- [Prospection commerciale externalisée](https://novyance.fr/pages/prospection-automatisee) : au mois ou à la commission. Au mois, mise en route comprise, sans commission : à partir de 490 €. Tous les métiers qui vendent à des entreprises. À la commission : mise en route à partir de 490 €, une fois, puis 15 % des ventes signées avec les entreprises contactées, pendant 12 mois après le premier contact. Un seul client par métier et par zone. Le client valide les messages types avant le premier envoi. Point à 3 mois, puis un mois de préavis. Exemple sur un vrai prospect sous 24 h.
+- [Prospection commerciale externalisée](https://novyance.fr/pages/prospection-automatisee) : au mois ou à la commission. Au mois, mise en route comprise, sans commission : à partir de 390 €. Tous les métiers qui vendent à des entreprises. À la commission : à partir de 490 € au lancement, une fois, puis 15 % des ventes signées avec les entreprises contactées, pendant 12 mois après le premier contact. Un seul client par métier et par zone. Le client valide les messages types avant le premier envoi. Point à 3 mois, puis un mois de préavis. Exemple sur un vrai prospect sous 24 h.
 - [Site internet vitrine](https://novyance.fr/pages/site-internet) : à partir de 400 €, jusqu'à 5 pages, en ligne en 10 jours ouvrés. Puis 29 € par mois (hébergement, nom de domaine, sécurité, demandes de devis par mail) ou 49 € par mois (en plus : modifications illimitées sous 48 h ouvrées, fiche Google tenue à jour, rapport mensuel). Engagement de 6 mois.
 - [Refonte d'un site existant](https://novyance.fr/pages/refonte-site-internet) : même prix, le nom de domaine et les adresses mail sont conservés.
 - [Outils métier sur mesure](https://novyance.fr/pages/outils-metier) : à partir de 590 € de mise en place, puis 89 € par mois. Prix par entreprise, pas par utilisateur. Engagement de 3 mois.
@@ -12,7 +12,7 @@
 - [Création de site e-commerce](https://novyance.fr/pages/creation-site-e-commerce) : à partir de 690 €, puis dès 39 € par mois. En ligne en une semaine maximum, une fois les produits et les photos prêts. Suivi : engagement de 6 mois, puis un mois de préavis.
 - [Référencement Shopify et e-commerce](https://novyance.fr/pages/referencement-shopify) : à partir de 99 € par mois.
 
-- [Gestion des revendeurs](https://novyance.fr/pages/gestion-revendeurs) : suivi quotidien des boutiques d'une marque (commandes, réassort, retours). Dès 390 € par mois jusqu'à 15 boutiques, dès 790 € avec la recherche de boutiques.
+- [Gestion des revendeurs](https://novyance.fr/pages/gestion-revendeurs) : suivi quotidien des boutiques d'une marque (commandes, réassort, retours). Dès 390 € par mois jusqu'à 15 boutiques, dès 690 € avec la recherche de boutiques.
 - [SAV externalisé](https://novyance.fr/pages/sav-externalise) : réponses aux clients des petites boutiques en ligne, les jours ouvrés. Dès 190 € par mois jusqu'à 50 demandes.
 - [Réponse aux appels d'offres](https://novyance.fr/pages/reponse-appels-offres) : tri des marchés, dossier et mémoire technique. Dès 390 € le dossier, puis 5 % du montant de la première année si le marché est gagné, avec un plafond.
 - [Facture électronique](https://novyance.fr/pages/facture-electronique-tpe) : choix de la plateforme, réglages et première facture. Dès 290 €.
@@ -21,7 +21,7 @@
 - [Tous nos services](https://novyance.fr/pages/nos-services) : la liste complète, avec la vidéo et la publicité au devis.
 - [Avis Google et relance d'anciens clients](https://novyance.fr/pages/avis-google-et-relance-clients) : à partir de 79 € par mois ; relance à partir de 390 € la campagne.
 - [Formation IA à Lyon](https://novyance.fr/pages/formation-ia-entreprise-lyon) : à partir de 690 € la demi-journée pour le groupe.
-- [Prospection en marque blanche, pour les agences](https://novyance.fr/pages/prospection-marque-blanche) : la prospection faite sous le nom de l'agence. à partir de 390 € par mois et par client suivi.
+- [Prospection en marque blanche, pour les agences](https://novyance.fr/pages/prospection-marque-blanche) : la prospection faite sous le nom de l'agence. À partir de 390 € par mois et par client suivi.
 - [Fiches produits Shopify](https://novyance.fr/pages/fiches-produits-shopify) : à partir de 9 € la fiche, par lot de 50.
 
 ## Pages utiles
