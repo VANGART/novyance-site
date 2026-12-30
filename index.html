@@ -432,6 +432,12 @@ dialog .x{position:absolute;top:14px;right:16px;border:0;background:none;font-si
 .pas li::before{content:counter(p);display:block;font:700 44px/1 var(--f-display);color:var(--accent-d);margin-bottom:14px}
 .pas h3{color:var(--ink);font-size:24px;margin-bottom:8px}
 #tarif h2{font-size:clamp(30px,3.6vw,46px)}
+@media (min-aspect-ratio:4/5){.film .cadre{width:min(100%,1320px,calc((100svh - 150px) * 16 / 9))}}
+.une{padding-bottom:clamp(36px,4.5vw,60px)}
+@media (max-width:760px){.une-g>:nth-child(2){display:none}}
+@media (max-aspect-ratio:4/5){.film .cadre{aspect-ratio:9/16;width:min(100%,calc((100svh - 70px - 120px) * 9 / 16))}}
+.repond{display:flex;align-items:center;gap:14px;margin-top:18px;font-size:16px;line-height:1.35;color:var(--muted)}.repond img{flex:none;width:60px;height:60px;border-radius:50%;object-fit:cover;object-position:50% 22%;background:#FF9EBC}.repond b{display:block;color:var(--ink)}
+.film{padding-bottom:clamp(20px,3vw,40px)}
 .aussi{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,64px);border-top:2px solid var(--ink)}
 .autre{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}.autre .aussi{grid-template-columns:minmax(0,1fr)}
 .autre form{display:grid;gap:12px;background:#fff;border-radius:20px;padding:clamp(20px,3vw,32px)}.autre form>label[for=b-txt]{font:700 22px/1.2 var(--f-display)}.autre textarea{width:100%;min-height:130px;resize:vertical;font:400 16px/1.4 var(--f-body);color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:14px;padding:14px 18px}.autre .mini{margin:0}
@@ -469,6 +475,7 @@ dialog .x{position:absolute;top:14px;right:16px;border:0;background:none;font-si
         <p class="lead">On trouve les entreprises qui peuvent acheter chez vous, on leur écrit en votre nom et on les relance. Vous recevez celles qui sont intéressées.</p>
         <form id="f-demo" class="hero-form" method="post" action="https://sqxlavinbiryvmblmtse.supabase.co/functions/v1/contact" data-nv-contact><input type="hidden" name="contact[Demande]" value="Exemple sous 24 h (haut de page)"><label for="d-site" hidden>Adresse de votre site</label><input id="d-site" name="contact[Site]" placeholder="votre-site.fr" autocomplete="url" inputmode="url" required><label for="d-mail" hidden>Votre email</label><input id="d-mail" type="email" name="contact[email]" placeholder="Votre email" autocomplete="email" required><button class="btn" type="submit">Recevoir mon exemple sous 24 h</button><div class="hp" aria-hidden="true"><label for="f-demo-hp">Ne pas remplir</label><input type="text" id="f-demo-hp" name="_gotcha" tabindex="-1" autocomplete="off"></div><span hidden data-err><div class="ok-msg err">Une erreur s'est produite. Vérifiez votre adresse email, ou écrivez à contact@novyance.fr.</div></span></form>
         <p class="hero-note">Sous 24 h : une vraie entreprise à contacter et le mail qu'elle recevrait.</p>
+        <p class="repond"><img src="/assets/nv-aurelien-avatar.svg" alt="" width="60" height="60"><span><b>C'est Aurélien qui vous répond</b>Fondateur de Novyance, à Lyon</span></p>
         <div id="ok1" class="demo-out" hidden><p><b>C'est noté.</b> Votre exemple arrive par mail sous 24 h : un vrai prospect, le mail qu'il recevrait et vos premières cibles. Pensez à regarder dans vos indésirables.</p></div>
       </div>
       <div class="doc" aria-label="Exemple de mail envoyé à un prospect (fictif)">
@@ -493,6 +500,17 @@ On en parle 10 minutes ?
 Hélène, Domaine de Morvalle</div>
             <div class="pj" id="mail-pj"><span class="f"><img src="/assets/nv-domaine-terrasse.jpg" alt="" width="34" height="34">morvalle.fr/lorcet</span><span class="f"><img src="/assets/nv-domaine-exterieur.jpg" alt="" width="34" height="34">3 idées</span></div>
             <div class="tablier" id="tablier"><img src="/assets/nv-domaine-terrasse.jpg" alt="La terrasse du Domaine de Morvalle, sur la page de Lorcet" width="460" height="460"><span>Sa page, à son nom</span></div></div>
+    </div>
+  </section>
+
+  <section class="film" aria-label="Film de présentation, 28 secondes">
+    <div class="cadre">
+      <video id="film" autoplay muted loop playsinline preload="metadata" poster="/assets/nv-film-affiche-16x9.jpg" data-v="/assets/nv-film-9x16.mp4" data-vp="/assets/nv-film-affiche-9x16.jpg" data-h="/assets/nv-film-16x9.mp4">
+        <source src="/assets/nv-film-16x9.mp4" type="video/mp4">
+      </video>
+      <div class="bas">
+        <button class="son" id="son" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path id="son-onde" d="m16 9 5 6m0-6-5 6"/></svg><span id="son-t">Activer le son</span></button>
+      </div>
     </div>
   </section>
 
@@ -555,7 +573,7 @@ Hélène, Domaine de Morvalle</div>
   <section class="alt" id="questions">
     <div class="wrap">
       <div class="founder qui">
-        <img src="/assets/nv-aurelien-avatar.svg" alt="Aurélien Ruotte, fondateur de Novyance" width="300" height="300" loading="lazy">
+        <img src="/assets/nv-aurelien-avatar.svg" alt="Aurélien Ruotte, fondateur de Novyance" width="300" height="300">
         <div><h2>C'est Aurélien qui vous répond</h2><p class="lead"><a href="/pages/a-propos">Fondateur de Novyance</a>, à Lyon. Une question ? <a href="tel:+33786523681">07 86 52 36 81</a></p></div>
       </div>
       <div class="faq">
