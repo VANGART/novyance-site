@@ -407,7 +407,7 @@ def formulaire_exemple(x, url):
             '<label for="x-m" class="sr">Votre email</label><input id="x-m" type="email" name="contact[email]" placeholder="Votre email" autocomplete="email" required></div>'
             '<button class="btn" type="submit">%s</button><p class="mini">%s</p>'
             '<div class="hp" aria-hidden="true"><label for="x-hp">Ne pas remplir</label><input id="x-hp" name="_gotcha" tabindex="-1" autocomplete="off"></div></form>'
-            '<p class="exf-tel">Ou au téléphone : <a href="tel:+33786523681">07 86 52 36 81</a></p>'
+            '<p class="exf-tel"><img src="/assets/nv-aurelien-avatar.svg" alt="" width="60" height="60"><span><b>C\'est Aurélien qui vous répond</b>Ou appelez-le : <a href="tel:+33786523681">07 86 52 36 81</a></span></p>'
             % (ENTETE_FORM, ' data-exemple="%s"' % url.split("/")[-1][:40] if x.get("mode") == "exemple" else "", e(x["titre"]), e(x["titre"]), e(x["place"]),
                '<textarea id="x-c" name="contact[%s]" placeholder="%s" required maxlength="900"></textarea>' % (e(x["champ"]), e(x["place"])) if x.get("long") else
                '<input id="x-c" name="contact[%s]" placeholder="%s" required maxlength="300"%s>' % (e(x["champ"]), e(x["place"]), ' inputmode="url"' if x["champ"] == "Site" else ""), e(x["bouton"]), e(x["promesse"])))
@@ -440,7 +440,8 @@ CSS_ESSAI = """
 .exf{margin-top:30px;padding:24px;max-width:620px}
 .exf-t{font:700 21px/1.2 var(--f-display);color:var(--ink2);margin:0}
 .exf-c{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
-.exf .mini{margin:0}.exf-tel{margin:14px 0 0;font-size:15px;color:var(--muted)}
+.exf .mini{margin:0}.exf-tel{display:flex;align-items:center;gap:14px;margin:18px 0 0;font-size:16px;line-height:1.35;color:var(--muted)}.exf-tel img{flex:none;width:60px;height:60px;border-radius:50%;object-fit:cover;object-position:50% 22%;background:#FF9EBC}.exf-tel b{display:block;color:var(--ink2)}
+.exf-tel a{white-space:nowrap}
 .top .pour{margin-top:18px}
 .fictif{margin-top:16px;font-size:14px;color:var(--muted)}
 .mo{padding:clamp(56px,8vw,104px) 0 0}.mo .lead{margin-top:18px}
@@ -566,12 +567,12 @@ CSS_DEMO = """
 
 
 CSS_AXES = """
-.somm{padding:clamp(64px,9vw,120px) 0}
+.somm{padding:clamp(48px,6vw,80px) 0 clamp(20px,3vw,40px)}
 .somm-l{margin-top:32px;border-top:2px solid var(--ink2)}.somm details{border-bottom:1px solid var(--line)}
 .somm summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;cursor:pointer;list-style:none;font:700 23px/1.2 var(--f-display);color:var(--ink2)}.somm summary::-webkit-details-marker{display:none}
 .somm summary:after{content:"+";font-weight:500;font-size:30px;line-height:1;color:var(--accent-d)}.somm details[open] summary:after{content:"\\2212"}.somm summary:hover{color:var(--accent-d)}
 .somm ul{list-style:none;margin:0;padding:0 0 20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,64px)}
-.cas{padding:clamp(56px,8vw,104px) 0 0}.cas ul{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,64px);border-top:2px solid var(--ink2)}
+.top{padding-block:clamp(28px,4.5vw,60px) clamp(20px,2.5vw,36px)}.cas{padding:clamp(20px,2.5vw,36px) 0 0}.cas ul{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,64px);border-top:2px solid var(--ink2)}
 .cas li{display:flex;flex-direction:column;padding:26px 0;border-bottom:1px solid var(--line)}.cas h3{font-size:clamp(22px,2.4vw,27px);color:var(--ink2)}.cas li p{margin:8px 0 0;color:var(--muted)}
 .cas li .cas-p{font-weight:600;color:var(--accent-d)}.cas li .cas-a{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;margin-top:auto;padding-top:18px}.cas-a a:not(.btn){color:var(--ink2);padding:10px 0}
 .exf textarea{min-height:120px}
