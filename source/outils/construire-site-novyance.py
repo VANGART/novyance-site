@@ -205,6 +205,8 @@ def ecrire(sortie, url, contenu):
         contenu = re.sub(r'<footer.*?</footer>', lambda m: pied_de_page(), contenu, count=1, flags=re.S)
     # textes secondaires assez foncés pour être lus (les pages reprises de Shopify gardaient un brun trop pâle)
     contenu = re.sub(r"(--(?:muted|soft)\s*:\s*rgba\(72,\s*39,\s*25,\s*)\.\d+\)", r"\1.78)", contenu)
+    if not re.search(r"site-internet|boutique-en-ligne", url):
+        contenu = contenu.replace('id="f-site"', 'id="f-page"').replace("#f-site", "#f-page").replace("getElementById('f-site')", "getElementById('f-page')")
     dest = sortie / url.strip("/") / "index.html" if url != "/" else sortie / "index.html"
     # anti-spam : chaque formulaire de contact reçoit le champ piège « _gotcha » s'il n'en a pas (la fonction contact l'ignore si rempli)
     piege = '<div style="position:absolute;left:-9999px" aria-hidden="true"><label>Ne pas remplir<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>'
@@ -213,10 +215,17 @@ def ecrire(sortie, url, contenu):
     # image de partage : adresse complète (LinkedIn, WhatsApp et iMessage refusent une adresse relative)
     contenu = contenu.replace('content="https:/assets/', 'content="%s/assets/' % SITE).replace('content="/assets/', 'content="%s/assets/' % SITE)
     dest.parent.mkdir(parents=True, exist_ok=True)
-    dest.write_text(contenu, encoding="utf-8")
-    # GitHub Pages redirige /pages/x vers /pages/x/ s'il n'y a que x/index.html : x.html sert l'adresse officielle sans redirection
+    # x.html sert l'adresse officielle /pages/x ; /pages/x/ renvoie vers elle (Google comptait les deux adresses séparément)
     if url != "/":
         (dest.parent.parent / (dest.parent.name + ".html")).write_text(contenu, encoding="utf-8")
+        contenu = renvoi(url)
+    dest.write_text(contenu, encoding="utf-8")
+
+
+def renvoi(cible):
+    return ('<!doctype html><html lang="fr"><meta charset="utf-8"><title>Novyance</title>'
+            '<link rel="canonical" href="%s%s"><script>location.replace("%s" + location.search + location.hash)</script>'
+            '<meta http-equiv="refresh" content="0; url=%s"><p><a href="%s">Continuer vers la page</a></p></html>' % (SITE, cible, cible, cible, cible))
 
 
 def date_fr(d):
@@ -257,6 +266,10 @@ def snippet(nom, url, **v):
 
 
 def page_article(a, tous):
+    # articles « logiciel » : la demande se fait sur place ; les articles de prospection gardent l'exemple de l'accueil
+    formulaire = '"/#haut"' in a["corps"] and "prospection" not in a["handle"]
+    if formulaire:
+        a = a | {"corps": a["corps"].replace('"/#haut"', '"#demande"').replace(" en trois questions</a>", " en deux lignes</a>")}
     t = lire("theme/templates/article.nv.liquid")
     url = "/blogs/blog/" + a["handle"]
     desc = a["desc"] or texte(a["resume"])[:158]
@@ -283,11 +296,29 @@ def page_article(a, tous):
     minutes = max(1, len(texte(a["corps"]).split()) // 220)
     t = re.sub(r"\{\{\s*article\.content \| strip_html.*?\}\}", str(minutes), t)
     t = re.sub(r"\{% if article\.excerpt != blank %\}(.*?)\{% endif %\}", lambda m: m.group(1).replace("{{ article.excerpt | strip_html }}", html.escape(texte(a["resume"]))), t, flags=re.S)
+    if formulaire:
+        t = t.replace('<div class="aut">', formulaire_article(a) + '\n  <div class="aut">', 1)
+        t = t.replace("</body>", '<script src="/assets/nv-contact.js" defer></script>\n</body>', 1)
     faq = faq_article(a["corps"])
     if faq:
         bloc = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in faq]}
         t = t.replace("</head>", '<script type="application/ld+json">%s</script>\n</head>' % json.dumps(bloc, ensure_ascii=False), 1)
     return liquid(t, url)
+
+
+def formulaire_article(a):
+    """Le lecteur décrit son besoin sans quitter l'article. id « cf » : le QG range la demande dans « outil sur mesure »."""
+    return ('<section class="dem" id="demande"><h2>Et chez vous, ça se passe comment<span class="dot"> ?</span></h2>'
+            '<p>Décrivez votre problème en deux lignes. Aurélien vous répond par mail sous 24 h ouvrées : ce qu\'on ferait, et à quel prix.</p>'
+            '<form id="cf"%s data-merci="C\'est noté. Votre réponse arrive par mail sous 24 h ouvrées. Pensez à regarder dans vos indésirables.">'
+            '<input type="hidden" name="contact[Demande]" value="Article : %s">'
+            '<label for="d-txt">Votre problème</label><textarea id="d-txt" name="contact[body]" placeholder="Exemple : je refais tout à la main quand un client change d\'avis." required maxlength="900"></textarea>'
+            '<label for="d-mail">Votre email</label><input id="d-mail" type="email" name="contact[email]" autocomplete="email" required>'
+            '<button class="btn" type="submit">Envoyer ma demande</button><p class="mini">Vos coordonnées servent seulement à vous répondre.</p></form></section>'
+            '<style>.dem{background:var(--white);border:1px solid var(--hair);border-radius:22px;padding:28px;margin:34px 0 10px;scroll-margin-top:90px}.dem h2{margin:0 0 8px;font-size:26px;line-height:1.2}.dem p{margin:0 0 16px;font-size:16px}'
+            '.dem form{display:grid;gap:8px}.dem label{font-weight:600;font-size:15px}.dem textarea,.dem input[type=email]{width:100%%;box-sizing:border-box;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid rgba(72,39,25,.5);border-radius:14px;padding:13px 15px;margin-bottom:8px}'
+            '.dem textarea{min-height:110px;resize:vertical}.dem .btn{justify-self:start;font-family:inherit;font-size:16px;padding:14px 24px;min-height:48px}.dem .mini{font-size:13px;margin:4px 0 0;color:var(--muted)}.dem .ok-msg{font-weight:600;padding:12px 0}@media(max-width:600px){.dem{padding:22px 18px}.dem .btn{justify-self:stretch;justify-content:center}}</style>'
+            % (ENTETE_FORM, html.escape(a["titre"][:70])))
 
 
 def faq_article(corps):
@@ -386,7 +417,7 @@ def pages_sites(sortie):
         ecrire(sortie, url, t)
         urls.append(url)
     # la page générale « Sites internet » liste aussi les pages métier et ville
-    general = sortie / "pages/site-internet/index.html"
+    general = sortie / "pages/site-internet.html"
     if general.exists() and donnees:
         g = general.read_text(encoding="utf-8")
         g = g.replace('<section class="end"', liens({"url": "/pages/site-internet"}) + '\n  <section class="end"', 1).replace("</style>", CSS_SITES + "</style>", 1)
