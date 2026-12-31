@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#F3F6FA">
+
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/nv-favicon-48.png">
+<link rel="apple-touch-icon" href="/assets/nv-apple-touch.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F6FA;--bg2:#E9EEF5;--white:#FFF;--ink:#482719;--muted:rgba(72,39,25,.78);--soft:rgba(72,39,25,.78);--hair:rgba(72,39,25,.12);--hair-2:rgba(72,39,25,.07);--orange:#FF681F;--rose:#FF9EBC;--rose-s:#FFE6EE;--jaune-s:#FFF2D0;--bleu-s:#DFE7FF;--t:'Space Grotesk','DM Sans',system-ui,sans-serif;--b:'DM Sans',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;--e:cubic-bezier(.22,.61,.36,1);}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;color-scheme:only light;}
+body{background:var(--bg);color:var(--ink);font-family:var(--b);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+a{color:inherit;}
+b,strong{font-weight:600;}
+h1,h2,h3{font-family:var(--t);font-weight:700;letter-spacing:-.02em;line-height:1.12;}
+.wrap{max-width:760px;margin:0 auto;padding:0 28px;}
+.wide{max-width:1180px;}
+.dot{color:var(--orange);}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;padding:13px 22px;border-radius:100px;background:var(--orange);color:var(--ink);border:0;cursor:pointer;text-decoration:none;transition:background .3s,box-shadow .35s;}
+.btn:hover{background:#FF7A3A;box-shadow:0 12px 28px -14px rgba(255,104,31,.7);}
+header{position:sticky;top:0;z-index:50;background:rgba(243,246,250,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--hair-2);}
+header .wrap{max-width:1180px;display:flex;justify-content:space-between;align-items:center;height:62px;}
+.brand{font-family:var(--t);font-weight:700;font-size:20px;letter-spacing:-.03em;text-decoration:none;}
+header .rt{display:flex;gap:18px;align-items:center;font-size:13.5px;font-weight:500;}
+header .rt a{color:var(--muted);text-decoration:none;}
+header .rt a:hover{color:var(--ink);}
+header .rt a.btn{color:var(--ink);padding:9px 16px;font-size:13px;}
+.bc{font-size:12.5px;color:var(--soft);padding:22px 0 0;}
+.bc a{color:var(--soft);text-decoration:none;}
+.bc a:hover{color:var(--orange);}
+.hd{padding:16px 0 26px;}
+.hd h1{font-size:clamp(28px,4.2vw,44px);margin-bottom:14px;}
+.lead{font-size:18px;color:var(--muted);}
+.meta{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--soft);margin-top:14px;}
+.meta span+span::before{content:'·';margin-right:14px;}
+.cover{margin:6px 0 10px;border-radius:20px;overflow:hidden;background:var(--bg2);}
+.cover img{display:block;width:100%;height:auto;}
+.rte{padding:22px 0 10px;font-size:17px;}
+.rte h2{font-size:clamp(22px,2.5vw,27px);margin:38px 0 12px;}
+.rte h3{font-size:18px;margin:26px 0 8px;}
+.rte p{margin-bottom:16px;color:rgba(72,39,25,.82);}
+.rte p strong,.rte li strong{color:var(--ink);}
+.rte ul,.rte ol{margin:0 0 18px;padding-left:0;list-style:none;}
+.rte li{position:relative;padding-left:18px;margin-bottom:9px;color:rgba(72,39,25,.82);}
+.rte li::before{content:'';position:absolute;left:0;top:11px;width:6px;height:6px;border-radius:50%;background:var(--orange);}
+.rte a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--orange);}
+.rte img{max-width:100%;height:auto;border-radius:16px;margin:10px 0;}
+.rte table{width:100%;border-collapse:collapse;margin:8px 0 22px;font-size:15px;display:block;overflow-x:auto;}
+.rte th,.rte td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--hair);}
+.rte th{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600;}
+.rte tr:first-child td{font-weight:600;color:var(--ink);}
+.rte blockquote{background:var(--rose-s);border-radius:16px;padding:20px 22px;margin:22px 0;font-size:16px;}
+.rte blockquote p:last-child{margin-bottom:0;}
+.aut{display:flex;gap:14px;align-items:center;background:var(--white);border:1px solid var(--hair-2);border-radius:18px;padding:18px 20px;margin:30px 0 10px;}
+.aut .mono{width:46px;height:46px;border-radius:14px;background:var(--rose);display:grid;place-items:center;font-family:var(--t);font-weight:700;font-size:22px;flex:none;}
+.aut .mono i{color:var(--orange);font-style:normal;}
+.aut p{font-size:14px;color:var(--muted);}
+.aut b{color:var(--ink);}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.post{background:var(--white);border:1px solid var(--hair-2);border-radius:18px;padding:22px;text-decoration:none;display:flex;flex-direction:column;gap:10px;transition:transform .35s var(--e),box-shadow .35s var(--e);}
+.post:hover{transform:translateY(-3px);box-shadow:0 22px 40px -28px rgba(72,39,25,.35);}
+.post small{font-size:12px;color:var(--soft);letter-spacing:.04em;}
+.post b{font-family:var(--t);font-size:18px;line-height:1.25;}
+.post span{font-size:14px;color:var(--muted);flex:1;}
+.post em{font-style:normal;font-size:13px;font-weight:600;color:#C94A0E;}
+.pag{display:flex;justify-content:center;gap:10px;margin:30px 0;font-size:14px;}
+.pag a,.pag span{padding:8px 14px;border-radius:100px;background:var(--white);text-decoration:none;}
+.more{padding:40px 0 10px;}
+.more h2{font-size:clamp(20px,2.4vw,26px);margin-bottom:16px;}
+.ct{background:var(--bg2);margin-top:44px;padding:48px 0 52px;}
+.ct h2{font-size:clamp(22px,2.6vw,30px);margin-bottom:10px;}
+.ct p{color:var(--muted);margin-bottom:20px;}
+footer{background:var(--bg2);padding:30px 0;border-top:1px solid var(--hair);}
+footer .wrap{max-width:1180px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:var(--muted);}
+footer a{color:var(--muted);text-decoration:none;}
+footer a:hover{color:var(--orange);}
+footer .lk{display:flex;gap:18px;flex-wrap:wrap;}
+@media (max-width:860px){.posts{grid-template-columns:1fr 1fr;}}
+@media (max-width:620px){.wrap{padding:0 20px;}.posts{grid-template-columns:1fr;}header .rt a:not(.btn){display:none;}.rte{font-size:16px;}footer .lk a{padding:6px 0;}}
+</style>
+
+<title>Prix de la gestion d&#x27;une boutique en ligne · Novyance</title>
+<meta name="description" content="Suivi technique, référencement, gestion complète : ce que paie une petite boutique en ligne chaque mois, et comment comparer deux devis.">
+<meta property="og:title" content="Prix de la gestion d&#x27;une boutique en ligne">
+<meta property="og:description" content="Suivi technique, référencement, gestion complète : ce que paie une petite boutique en ligne chaque mois, et comment comparer deux devis.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://novyance.fr/blogs/blog/prix-gestion-boutique-en-ligne">
+<meta property="og:image" content="https://novyance.fr/assets/nv-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://novyance.fr/blogs/blog/prix-gestion-boutique-en-ligne">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":"Combien coûte la gestion d'une boutique en ligne ?","description":"Suivi technique, référencement, gestion complète : ce que paie une petite boutique en ligne chaque mois, et comment comparer deux devis.","datePublished":"2026-12-31T09:00:00+01:00","dateModified":"2026-12-31T09:00:00+01:00","image":"https://novyance.fr/assets/nv-og.png","mainEntityOfPage":"https://novyance.fr/blogs/blog/prix-gestion-boutique-en-ligne","author":{"@type":"Person","name":"Aurélien Ruotte","url":"https://novyance.fr/pages/a-propos"},"publisher":{"@type":"Organization","name":"Novyance","url":"https://novyance.fr/","logo":{"@type":"ImageObject","url":"https://novyance.fr/assets/nv-apple-touch.png"}}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://novyance.fr/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://novyance.fr/blogs/blog"},{"@type":"ListItem","position":3,"name":"Combien coûte la gestion d'une boutique en ligne ?","item":"https://novyance.fr/blogs/blog/prix-gestion-boutique-en-ligne"}]}
+</script>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Un pourcentage des ventes ou de la marge ?", "acceptedAnswer": {"@type": "Answer", "text": "La marge est plus juste quand vos produits rapportent peu : vous payez sur ce qui vous reste, pas sur ce que vous encaissez. Faites écrire le calcul au devis, avec le coût de chaque produit ou de chaque famille. Sinon, il se discute chaque mois."}}, {"@type": "Question", "name": "Un indépendant ou une agence ?", "acceptedAnswer": {"@type": "Answer", "text": "L'indépendant est souvent plus souple et vous parlez à la personne qui fait. L'agence a plus de bras. Demandez dans les deux cas qui remplace en cas d'absence."}}, {"@type": "Question", "name": "Faut-il refaire la boutique avant ?", "acceptedAnswer": {"@type": "Answer", "text": "Pas toujours. Si la commande passe bien sur téléphone, commencez par les fiches et les pages les plus vues."}}, {"@type": "Question", "name": "Combien coûte la création ?", "acceptedAnswer": {"@type": "Answer", "text": "Chez nous, une boutique démarre à 690 €. Le détail est sur la page création de site e-commerce . Pour un prix sur votre cas, voir la page gestion e-commerce . Pour savoir quoi faire chaque mois, lisez ce qu'il faut suivre dans une boutique . Et pour être mieux trouvé, voir le référencement Shopify ."}}]}</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="/" class="brand">novyance<span class="dot">.</span></a>
+    <div class="rt">
+      <a href="/pages/prospection-automatisee">Prospection</a>
+      <a href="/pages/gestion-e-commerce">E-commerce</a>
+      <a href="/pages/outils-metier">Outils</a>
+      <a href="/pages/site-internet">Sites</a>
+      <a href="/pages/automatisation-ia-entreprise">Automatisation et IA</a>
+      <a href="/pages/apporteurs-affaires">Apporteurs d'affaires</a>
+      <a href="/blogs/blog">Blog</a>
+      <a href="/#appel" class="btn">Parlons-en</a>
+      
+<button class="nvb" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nvm"><i></i><i></i><i></i></button>
+<nav class="nvm" id="nvm" aria-label="Menu">
+  <a href="/">Accueil</a>
+  <a href="/pages/prospection-automatisee">Prospection<small>On cherche vos clients professionnels</small></a>
+  <a href="/pages/gestion-e-commerce">E-commerce<small>On crée et on gère votre boutique en ligne</small></a>
+  <a href="/pages/site-internet">Sites internet<small>À partir de 400 €, en ligne en 10 jours ouvrés</small></a>
+  <a href="/pages/outils-metier">Outils sur mesure<small>À partir de 590 €, puis 89 € par mois</small></a>
+  <a href="/pages/automatisation-ia-entreprise">Automatisation et IA<small>Ce qui se répète, on l'automatise</small></a>
+  <a href="/pages/nos-services">Tous nos services<small>La liste complète, avec les prix</small></a>
+  <a href="/blogs/blog">Blog</a>
+  <div class="nvm-ct">
+    <a href="tel:+33786523681" class="nvm-tel">07 86 52 36 81</a>
+    <a href="https://wa.me/33786523681?text=Bonjour%20Aur%C3%A9lien%2C%20je%20vous%20%C3%A9cris%20depuis%20novyance.fr.%20Mon%20besoin%20%3A%20" target="_blank" rel="noopener" data-goatcounter-click="clic-whatsapp" class="nvm-tel">WhatsApp</a>
+    <a href="/#appel" class="nvm-go">Parlons-en</a>
+  </div>
+</nav>
+<style>
+  .nvb{display:none;width:44px;height:44px;flex:0 0 44px;border-radius:14px;border:1px solid rgba(72,39,25,.14);background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;padding:0;margin-left:8px;}
+  .nvb i{display:block;width:18px;height:2px;border-radius:2px;background:#482719;transition:transform .25s,opacity .25s;}
+  .nvb[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg);}
+  .nvb[aria-expanded="true"] i:nth-child(2){opacity:0;}
+  .nvb[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+  .nvm{display:none;}
+  @media (max-width:860px){
+    header .rt > a:not(.btn){display:none !important;}
+    .nvb{display:inline-flex;}
+    .nvm.open{display:block;position:fixed;top:68px;left:12px;right:12px;z-index:80;background:#fff;border:1px solid rgba(72,39,25,.08);border-radius:20px;box-shadow:0 30px 60px -30px rgba(72,39,25,.45);padding:8px;max-height:calc(100vh - 84px);max-height:calc(100dvh - 84px);overflow:auto;animation:nvm-in .2s ease both;}
+    .nvm a{display:block !important;padding:13px 16px !important;border-radius:12px;text-decoration:none;color:#482719 !important;font-weight:600;font-size:16px !important;line-height:1.3;}
+    .nvm a:active,.nvm a:hover{background:#F3F6FA;}
+    .nvm a small{display:block;font-weight:400;font-size:13px;color:rgba(72,39,25,.6);margin-top:2px;}
+    .nvm-ct{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px;border-top:1px solid rgba(72,39,25,.08);margin-top:6px;}
+    .nvm-ct a{text-align:center;border-radius:100px;padding:14px 10px !important;font-size:15px !important;}
+    .nvm-ct .nvm-tel{border:1px solid rgba(72,39,25,.14);}
+    .nvm-ct .nvm-go{background:#FF681F;}
+    @keyframes nvm-in{from{opacity:0;transform:translateY(-6px);}}
+  }
+</style>
+<script>
+  (function(){
+    var b = document.currentScript.parentNode.querySelector('.nvb'), m = document.getElementById('nvm');
+    if (!b || !m) return;
+    function poser(o){ m.classList.toggle('open', o); b.setAttribute('aria-expanded', o ? 'true' : 'false'); b.setAttribute('aria-label', o ? 'Fermer le menu' : 'Ouvrir le menu'); }
+    b.addEventListener('click', function(e){ e.stopPropagation(); poser(!m.classList.contains('open')); });
+    m.addEventListener('click', function(e){ if (e.target.closest('a')) poser(false); });
+    document.addEventListener('click', function(e){ if (m.classList.contains('open') && !m.contains(e.target)) poser(false); });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape') poser(false); });
+  })();
+</script>
+
+    </div>
+  </div>
+</header>
+
+<article class="wrap">
+  <div class="bc"><a href="/">Accueil</a> · <a href="/blogs/blog">Blog</a> · Combien coûte la gestion d&#x27;une boutique en ligne ?</div>
+  <div class="hd">
+    <h1>Combien coûte la gestion d&#x27;une boutique en ligne ?</h1>
+    <p class="lead">Suivi technique, référencement, gestion complète : ce que recouvre chaque prix, et comment comparer deux devis.</p>
+    <div class="meta"><span>Aurélien Ruotte</span><span>31/12/2026</span><span>3 min de lecture</span></div>
+  </div>
+  
+  <div class="rte"><p>Le <strong>prix de la gestion d'une boutique en ligne</strong> va de quelques dizaines d'euros à plusieurs centaines par mois. Ce n'est pas que certains exagèrent. Ils ne vendent pas la même chose sous le même mot.</p><blockquote><p><strong>En bref.</strong> Séparez trois choses : garder la boutique en marche, la faire trouver, et la faire vivre. Demandez un prix pour chacune. Ajoutez l'abonnement de la plateforme, les frais de paiement et la publicité, qui se paient à part.</p></blockquote><h2>Trois métiers sous un seul mot</h2><ul><li><strong>Le suivi technique.</strong> La boutique fonctionne, la commande passe, les pannes sont traitées.</li><li><strong>La visibilité.</strong> Les pages de collection, les fiches produits, le suivi dans Google.</li><li><strong>La gestion.</strong> Les produits, les offres de saison, les mails aux clients, le bilan.</li></ul><p>Chez nous, les trois sont réunis dans une seule offre, clé en main : <strong>à partir de 290 € par mois, plus un pourcentage de la marge, fixé au devis selon les produits</strong>. Ailleurs, demandez ce qui est compris, ligne par ligne. Dix produits qui changent peu et trois cents références de saison, ce n'est pas le même mois de travail.</p><h2>Ce qui s'ajoute, presque toujours</h2><ul><li><strong>L'abonnement de la plateforme.</strong> Pour Shopify, regardez la <a href="https://www.shopify.com/fr/tarifs" rel="noopener" target="_blank">page officielle des tarifs</a> : ils changent.</li><li><strong>Les frais de paiement</strong>, pris sur chaque commande.</li><li><strong>Les applications payantes.</strong> Faites-en la liste une fois par an. On en paie souvent une qui ne sert plus.</li><li><strong>La publicité.</strong> Le budget part chez Google ou Meta, pas chez votre prestataire. Il doit apparaître sur une ligne à part.</li></ul><h2>Le calcul avant de signer</h2><p>Partez de votre marge, pas de votre chiffre d'affaires. Un exemple, avec une marge de 50 %, une part fixe de 290 € et 20 % de la marge. À 3 000 € HT de ventes par mois, la marge est de 1 500 € et la gestion coûte 590 € : <strong>il reste 910 €, avant l'abonnement de la plateforme, les frais de paiement et la publicité.</strong> À 600 € de ventes, la marge est de 300 € et la gestion coûte 350 € : vous perdez de l'argent. Dans ce cas, attendez d'avoir plus de ventes ou commencez plus petit.</p><p>Posez aussi la question qui gêne : d'où viendront les acheteurs ? Une boutique mieux tenue vend davantage à ceux qui passent. Elle ne fait pas venir du monde toute seule.</p><h2>Comparer deux devis</h2><ul><li>Combien d'heures ou de tâches par mois, écrites noir sur blanc ?</li><li>Que se passe-t-il pour les heures en plus ?</li><li>La boutique, le nom de domaine et le fichier clients sont-ils à votre nom ?</li><li>Quel bilan recevez-vous, et avec quels chiffres ?</li><li>Quel engagement, quel préavis ?</li></ul><p>Méfiez-vous d'un devis qui promet un chiffre d'affaires. Demandez plutôt vos ventes de départ, notées ensemble, pour comparer honnêtement trois mois plus tard.</p><h2>Quand garder la gestion chez vous</h2><p>Si vous avez peu de produits, si vous aimez écrire à vos clients et si vous tenez une demi-journée fixe par mois, faites-le vous-même. Personne ne parle mieux de vos produits. Payez seulement ce que vous repoussez à chaque fois.</p><h2>Questions fréquentes</h2><h3>Un pourcentage des ventes ou de la marge ?</h3><p>La marge est plus juste quand vos produits rapportent peu : vous payez sur ce qui vous reste, pas sur ce que vous encaissez. Faites écrire le calcul au devis, avec le coût de chaque produit ou de chaque famille. Sinon, il se discute chaque mois.</p><h3>Un indépendant ou une agence ?</h3><p>L'indépendant est souvent plus souple et vous parlez à la personne qui fait. L'agence a plus de bras. Demandez dans les deux cas qui remplace en cas d'absence.</p><h3>Faut-il refaire la boutique avant ?</h3><p>Pas toujours. Si la commande passe bien sur téléphone, commencez par les fiches et les pages les plus vues.</p><h3>Combien coûte la création ?</h3><p>Chez nous, une boutique démarre à 690 €. Le détail est sur la page <a href="/pages/creation-site-e-commerce">création de site e-commerce</a>.</p><p>Pour un prix sur votre cas, voir la page <a href="/pages/gestion-e-commerce">gestion e-commerce</a>. Pour savoir quoi faire chaque mois, lisez <a href="/blogs/blog/gestion-boutique-en-ligne-externalisee">ce qu'il faut suivre dans une boutique</a>. Et pour être mieux trouvé, voir le <a href="/pages/referencement-shopify">référencement Shopify</a>.</p></div>
+  <div class="aut"><div class="mono">n<i>.</i></div><p><b><a href="/pages/a-propos">Aurélien Ruotte</a></b>, fondateur de Novyance à Lyon. <a href="/pages/prospection-automatisee">Il cherche des clients pour les petites entreprises</a>, <a href="/pages/gestion-e-commerce">gère des boutiques en ligne</a> et répond lui-même à chaque demande.</p></div>
+</article>
+<section class="wrap wide more"><h2>À lire aussi<span class="dot">.</span></h2><div class="posts"><a class="post" href="/blogs/blog/gestion-boutique-en-ligne-externalisee"><small>28/12/2026</small><b>Boutique en ligne : que faut-il faire chaque mois pour qu&#x27;elle vende ?</b><span>Une boutique ouverte puis laissée seule ne vend pas. La liste simple de ce qu&#x27;elle demande chaque mois, et ce que vous pouvez confier.</span><em>Lire l'article →</em></a><a class="post" href="/blogs/blog/prix-logiciel-sur-mesure-tpe"><small>15/10/2026</small><b>Combien coûte un logiciel sur mesure pour une TPE en 2026 ?</b><span>Développement en agence, logiciel du marché ou outil sur mesure en abonnement : trois façons de payer un outil pour une TPE, avec des montants très</span><em>Lire l'article →</em></a><a class="post" href="/blogs/blog/prix-site-internet-artisan"><small>25/09/2026</small><b>Combien coûte un site internet pour un artisan en 2026 ?</b><span>De 0 à 5 000 € selon qui le fait. Ce que vous payez vraiment, ce qui est inutile, et le seul critère qui compte :</span><em>Lire l'article →</em></a></div></section>
+<footer class="pied"><style>.pied{padding:48px 0 32px;font-size:14px}.pied .wrap{display:block;border-top:0}.pied nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 28px}.pied b{display:block;font-size:15px;margin-bottom:8px}.pied ul{list-style:none;margin:0;padding:0}.pied li{margin:0;padding:0}.pied a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;min-height:32px;line-height:1.3}.pied a:hover{text-decoration:underline;color:inherit}.pied .bas{margin:32px 0 0;padding-top:18px;border-top:1px solid color-mix(in srgb,currentColor 25%,transparent);font-size:13px;line-height:2}@media (max-width:860px){.pied nav{grid-template-columns:repeat(2,minmax(0,1fr))}.pied a{min-height:40px}}</style><div class="wrap"><nav aria-label="Toutes les pages"><div><b>Trouver des clients</b><ul><li><a href="/pages/prospection-automatisee">Agence de prospection B2B</a></li><li><a href="/pages/agence-prospection-b2b-lyon">Prospection à Lyon</a></li><li><a href="/pages/commercial-externalise">Commercial externalisé</a></li><li><a href="/pages/trouver-des-revendeurs">Trouver des revendeurs</a></li><li><a href="/pages/reponse-appels-offres">Réponse aux appels d'offres</a></li><li><a href="/pages/prospection-marque-blanche">Prospection pour les agences</a></li><li><a href="/pages/trouver-clients-climatisation">Clients en climatisation</a></li><li><a href="/pages/trouver-clients-entreprise-nettoyage">Contrats de nettoyage</a></li><li><a href="/pages/trouver-clients-production-video">Clients en vidéo</a></li></ul></div><div><b>Vendre en ligne</b><ul><li><a href="/pages/gestion-e-commerce">Gestion e-commerce</a></li><li><a href="/pages/creation-site-e-commerce">Création de site e-commerce</a></li><li><a href="/pages/agence-e-commerce-lyon">Agence e-commerce à Lyon</a></li><li><a href="/pages/agence-shopify-lyon">Agence Shopify à Lyon</a></li><li><a href="/pages/referencement-shopify">Référencement Shopify</a></li><li><a href="/pages/fiches-produits-shopify">Fiches produits Shopify</a></li><li><a href="/pages/vendre-sur-amazon">Vendre sur Amazon</a></li></ul></div><div><b>Gagner du temps</b><ul><li><a href="/pages/gestion-revendeurs">Gestion des revendeurs</a></li><li><a href="/pages/sav-externalise">SAV externalisé</a></li><li><a href="/pages/logiciel-relance-devis">Relance de devis</a></li><li><a href="/pages/avis-google-et-relance-clients">Avis Google et relance clients</a></li><li><a href="/pages/facture-electronique-tpe">Facture électronique</a></li><li><a href="/pages/dossier-rge">Dossier RGE</a></li><li><a href="/pages/formation-ia-entreprise-lyon">Formation IA à Lyon</a></li><li><a href="/pages/logiciel-traiteur">Logiciel pour traiteur</a></li><li><a href="/pages/outils-metier">Outils sur mesure</a></li><li><a href="/pages/automatisation-ia-entreprise">Automatisation et IA</a></li></ul></div><div><b>Novyance</b><ul><li><a href="/pages/nos-services">Tous nos services</a></li><li><a href="/pages/site-internet">Sites internet</a></li><li><a href="/pages/a-propos">Qui est Novyance</a></li><li><a href="/blogs/blog">Blog</a></li><li><a href="/pages/apporteurs-affaires">Devenir apporteur d'affaires</a></li><li><a href="mailto:contact@novyance.fr">contact@novyance.fr</a></li><li><a href="tel:+33786523681">07 86 52 36 81</a></li><li><a href="https://wa.me/33786523681?text=Bonjour%20Aur%C3%A9lien%2C%20je%20vous%20%C3%A9cris%20depuis%20novyance.fr.%20Mon%20besoin%20%3A%20" target="_blank" rel="noopener" data-goatcounter-click="clic-whatsapp">WhatsApp</a></li></ul></div></nav><p class="bas">Novyance, Lyon 7e · SIRET 940 553 043 00032 · TVA non applicable, art. 293 B du CGI · <a href="/pages/mentions-legales">Mentions légales</a> · <a href="/pages/cgv">CGV</a> · <a href="/pages/confidentialite">Confidentialité</a></p></div></footer>
+
+<script data-goatcounter="https://novyance.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
