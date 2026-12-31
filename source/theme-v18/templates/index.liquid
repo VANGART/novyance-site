@@ -473,7 +473,7 @@ dialog .x{position:absolute;top:14px;right:16px;border:0;background:none;font-si
     <div class="wrap une-g">
       <div>
         <h1>On cherche vos clients. <em>Vous allez au rendez&#8209;vous.</em></h1>
-        <p class="lead">On trouve les entreprises qui peuvent acheter chez vous, on leur écrit en votre nom et on les relance. À la commission, on gagne surtout quand vous vendez.</p>
+        <p class="lead">Pour les entreprises qui vendent à d'autres entreprises. On trouve celles qui peuvent acheter chez vous, on leur écrit en votre nom et on les relance. À la commission, on gagne surtout quand vous vendez.</p>
         {% form 'contact', id: 'f-demo', class: 'hero-form' %}<input type="hidden" name="contact[Demande]" value="Exemple sous 24 h (haut de page)"><label for="d-site" hidden>Adresse de votre site</label><input id="d-site" name="contact[Site]" placeholder="votre-site.fr" autocomplete="url" inputmode="url" required><label for="d-mail" hidden>Votre email</label><input id="d-mail" type="email" name="contact[email]" placeholder="Votre email" autocomplete="email" required><button class="btn" type="submit">Recevoir mon exemple sous 24 h</button><div class="hp" aria-hidden="true"><label for="f-demo-hp">Ne pas remplir</label><input type="text" id="f-demo-hp" name="_gotcha" tabindex="-1" autocomplete="off"></div>{% if form.errors %}<div class="ok-msg err">Une erreur s'est produite. Vérifiez votre adresse email, ou écrivez à contact@novyance.fr.</div>{% endif %}{% endform %}
         <p class="hero-note">Sous 24 h : une vraie entreprise à contacter et le mail qu'elle recevrait.</p>
         <p class="repond"><img src="{{ 'nv-aurelien-avatar.svg' | asset_url }}" alt="" width="60" height="60"><span><b>C'est Aurélien qui vous répond</b>Fondateur de Novyance, à Lyon</span></p>
@@ -725,7 +725,7 @@ Hélène, Domaine de Morvalle</div>
         .then(function(r){ return r.json().then(function(d){ return { ok:r.ok, d:d }; }); })
         .then(function(r){
           btn.disabled = false; ok.hidden = false; setTimeout(function(){ ok.scrollIntoView({block:'center', behavior:'smooth'}); }, 60);
-          if(r.ok){ ok.innerHTML = '<p><b>C’est noté pour ' + site.replace(/[<>&"]/g,'') + '.</b> Votre exemple arrive par mail sous 24 h : un vrai prospect, le mail qu’il recevrait et vos premières cibles. Pensez à regarder dans vos indésirables.</p>'; f.reset(); }
+          if(r.ok){ ok.innerHTML = '<p><b>C’est noté pour ' + site.replace(/[<>&"]/g,'') + '.</b> Votre exemple arrive par mail sous 24 h : un vrai prospect, le mail qu’il recevrait et vos premières cibles. Pensez à regarder dans vos indésirables.</p>'; f.reset(); try{ if(window.goatcounter && goatcounter.count) goatcounter.count({ path:'formulaire-exemple', title:location.pathname, event:true }); }catch(err){} }
           else { ok.textContent = r.d.erreur || 'Une erreur s’est produite. Écrivez à contact@novyance.fr ou appelez le 07 86 52 36 81.'; }
         })
         .catch(function(){ btn.disabled = false; ok.hidden = false; setTimeout(function(){ ok.scrollIntoView({block:'center', behavior:'smooth'}); }, 60); ok.textContent = 'La demande n’est pas partie. Écrivez à contact@novyance.fr ou appelez le 07 86 52 36 81.'; });

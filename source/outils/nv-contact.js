@@ -29,11 +29,14 @@
       fetch(ex ? f.action.replace(/contact$/, "exemple") : f.action, { method: "POST", headers: { "content-type": "application/json" },
         body: JSON.stringify(ex ? { action: "demande", site: champs.Site, email: champs.email, source: ex, hp: "" }
           : { formulaire: f.id, page: location.pathname, champs: champs }) })
-        .then(function (r) { if (!r.ok) throw new Error("erreur"); f.reset(); montrer(f, true); })
+        .then(function (r) { if (!r.ok) throw new Error("erreur"); f.reset(); montrer(f, true); compter("formulaire-" + (ex ? "exemple" : f.id)); })
         .catch(function () { montrer(f, false); })
         .then(function () { if (bouton) bouton.disabled = false; });
     });
   });
+  /* mesure sans cookie : un formulaire envoyé ou un clic sur le téléphone compte comme un événement GoatCounter */
+  function compter(nom) { try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: nom, title: location.pathname, event: true }); } catch (e) {} }
+  [].forEach.call(document.querySelectorAll('a[href^="tel:"]'), function (a) { a.addEventListener("click", function () { compter("clic-telephone"); }); });
   function montrer(f, ok) {
     var cible = ok && MERCI[f.id] && document.getElementById(MERCI[f.id]);
     if (cible) { cible.hidden = false; return; }
