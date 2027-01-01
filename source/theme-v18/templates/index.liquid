@@ -742,6 +742,23 @@ input:focus,textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 
 .vit-m{margin-top:16px}.vit-m b{margin-right:8px;color:var(--ink)}
 @media (max-width:760px){.vit-e{height:520px}.vp-hc{max-width:100%}.vp-art::after{opacity:.35;width:56%;right:-10%}.vp-f,.vp-g>div{grid-template-columns:minmax(0,1fr)}.vp-p ol{grid-template-columns:repeat(2,minmax(0,1fr))}.vp-g figure i{aspect-ratio:16/8}.vit-b em{display:none}}
 @media (prefers-reduced-motion:reduce){.vit-e{overflow:auto}.vit-e.vue .vit-p{animation:none}}
+
+/* v6 : sur mesure en haut de page */
+.sm{position:relative;overflow:hidden;padding:clamp(22px,2.6vw,34px);border-radius:28px;background:var(--ink);color:#fff;box-shadow:0 50px 90px -50px rgba(72,39,25,.7)}
+.sm::before{content:"";position:absolute;right:-30%;top:-30%;width:90%;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,var(--accent),transparent);opacity:.45;pointer-events:none}
+.sm>*{position:relative}.sm-h{display:flex;align-items:center;gap:10px;font:700 clamp(26px,2.8vw,36px)/1.05 var(--f-display);letter-spacing:-.03em}
+.sm-h .vif{width:10px;height:10px;border-radius:50%;background:var(--accent);flex:none}
+.sm-t{margin-top:10px;font-size:15.5px;line-height:1.45;color:rgba(255,255,255,.8);max-width:38ch}
+.sm ol{list-style:none;margin:18px 0 0;padding:0;counter-reset:s}
+.sm li{counter-increment:s;border-top:1px solid rgba(255,255,255,.16)}
+.sm li a{display:grid;grid-template-columns:34px minmax(0,1fr) 20px;align-items:center;gap:2px 6px;padding:12px 0;color:#fff;text-decoration:none;transition:padding .25s}
+.sm li a::before{content:"0" counter(s);grid-row:1/3;font:700 12.5px/1 var(--f-display);color:var(--rose)}
+.sm li a::after{content:"";grid-column:3;grid-row:1/3;width:9px;height:9px;border-right:2px solid var(--accent);border-top:2px solid var(--accent);transform:rotate(45deg);transition:transform .25s}
+.sm li b{font:700 17px/1.2 var(--f-display);letter-spacing:-.01em}.sm li span{grid-column:2;font-size:13.5px;color:rgba(255,255,255,.66)}
+.sm li a:hover{padding-left:8px}.sm li a:hover::after{transform:translateX(4px) rotate(45deg)}
+.sm-b{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-top:6px;padding-top:16px;border-top:1px solid rgba(255,255,255,.16);font-size:13.5px;color:rgba(255,255,255,.75)}
+.sm-b a{padding:10px 16px;border-radius:99px;background:#fff;color:var(--ink);font-weight:700;text-decoration:none}
+.envoi{padding-block:clamp(56px,7vw,100px)}.envoi .sec-head{margin:0}
 </style>
 {{ content_for_header }}
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "OfferCatalog", "name": "Services de Novyance", "url": "https://novyance.fr/#aussi", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Prospection commerciale à la commission", "description": "Recherche d'entreprises clientes, mails écrits en votre nom, relances et prise de rendez-vous.", "url": "https://novyance.fr/pages/prospection-automatisee", "provider": {"@type": "Organization", "name": "Novyance", "url": "https://novyance.fr"}, "areaServed": "FR"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Création de site internet, vitrine ou marchand", "description": "Site clair et rapide, lisible sur téléphone, avec commande en ligne si besoin.", "url": "https://novyance.fr/pages/site-internet", "provider": {"@type": "Organization", "name": "Novyance", "url": "https://novyance.fr"}, "areaServed": "FR"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Gestion de boutique en ligne", "description": "Fiches produits, mises à jour, commandes et revendeurs, chaque mois.", "url": "https://novyance.fr/pages/gestion-e-commerce", "provider": {"@type": "Organization", "name": "Novyance", "url": "https://novyance.fr"}, "areaServed": "FR"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Gestion des réseaux sociaux et du contenu", "description": "Ligne éditoriale et publications préparées chaque mois.", "url": "https://novyance.fr/pages/gestion-reseaux-sociaux", "provider": {"@type": "Organization", "name": "Novyance", "url": "https://novyance.fr"}, "areaServed": "FR"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Rédaction de dossiers : appel d'offres, RGE, facture électronique", "description": "Collecte des pièces et rédaction du dossier avec vous.", "url": "https://novyance.fr/pages/reponse-appels-offres", "provider": {"@type": "Organization", "name": "Novyance", "url": "https://novyance.fr"}, "areaServed": "FR"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Outils de gestion sur mesure", "description": "Devis, planning, suivi des clients, tableau de bord.", "url": "https://novyance.fr/pages/outils-metier", "provider": {"@type": "Organization", "name": "Novyance", "url": "https://novyance.fr"}, "areaServed": "FR"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "SAV externalisé", "description": "Réponses à vos clients, avec votre ton.", "url": "https://novyance.fr/pages/sav-externalise", "provider": {"@type": "Organization", "name": "Novyance", "url": "https://novyance.fr"}, "areaServed": "FR"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Avis Google et relance de devis", "description": "Demande d'avis au bon moment et relance des devis.", "url": "https://novyance.fr/pages/avis-google-et-relance-clients", "provider": {"@type": "Organization", "name": "Novyance", "url": "https://novyance.fr"}, "areaServed": "FR"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Automatisation et formation à l'IA", "description": "Automatisation des tâches répétitives et formation de l'équipe.", "url": "https://novyance.fr/pages/automatisation-ia-entreprise", "provider": {"@type": "Organization", "name": "Novyance", "url": "https://novyance.fr"}, "areaServed": "FR"}}]}</script>
@@ -783,11 +800,11 @@ input:focus,textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 
         <p class="repond"><img src="{{ 'nv-aurelien-portrait.jpg' | asset_url }}" alt="" width="60" height="60"><span><b>Aurélien Ruotte, fondateur</b>Réponse sous 24 h ouvrées, depuis Lyon</span></p>
         <div id="ok1" class="demo-out" hidden><p><b>C'est noté.</b> Votre exemple arrive par mail sous 24 h : un vrai prospect, le mail qu'il recevrait et vos premières cibles. Pensez à regarder dans vos indésirables.</p></div>
       </div>
-      <div class="labo" id="labo">
-        <p class="labo-h"><span class="vif" aria-hidden="true"></span><span data-pro>Ce qu'on envoie en votre nom</span><span data-part>Ce qu'on prépare pour vous</span></p>
-        <div class="labo-t" id="labo-t" role="tablist" aria-label="Ce qu'on prépare"></div>
-        <div class="labo-e" id="labo-e" role="tabpanel" aria-live="polite"></div>
-        <p class="labo-n"><span class="ex">Exemple fictif</span> Noms inventés. Le vôtre est écrit pour vous, et vous le relisez avant tout envoi.</p>
+      <div class="sm" id="sur-mesure">
+        <p class="sm-h"><span class="vif" aria-hidden="true"></span>Toujours sur mesure</p>
+        <p class="sm-t">Pas de formule toute faite. On part de votre métier, et on construit ce qu'il vous faut.</p>
+        <ol><li><a href="/pages/prospection-automatisee"><b>Trouver des clients</b><span>Prospection faite entreprise par entreprise</span></a></li><li><a href="/pages/site-internet"><b>Site internet, vitrine ou marchand</b><span>Clair, rapide, fait pour être trouvé</span></a></li><li><a href="/pages/gestion-e-commerce"><b>Vendre plus en ligne</b><span>Votre boutique tenue chaque mois</span></a></li><li><a href="/pages/reponse-appels-offres"><b>Dossiers et administratif</b><span>Appel d'offres, crédit d'impôt, aides</span></a></li><li><a href="/pages/gestion-reseaux-sociaux"><b>Réseaux sociaux et avis</b><span>Publications et avis Google</span></a></li><li><a href="/pages/outils-metier"><b>Outils, SAV et IA</b><span>Un outil fait pour votre façon de travailler</span></a></li></ol>
+        <p class="sm-b"><span>Chaque prix est écrit avant de commencer.</span><a href="/pages/nos-services">Tous nos services</a></p>
       </div>
     </div>
   </section>
@@ -850,6 +867,18 @@ input:focus,textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 
     </div>
   </section>
 
+  <section class="envoi" id="envoi">
+    <div class="wrap une-g">
+      <div class="sec-head"><p class="sur" data-pro>Du premier mail à la page</p><p class="sur" data-part>Un aperçu</p><h2 data-pro>Ce qu'on envoie en votre nom<span class="dot">.</span></h2><h2 data-part>Ce qu'on prépare pour vous<span class="dot">.</span></h2><p class="lead" data-pro>Un premier mail court, qui part d'un fait vrai. Une relance avec une page à son nom. Vous relisez tout avant le premier envoi.</p><p class="lead" data-part>Des exemples inventés, pour voir le ton. Le vôtre est écrit avec vos mots.</p></div>
+      <div class="labo" id="labo">
+        <p class="labo-h"><span class="vif" aria-hidden="true"></span><span data-pro>Ce qu'on envoie en votre nom</span><span data-part>Ce qu'on prépare pour vous</span></p>
+        <div class="labo-t" id="labo-t" role="tablist" aria-label="Ce qu'on prépare"></div>
+        <div class="labo-e" id="labo-e" role="tabpanel" aria-live="polite"></div>
+        <p class="labo-n"><span class="ex">Exemple fictif</span> Noms inventés. Le vôtre est écrit pour vous, et vous le relisez avant tout envoi.</p>
+      </div>
+    </div>
+  </section>
+
   <section id="travail" data-pro>
     <div class="wrap">
       <div class="sec-head"><h2>Comment ça marche</h2></div>
@@ -863,7 +892,7 @@ input:focus,textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 
 
   <section class="alt" id="tarif" data-pro>
     <div class="wrap">
-      <div class="sec-head"><h2>On gagne surtout quand vous vendez</h2></div>
+      <div class="sec-head"><h2>On gagne surtout quand vous vendez</h2><p class="lead">Ce sont des prix de départ. Chaque entreprise est différente : le vôtre est calculé pour vous et écrit avant de commencer.</p></div>
       <div class="formules">
         <div class="formule forte">
           <h3>À la commission</h3>
