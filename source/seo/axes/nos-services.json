@@ -3,11 +3,11 @@
  "axe": "services",
  "zone_ld": "FR",
  "lien": "Nos services",
- "title": "Tous nos services pour TPE et marques · Novyance",
- "description": "Trouver des clients, vendre en ligne, répondre à vos clients, préparer un dossier : tous nos services pour TPE et marques, avec leurs prix.",
+ "title": "Tous nos services, sur mesure, pour TPE et marques · Novyance",
+ "description": "Trouver des clients, site internet, vente en ligne, dossiers et appels d'offres, réseaux sociaux, outils et IA : des solutions construites pour votre entreprise.",
  "kick": "Nos services",
- "h1": "Dites-nous ce qui bloque. On s'en occupe",
- "lead": "Trouver des clients, être visible près de chez vous, vendre en ligne, gagner du temps. Expliquez votre problème avec vos mots : on vous dit ce qu'on ferait, et à quel prix.",
+ "h1": "Dites-nous ce qui bloque. On construit la solution",
+ "lead": "Pas de formule toute faite. On regarde votre métier, vos clients et votre façon de travailler, puis on construit ce qu'il vous faut. Le prix est écrit avant de commencer.",
  "pour": "Pour <b>les artisans</b>, <b>les commerces</b>, <b>les marques</b> et <b>les entreprises de services</b>.",
  "carte": {
   "titre": "Ce que vous recevez",
@@ -31,8 +31,8 @@
    ]
   ],
   "total": "Le prix",
-  "prix": "dès 190 €",
-  "suite": "puis 29 € par mois",
+  "prix": "sur mesure",
+  "suite": "écrit avant de commencer",
   "note": "Vous dites oui ou non. TVA non applicable, article 293 B du CGI."
  },
  "sommaire": [
@@ -209,6 +209,12 @@
      "/pages/facture-electronique-tpe",
      "Votre outil choisi, réglé et essayé avec vous.",
      "dès 290 €"
+    ],
+    [
+     "Crédit d'impôt, aide, subvention",
+     "#devis",
+     "On monte le dossier avec vous, pièces et calcul.",
+     "au devis"
     ]
    ]
   ],
@@ -245,7 +251,11 @@
  "faq": [
   [
    "Faut-il prendre plusieurs services ?",
-   "Non. Chaque service se prend seul et a son propre prix."
+   "Non. Chaque service se prend seul. On construit seulement ce dont vous avez besoin."
+  ],
+  [
+   "Pourquoi sur mesure ?",
+   "Parce que deux entreprises n'ont jamais le même besoin. On regarde votre situation, puis on écrit ce qu'on ferait et le prix, avant de commencer."
   ],
   [
    "Travaillez-vous hors de Lyon ?",
@@ -270,78 +280,178 @@
   "bouton": "Envoyer ma demande",
   "promesse": "Aurélien vous répond par mail sous 24 h ouvrées. Si ce n'est pas pour nous, il vous le dit."
  },
- "cas": [
+ "familles": [
   [
-   "Je manque de clients",
-   "On cherche les entreprises qui peuvent acheter chez vous, on leur écrit et on les relance, chaque mois.",
-   "Dès 190 € par mois pour une seule cible, dès 390 € avec les rendez-vous",
-   "/pages/prospection-automatisee",
-   "Je manque de clients. Mon métier et ma ville : ",
-   "C'est mon cas"
+   "Trouver des clients",
+   "Le plus demandé",
+   "On cherche les entreprises qui peuvent acheter chez vous, une par une. On leur écrit en votre nom, avec une page faite pour chacune. Vous savez qui l'a ouverte, et on relance au bon moment.",
+   [
+    [
+     "Prospection commerciale",
+     "/pages/prospection-automatisee"
+    ],
+    [
+     "Pour les agences, sous votre nom",
+     "/pages/prospection-marque-blanche"
+    ],
+    [
+     "Trouver des revendeurs",
+     "/pages/trouver-des-revendeurs"
+    ],
+    [
+     "Syndics",
+     "/pages/travailler-avec-les-syndics"
+    ],
+    [
+     "Mairies",
+     "/pages/artisans-mairies"
+    ],
+    [
+     "Commerces repris",
+     "/pages/commerces-repris"
+    ]
+   ],
+   "Je manque de clients. Ce que je vends, et à qui : ",
+   [
+    "Une recherche entreprise par entreprise",
+    "Une page à vos couleurs pour chaque prospect",
+    "Vous validez chaque message"
+   ]
   ],
   [
-   "Je veux vendre en ligne",
-   "Votre boutique est prête en une semaine maximum, une fois vos produits et vos photos réunis. Ensuite, on peut s'en occuper.",
-   "Dès 690 €",
-   "/pages/creation-site-e-commerce",
-   "Je veux vendre en ligne. Mes produits : ",
-   "C'est mon cas"
-  ],
-  [
-   "Mon site ne m'apporte rien",
-   "On refait un site clair, lisible sur téléphone, avec un moyen simple de vous joindre.",
-   "Dès 400 €",
-   "/pages/site-internet",
-   "Je veux refaire mon site. Son adresse : ",
-   "C'est mon cas"
-  ],
-  [
-   "Je n'ai pas le temps de publier",
-   "Vos réseaux sont tenus chaque mois : le plan, les publications, avec vos photos. Vous validez.",
-   "Dès 290 € par mois",
-   "/pages/gestion-reseaux-sociaux",
-   "Je veux qu'on tienne mes réseaux sociaux. Mon commerce et ma ville : ",
-   "C'est mon cas"
-  ],
-  [
-   "Mes devis restent sans réponse",
-   "Ils sont relancés avec vos mots, puis tout s'arrête dès que le client répond.",
-   "Dès 190 €, puis 29 € par mois",
-   "/pages/logiciel-relance-devis",
-   "Mes devis restent sans réponse. Nombre de devis par mois : ",
-   "C'est mon cas"
-  ],
-  [
-   "Je passe mon temps à répondre",
-   "On répond à vos clients ou à vos boutiques, avec vos règles et votre ton.",
-   "Dès 190 € par mois",
-   "/pages/sav-externalise",
-   "Je passe trop de temps à répondre à mes clients. Nombre de demandes par semaine : ",
-   "C'est mon cas"
-  ],
-  [
-   "J'ai un dossier à rendre",
-   "Appel d'offres, RGE, facture électronique : on réunit les pièces, on rédige et on relit avec vous.",
-   "Dès 290 €",
-   "/pages/reponse-appels-offres",
-   "J'ai un dossier à rendre. Lequel, et pour quelle date : ",
-   "C'est mon cas"
-  ],
-  [
-   "Je refais toujours les mêmes tâches",
-   "On construit un outil pour votre métier, ou on vous apprend à utiliser l'IA.",
-   "Dès 590 €",
-   "/pages/outils-metier",
-   "Je perds du temps sur une tâche qui revient : ",
-   "C'est mon cas"
-  ],
-  [
-   "C'est autre chose",
-   "Écrivez-le quand même. Si on sait le faire, vous recevez un prix. Sinon, on vous le dit.",
-   "Prix écrit avant de commencer",
+   "Site internet, vitrine ou marchand",
    "",
-   "Mon problème : ",
-   "Expliquer mon problème"
+   "Un site clair, rapide, lisible sur téléphone, pensé pour qu'on vous trouve sur Google et dans les réponses des IA. Avec la commande en ligne si vous vendez.",
+   [
+    [
+     "Site vitrine",
+     "/pages/site-internet"
+    ],
+    [
+     "Création de boutique",
+     "/pages/creation-site-e-commerce"
+    ],
+    [
+     "Boutique pour commerçant",
+     "/pages/boutique-en-ligne-commercant"
+    ]
+   ],
+   "Je veux un site ou une boutique en ligne. Mon activité : ",
+   []
+  ],
+  [
+   "Vendre plus en ligne",
+   "",
+   "Votre boutique tenue chaque mois : fiches, mises en avant, relances, Amazon, revendeurs. On est payés en partie sur ce que vous gagnez.",
+   [
+    [
+     "Gestion e-commerce",
+     "/pages/gestion-e-commerce"
+    ],
+    [
+     "Fiches produits",
+     "/pages/fiches-produits-shopify"
+    ],
+    [
+     "Vendre sur Amazon",
+     "/pages/vendre-sur-amazon"
+    ],
+    [
+     "Gestion des revendeurs",
+     "/pages/gestion-revendeurs"
+    ]
+   ],
+   "Je veux vendre plus en ligne. Ma boutique : ",
+   []
+  ],
+  [
+   "Dossiers et administratif",
+   "",
+   "Appel d'offres, crédit d'impôt, demande d'aide, label, facture électronique. On réunit les pièces, on rédige, on relit avec vous, et on tient la date.",
+   [
+    [
+     "Appel d'offres",
+     "/pages/reponse-appels-offres"
+    ],
+    [
+     "Dossier RGE",
+     "/pages/dossier-rge"
+    ],
+    [
+     "Facture électronique",
+     "/pages/facture-electronique-tpe"
+    ],
+    [
+     "Crédit d'impôt, aide, subvention",
+     "#f-exemple"
+    ]
+   ],
+   "J'ai un dossier à rendre. Lequel, et pour quelle date : ",
+   []
+  ],
+  [
+   "Réseaux sociaux et avis",
+   "",
+   "Le plan du mois, les publications avec vos photos, les avis Google demandés et répondus. Vous validez, on publie.",
+   [
+    [
+     "Réseaux sociaux",
+     "/pages/gestion-reseaux-sociaux"
+    ],
+    [
+     "Avis Google",
+     "/pages/avis-google-et-relance-clients"
+    ]
+   ],
+   "Je veux qu'on tienne mes réseaux ou mes avis. Mon commerce : ",
+   []
+  ],
+  [
+   "Outils, SAV et IA",
+   "",
+   "Un outil fait pour votre façon de travailler, des devis relancés tout seuls, vos clients qui ont une réponse, votre équipe formée à l'IA.",
+   [
+    [
+     "Outil sur mesure",
+     "/pages/outils-metier"
+    ],
+    [
+     "Relance de devis",
+     "/pages/logiciel-relance-devis"
+    ],
+    [
+     "SAV externalisé",
+     "/pages/sav-externalise"
+    ],
+    [
+     "Automatisation",
+     "/pages/automatisation-ia-entreprise"
+    ],
+    [
+     "Formation IA",
+     "/pages/formation-ia-entreprise-lyon"
+    ]
+   ],
+   "Je perds du temps sur : ",
+   []
+  ]
+ ],
+ "mesure": [
+  [
+   "On part de vous",
+   "Votre métier, vos clients, vos mots. Pas un modèle qu'on recopie."
+  ],
+  [
+   "Le prix est écrit avant",
+   "Vous recevez ce qu'on ferait, le prix et le délai. Vous dites oui ou non."
+  ],
+  [
+   "Vous validez tout",
+   "Rien ne part et rien n'est publié sans votre accord."
+  ],
+  [
+   "Une seule personne",
+   "Aurélien Ruotte suit votre dossier du début à la fin."
   ]
  ]
 }
