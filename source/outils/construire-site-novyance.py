@@ -472,7 +472,7 @@ def formulaire_exemple(x, url):
             '<label for="x-m" class="sr">Votre email</label><input id="x-m" type="email" name="contact[email]" placeholder="Votre email" autocomplete="email" required></div>'
             '<button class="btn" type="submit">%s</button><p class="mini">%s</p>'
             '<div class="hp" aria-hidden="true"><label for="x-hp">Ne pas remplir</label><input id="x-hp" name="_gotcha" tabindex="-1" autocomplete="off"></div></form>'
-            '<p class="exf-tel"><img src="/assets/nv-aurelien-avatar.svg" alt="" width="60" height="60"><span><b>C\'est Aurélien qui vous répond</b>Ou appelez-le : <a href="tel:+33786523681">07 86 52 36 81</a></span></p>'
+            '<p class="exf-tel"><img src="/assets/nv-aurelien-portrait.jpg" alt="Aurélien Ruotte" width="60" height="60" style="border-radius:50%%;object-fit:cover"><span><b>Aurélien Ruotte, fondateur</b>Ou appelez-le : <a href="tel:+33786523681">07 86 52 36 81</a></span></p>'
             % (ENTETE_FORM, ' data-exemple="%s"' % url.split("/")[-1][:40] if x.get("mode") == "exemple" else "", e(x["titre"]), e(x["titre"]), e(x["place"]),
                '<textarea id="x-c" name="contact[%s]" placeholder="%s" required maxlength="900"></textarea>' % (e(x["champ"]), e(x["place"])) if x.get("long") else
                '<input id="x-c" name="contact[%s]" placeholder="%s" required maxlength="300"%s>' % (e(x["champ"]), e(x["place"]), ' inputmode="url"' if x["champ"] == "Site" else ""), e(x["bouton"]), e(x["promesse"])))
@@ -579,7 +579,16 @@ def pages_axes(sortie):
         cas = ('<section class="cas"><div class="wrap"><h2>Vous vous reconnaissez ?</h2><ul>%s</ul></div></section>'
                % "".join('<li><h3>%s</h3><p>%s</p><p class="cas-p">%s</p><p class="cas-a"><a class="btn" href="#f-exemple" data-besoin="%s">%s</a>%s</p></li>'
                          % (e(q), e(r), e(p), e(m), e(b), '<a href="%s">En savoir plus<span class="sr"> : %s</span></a>' % (u, e(q)) if u else "") for q, r, p, u, m, b in d["cas"] if u not in ATTENTE)) if d.get("cas") else ""
-        main = top + cas + sommaire + demo + montre(d.get("montre")) + repere(d.get("repere")) + bloc + etapes + perim + faq + voisins
+        familles = ('<section class="fam"><div class="wrap"><p class="fam-s">Ce qu\'on fait</p><h2>Du plus demandé au plus pointu<span class="dot">.</span></h2><ol>%s</ol></div></section>'
+                    % "".join('<li>%s<h3>%s</h3><p>%s</p>%s<ul class="fam-l">%s</ul><p class="fam-a"><a class="btn" href="#f-exemple" data-besoin="%s">C\'est mon besoin</a></p></li>'
+                              % ('<em>%s</em>' % e(k) if k else "", e(n), e(x), '<ul class="fam-p">%s</ul>' % "".join("<li>%s</li>" % e(p) for p in pts) if pts else "",
+                                 "".join('<li><a href="%s">%s</a></li>' % (u, e(t)) for t, u in liens if u not in ATTENTE), e(m))
+                              for n, k, x, liens, m, pts in d["familles"])) if d.get("familles") else ""
+        mesure = ('<section class="mes"><div class="wrap"><h2>Toujours sur mesure<span class="dot">.</span></h2><ul>%s</ul></div></section>'
+                  % "".join("<li><b>%s</b>%s</li>" % (e(x), e(y)) for x, y in d["mesure"])) if d.get("mesure") else ""
+        if familles:
+            sommaire = sommaire.replace("Tous les services et leurs prix", "Un ordre d'idée des prix de départ")
+        main = top + cas + familles + mesure + sommaire + demo + montre(d.get("montre")) + repere(d.get("repere")) + bloc + etapes + perim + faq + voisins
         t = re.sub(r'<section class="top">.*(?=<section class="end")', lambda m: main + "\n  ", t, count=1, flags=re.S)
         t = re.sub(r'<h2>Votre devis, demain.*?</p>', lambda m: '<h2>Parlons-en<span class="dot">.</span></h2><p class="lead">Dites-nous en deux lignes ce que vous vendez et ce qui vous manque. Aurélien vous répond sous 24 h ouvrées.</p>', t, count=1, flags=re.S)
         t = t.replace("Recevoir mon devis sous 24 h", "Envoyer ma demande").replace('class="g">Devis sous 24 h', 'class="g">Écrire').replace("Votre devis arrive sous 24 h, par mail.", "Aurélien vous répond sous 24 h ouvrées.")
@@ -638,6 +647,26 @@ CSS_AXES = """
 .somm summary{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;cursor:pointer;list-style:none;font:700 23px/1.2 var(--f-display);color:var(--ink2)}.somm summary::-webkit-details-marker{display:none}
 .somm summary:after{content:"+";font-weight:500;font-size:30px;line-height:1;color:var(--accent-d)}.somm details[open] summary:after{content:"\\2212"}.somm summary:hover{color:var(--accent-d)}
 .somm ul{list-style:none;margin:0;padding:0 0 20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,64px)}
+.fam{padding:clamp(40px,6vw,88px) 0 0}.fam-s{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-d);margin:0 0 10px}
+.fam ol{list-style:none;margin:clamp(24px,3vw,40px) 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(12px,1.6vw,20px);counter-reset:f}
+.fam ol>li{counter-increment:f;grid-column:span 2;position:relative;display:flex;flex-direction:column;gap:12px;padding:clamp(22px,2.6vw,34px);border-radius:24px;background:var(--card);box-shadow:0 1px 0 rgba(72,39,25,.05),0 24px 50px -36px rgba(72,39,25,.45);transition:transform .25s}
+.fam ol>li:hover{transform:translateY(-4px)}.fam ol>li::before{content:"0" counter(f);font:700 14px/1 var(--f-display);color:var(--accent-d);letter-spacing:.06em}
+.fam ol>li:nth-child(2),.fam ol>li:nth-child(3){grid-column:span 3}
+.fam ol>li:first-child{grid-column:1/-1;background:var(--ink);color:#fff;padding:clamp(28px,4.4vw,64px);overflow:hidden;gap:16px}
+.fam ol>li:first-child::after{content:"";position:absolute;right:-8%;top:-40%;width:55%;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,var(--accent),transparent);opacity:.55;pointer-events:none}
+.fam ol>li:first-child::before{color:var(--rose)}.fam ol>li>*{position:relative}
+.fam h3{font:700 clamp(22px,2.3vw,28px)/1.1 var(--f-display);letter-spacing:-.02em;color:var(--ink2);margin:0}.fam ol>li>p{margin:0;color:var(--muted);line-height:1.5}
+.fam ol>li:first-child h3{font-size:clamp(34px,5.4vw,68px);color:#fff;letter-spacing:-.035em;max-width:14ch}.fam ol>li:first-child>p{color:rgba(255,255,255,.86);font-size:clamp(16px,1.5vw,19px);max-width:58ch}
+.fam em{position:absolute!important;top:clamp(22px,2.6vw,34px);right:clamp(22px,2.6vw,34px);font-style:normal;font-size:12.5px;font-weight:700;padding:7px 14px;border-radius:99px;background:var(--accent);color:#fff}
+.fam-p,.fam-l{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.fam-p li{padding:10px 16px;border-radius:14px;background:rgba(255,255,255,.1);font-size:14.5px;font-weight:600}.fam-p li::before{content:"✓ ";color:var(--rose)}
+.fam-l a{display:inline-flex;align-items:center;min-height:40px;padding:0 15px;border-radius:99px;box-shadow:inset 0 0 0 1.5px var(--line);font-size:14.5px;font-weight:600;color:var(--ink2);text-decoration:none;transition:background .2s,color .2s}
+.fam-l a:hover{background:var(--ink);color:#fff;box-shadow:none}.fam ol>li:first-child .fam-l a{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35)}.fam ol>li:first-child .fam-l a:hover{background:#fff;color:var(--ink)}
+.fam-a{margin-top:auto!important;padding-top:8px}.fam ol>li:not(:first-child) .fam-a .btn{background:none;color:var(--ink2);box-shadow:inset 0 0 0 1.5px var(--ink2)}.fam ol>li:not(:first-child) .fam-a .btn:hover{background:var(--ink2);color:#fff}
+.mes{padding:clamp(48px,6vw,88px) 0 0}.mes ul{list-style:none;margin:clamp(22px,3vw,36px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(18px,3vw,40px);border-top:2px solid var(--ink2)}
+.mes li{padding:22px 0;color:var(--muted);line-height:1.5}.mes li b{display:block;font:700 19px/1.2 var(--f-display);color:var(--ink2);margin-bottom:8px}
+@media (max-width:960px){.fam ol>li,.fam ol>li:nth-child(2),.fam ol>li:nth-child(3){grid-column:span 3}.mes ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.fam ol>li,.fam ol>li:nth-child(2),.fam ol>li:nth-child(3){grid-column:1/-1}.fam em{position:static!important;align-self:flex-start}.mes ul{grid-template-columns:minmax(0,1fr)}}
 .top{padding-block:clamp(28px,4.5vw,60px) clamp(20px,2.5vw,36px)}.cas{padding:clamp(20px,2.5vw,36px) 0 0}.cas ul{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,5vw,64px);border-top:2px solid var(--ink2)}
 .cas li{display:flex;flex-direction:column;padding:26px 0;border-bottom:1px solid var(--line)}.cas h3{font-size:clamp(22px,2.4vw,27px);color:var(--ink2)}.cas li p{margin:8px 0 0;color:var(--muted)}
 .cas li .cas-p{font-weight:600;color:var(--accent-d)}.cas li .cas-a{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;margin-top:auto;padding-top:18px}.cas-a a:not(.btn){color:var(--ink2);padding:10px 0}
