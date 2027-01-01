@@ -137,6 +137,7 @@ header.top .btn{min-height:42px;padding:0 18px;font-size:14px}
 .hero-form .btn{grid-column:1/-1}
 .hero-form{margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:700px}
 .hero-note{margin-top:14px;font-size:15px;color:var(--muted);max-width:60ch}
+.hero-part{margin:18px 0 22px;font-size:15px;color:var(--muted)}.hero-part a{font-weight:600;text-underline-offset:3px}
 .demo-out{margin-top:16px;max-width:700px;border-radius:var(--r-s);background:var(--card);border:1px solid var(--line);padding:16px 18px;font-size:15px;display:grid;gap:8px}
 .demo-out[hidden]{display:none}
 @media (max-width:960px){.hero-grid{grid-template-columns:1fr;align-items:start}.hero-form{grid-template-columns:1fr}}
@@ -474,6 +475,7 @@ dialog .x{position:absolute;top:14px;right:16px;border:0;background:none;font-si
       <div>
         <h1>On cherche vos clients. <em>Vous allez au rendez&#8209;vous.</em></h1>
         <p class="lead">On trouve les entreprises qui peuvent acheter chez vous, on leur écrit en votre nom et on les relance. À la commission, on gagne surtout quand vous vendez.</p>
+        <p class="hero-part">Vos clients sont des particuliers ? <a href="#aussi">Site, avis, commandes en ligne : c'est par ici</a></p>
         {% form 'contact', id: 'f-demo', class: 'hero-form' %}<input type="hidden" name="contact[Demande]" value="Exemple sous 24 h (haut de page)"><label for="d-site" hidden>Adresse de votre site</label><input id="d-site" name="contact[Site]" placeholder="votre-site.fr" autocomplete="url" inputmode="url" required><label for="d-mail" hidden>Votre email</label><input id="d-mail" type="email" name="contact[email]" placeholder="Votre email" autocomplete="email" required><button class="btn" type="submit">Recevoir mon exemple sous 24 h</button><div class="hp" aria-hidden="true"><label for="f-demo-hp">Ne pas remplir</label><input type="text" id="f-demo-hp" name="_gotcha" tabindex="-1" autocomplete="off"></div>{% if form.errors %}<div class="ok-msg err">Une erreur s'est produite. Vérifiez votre adresse email, ou écrivez à contact@novyance.fr.</div>{% endif %}{% endform %}
         <p class="hero-note">Sous 24 h : une vraie entreprise à contacter et le mail qu'elle recevrait.</p>
         <p class="repond"><img src="{{ 'nv-aurelien-avatar.svg' | asset_url }}" alt="" width="60" height="60"><span><b>C'est Aurélien qui vous répond</b>Fondateur de Novyance, à Lyon</span></p>
@@ -564,14 +566,15 @@ Hélène, Domaine de Morvalle</div>
 
   <section id="aussi">
     <div class="wrap">
-      <div class="sec-head"><h2>Un autre problème ? Écrivez-le</h2></div>
+      <div class="sec-head"><h2>Vos clients sont des particuliers ? On s'en occupe aussi</h2></div>
       <div class="autre">
         <ul class="aussi">
-          <li><a href="/pages/creation-site-e-commerce"><b>Je veux vendre en ligne</b><span>Votre boutique en une semaine maximum, une fois vos produits et vos photos prêts.</span></a></li>
+          <li><a href="/pages/site-internet"><b>Mon site ne m'apporte rien</b><span>On le refait : clair, lisible sur téléphone, avec votre numéro bien en vue. Dès 400 €.</span></a></li>
+          <li><a href="/pages/avis-google-et-relance-clients"><b>Mes clients ne laissent pas d'avis</b><span>On demande l'avis au bon moment et on prépare chaque réponse. Dès 79 € par mois.</span></a></li>
+          <li><a href="/pages/gestion-reseaux-sociaux"><b>Je n'ai pas le temps de publier</b><span>Vos réseaux tenus chaque mois, avec vos photos. Dès 290 € par mois.</span></a></li>
+          <li><a href="/pages/boutique-en-ligne-commercant"><b>Je veux prendre des commandes en ligne</b><span>Votre boutique en une semaine maximum, une fois vos produits et vos photos prêts. Dès 690 €.</span></a></li>
           <li><a href="/pages/sav-externalise"><b>Je passe mon temps à répondre</b><span>On répond à vos clients ou à vos boutiques, avec votre ton.</span></a></li>
-          <li><a href="/pages/site-internet"><b>Mon site ne m'apporte rien</b><span>On le refait : clair et lisible sur téléphone.</span></a></li>
           <li><a href="/pages/reponse-appels-offres"><b>J'ai un appel d'offres à rendre</b><span>On trie les pièces et on rédige avec vous.</span></a></li>
-          <li><a href="/pages/dossier-rge"><b>Mon RGE arrive à sa fin</b><span>On prépare le dossier et on le dépose avec vous.</span></a></li>
           <li><a href="/pages/nos-services"><b>Tous nos services</b><span>La liste complète, avec les prix.</span></a></li>
         </ul>
         {% form 'contact', id: 'f-besoin' %}<input type="hidden" name="contact[Demande]" value="Problème à régler (accueil)"><label for="b-txt">Quel est votre problème ?</label><textarea id="b-txt" name="contact[Besoin]" data-demande placeholder="Exemple : je passe mes soirées à répondre à mes clients." required maxlength="900"></textarea><label for="b-mail" hidden>Votre email</label><input id="b-mail" type="email" name="contact[email]" placeholder="Votre email" autocomplete="email" required><button class="btn" type="submit">Envoyer ma demande</button><p class="mini">Réponse d'Aurélien sous 24 h ouvrées : ce qu'on ferait, et à quel prix.</p><div class="hp" aria-hidden="true"><label for="b-hp">Ne pas remplir</label><input type="text" id="b-hp" name="_gotcha" tabindex="-1" autocomplete="off"></div>{% endform %}

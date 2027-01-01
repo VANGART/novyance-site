@@ -1,0 +1,237 @@
+{
+ "url": "/pages/gestion-reseaux-sociaux",
+ "attente": true,
+ "axe": "services",
+ "zone_ld": "FR",
+ "lien": "Gestion des réseaux sociaux",
+ "title": "Gestion des réseaux sociaux, dès 290 € par mois · Novyance",
+ "description": "Vos réseaux tenus chaque mois : le plan, 8 publications sur Instagram et Facebook, reprises sur votre fiche Google. Vous envoyez vos photos, vous validez. Dès 290 € par mois.",
+ "kick": "Gestion des réseaux sociaux",
+ "h1": "Vos réseaux tenus chaque mois, sans y passer vos soirées",
+ "lead": "Vous envoyez vos photos par WhatsApp. On prépare le plan du mois et les publications, avec vos mots. Vous validez, c'est publié.",
+ "pour": "Pour <b>les commerces</b>, <b>les restaurants</b>, <b>les artisans</b> et <b>les indépendants</b> qui n'ont pas le temps de publier. Vos clients sont des entreprises ? On tient votre <b>LinkedIn</b>.",
+ "carte": {
+  "titre": "Le prix",
+  "sous": "Réseaux sociaux",
+  "lignes": [
+   [
+    "Le plan du mois",
+    "compris"
+   ],
+   [
+    "8 publications par mois",
+    "compris"
+   ],
+   [
+    "Instagram et Facebook",
+    "compris"
+   ],
+   [
+    "Reprise sur votre fiche Google",
+    "compris"
+   ],
+   [
+    "Bilan chaque mois",
+    "compris"
+   ]
+  ],
+  "total": "Au mois",
+  "prix": "dès 290 €",
+  "suite": "par mois",
+  "note": "Vidéos courtes : au devis. Stratégie seule, en une fois : dès 390 €. Engagement de 3 mois, puis un mois de préavis. TVA non applicable, article 293 B du CGI."
+ },
+ "bloc": {
+  "h2": "Ce qui est fait chaque mois",
+  "intro": [
+   "Un compte qui n'a pas bougé depuis trois mois fait douter : le client se demande si vous êtes encore ouvert.",
+   "On ne promet pas des abonnés. On promet un compte vivant, qui montre votre travail chaque semaine."
+  ],
+  "points": [
+   [
+    "Un plan, pas des idées au hasard",
+    "Chaque mois, ce qu'on montre et pourquoi : vos produits, vos coulisses, vos clients, vos dates."
+   ],
+   [
+    "Vos photos, vos mots",
+    "Vous envoyez ce que vous avez sous la main. On recadre, on écrit, on garde votre ton."
+   ],
+   [
+    "Rien ne part sans vous",
+    "Vous recevez les publications de la semaine. Un oui suffit."
+   ],
+   [
+    "La fiche Google aussi",
+    "Les mêmes nouvelles y sont reprises. C'est souvent là qu'on vous trouve d'abord."
+   ]
+  ]
+ },
+ "etapes": [
+  [
+   "Un appel",
+   "Trente minutes : votre métier, vos clients, ce que vous voulez montrer."
+  ],
+  [
+   "Le plan",
+   "Les sujets du mois et les jours de publication. Vous le validez."
+  ],
+  [
+   "Vos photos",
+   "Par WhatsApp, quand vous en avez. On vous dit lesquelles il manque."
+  ],
+  [
+   "Les publications",
+   "Écrites, validées par vous, publiées. Un bilan écrit chaque mois."
+  ]
+ ],
+ "oui": [
+  "Le plan du mois",
+  "Les textes et la mise en forme des images",
+  "La publication, aux bons jours",
+  "La reprise sur la fiche Google",
+  "Le bilan du mois"
+ ],
+ "non": [
+  "La publicité payante",
+  "Les réponses aux messages et aux commentaires",
+  "Le tournage et les photos sur place",
+  "L'achat d'abonnés, jamais"
+ ],
+ "faq": [
+  [
+   "Je n'ai pas de belles photos. On fait comment ?",
+   "Une photo nette prise au téléphone suffit. On vous envoie une courte liste de ce qu'il faut photographier, et comment."
+  ],
+  [
+   "Combien d'abonnés vais-je gagner ?",
+   "Personne ne peut le dire d'avance. On mesure ce qui est publié, ce qui est vu et les demandes que vous recevez."
+  ],
+  [
+   "Qui répond aux messages ?",
+   "Vous. Vos clients veulent vous parler à vous. Si vous manquez de temps, on peut préparer des réponses types."
+  ],
+  [
+   "Et LinkedIn ?",
+   "Oui, si vos clients sont des entreprises. Dans ce cas, LinkedIn remplace Instagram et Facebook."
+  ],
+  [
+   "Qui écrit les publications ?",
+   "Aurélien Ruotte suit votre compte. Des outils d'intelligence artificielle préparent une partie du travail, relu avant de partir chez vous."
+  ],
+  [
+   "Et si je veux arrêter ?",
+   "L'engagement est de trois mois. Ensuite, vous arrêtez quand vous voulez, avec un mois de préavis. Vos comptes restent à vous."
+  ]
+ ],
+ "service": "Gestion des réseaux sociaux pour commerces, artisans et indépendants",
+ "offre": "290",
+ "essai": {
+  "titre": "Votre prochaine publication, écrite",
+  "champ": "Entreprise",
+  "place": "Commerce et ville",
+  "bouton": "Recevoir ma publication",
+  "promesse": "Sous 24 h ouvrées, par mail : une publication écrite pour vous, à partir de ce que vous montrez déjà."
+ },
+ "montre": {
+  "h2": "Une photo, une publication",
+  "lead": "Vous envoyez une photo et une ligne. Voici ce qui en sort.",
+  "fictif": "Exemple fictif : noms et situations inventés.",
+  "onglets": [
+   [
+    "Le produit",
+    [
+     "Ce que vous envoyez",
+     [
+      "Une photo de la tarte aux pralines, encore sur la grille.",
+      "« Sortie du four ce matin, il y en a douze. »"
+     ]
+    ],
+    [
+     "Ce qu'on publie",
+     [
+      "Douze tartes aux pralines, pas une de plus.",
+      "Sorties du four ce matin, à la coupe ou entières. Pour en garder une, un message suffit.",
+      "Boulangerie Morel, ouvert jusqu'à 19 h."
+     ]
+    ]
+   ],
+   [
+    "Les coulisses",
+    [
+     "Ce que vous envoyez",
+     [
+      "Une photo de l'établi, un meuble en cours.",
+      "« Le buffet de la cliente de Caluire, en chêne. »"
+     ]
+    ],
+    [
+     "Ce qu'on publie",
+     [
+      "Un buffet en chêne, à mi-chemin.",
+      "Les portes sont ajustées à la main, une par une. Livraison prévue dans trois semaines à Caluire.",
+      "Vous avez un meuble en tête ? Écrivez-nous."
+     ]
+    ]
+   ],
+   [
+    "La date",
+    [
+     "Ce que vous envoyez",
+     [
+      "Pas de photo.",
+      "« On ferme du 12 au 19, et on fait les galettes jusqu'au 31. »"
+     ]
+    ],
+    [
+     "Ce qu'on publie",
+     [
+      "Deux dates à noter.",
+      "La boutique sera fermée du 12 au 19. Et les galettes restent en vitrine jusqu'au 31.",
+      "Commandes par message ou au comptoir."
+     ]
+    ]
+   ]
+  ]
+ },
+ "repere": {
+  "h2": "Trois façons de s'en occuper",
+  "tetes": [
+   "Quand vous avez le temps",
+   "Un salarié à qui on le confie",
+   "Novyance"
+  ],
+  "lignes": [
+   [
+    "Les idées",
+    "Le soir, s'il en reste",
+    "Selon son envie",
+    "Un plan écrit chaque mois"
+   ],
+   [
+    "La régularité",
+    "Trois publications, puis plus rien",
+    "Jusqu'à son départ",
+    "Deux publications par semaine"
+   ],
+   [
+    "Le ton",
+    "Le vôtre",
+    "Le sien",
+    "Le vôtre, vous validez"
+   ],
+   [
+    "Votre temps",
+    "Le plus long",
+    "Son temps de travail",
+    "Quelques minutes par semaine"
+   ]
+  ]
+ },
+ "proches": [
+  "/pages/avis-google-et-relance-clients",
+  "/pages/site-internet",
+  "/pages/boutique-en-ligne-commercant",
+  "/pages/nos-services",
+  "/pages/creation-site-e-commerce",
+  "/pages/logiciel-relance-devis"
+ ]
+}

@@ -7,7 +7,7 @@
  "description": "Trouver des clients, vendre en ligne, répondre à vos clients, préparer un dossier : tous nos services pour TPE et marques, avec leurs prix.",
  "kick": "Nos services",
  "h1": "Dites-nous ce qui bloque. On s'en occupe",
- "lead": "Trouver des clients, vendre en ligne, répondre à vos clients, monter un dossier. Expliquez votre problème avec vos mots : on vous dit ce qu'on ferait, et à quel prix.",
+ "lead": "Trouver des clients, être visible près de chez vous, vendre en ligne, gagner du temps. Expliquez votre problème avec vos mots : on vous dit ce qu'on ferait, et à quel prix.",
  "pour": "Pour <b>les artisans</b>, <b>les commerces</b>, <b>les marques</b> et <b>les entreprises de services</b>.",
  "carte": {
   "titre": "Ce que vous recevez",
@@ -84,8 +84,44 @@
    ]
   ],
   [
-   "Gérer à votre place",
+   "Être visible près de chez vous",
    [
+    [
+     "Site internet",
+     "/pages/site-internet",
+     "Un site clair, lisible sur téléphone.",
+     "dès 400 €"
+    ],
+    [
+     "Avis Google",
+     "/pages/avis-google-et-relance-clients",
+     "Une demande à chaque client, une réponse à chaque avis.",
+     "dès 79 € par mois"
+    ],
+    [
+     "Réseaux sociaux",
+     "/pages/gestion-reseaux-sociaux",
+     "Le plan du mois et 8 publications, avec vos photos.",
+     "dès 290 € par mois",
+     1
+    ]
+   ]
+  ],
+  [
+   "Vendre en ligne",
+   [
+    [
+     "Création de boutique",
+     "/pages/creation-site-e-commerce",
+     "Une boutique prête à vendre, en une semaine maximum.",
+     "dès 690 €"
+    ],
+    [
+     "Boutique pour commerçant",
+     "/pages/boutique-en-ligne-commercant",
+     "Retrait en magasin, livraison, paiement en ligne.",
+     "dès 690 €"
+    ],
     [
      "Gestion e-commerce",
      "/pages/gestion-e-commerce",
@@ -93,16 +129,33 @@
      "dès 290 € par mois + un pourcentage de votre marge"
     ],
     [
+     "Fiches produits Shopify",
+     "/pages/fiches-produits-shopify",
+     "Textes, traductions et référencement, par lots.",
+     "dès 9 € la fiche"
+    ],
+    [
+     "Vendre sur Amazon",
+     "/pages/vendre-sur-amazon",
+     "Vos fiches, vos stocks et vos avis suivis.",
+     "au devis"
+    ],
+    [
      "Gestion des revendeurs",
      "/pages/gestion-revendeurs",
      "Commandes, réassort, soucis : vos boutiques sont suivies.",
      "dès 390 € par mois"
-    ],
+    ]
+   ]
+  ],
+  [
+   "Gagner du temps",
+   [
     [
-     "SAV externalisé",
-     "/pages/sav-externalise",
-     "On répond à vos clients avec vos règles et votre ton.",
-     "dès 190 € par mois"
+     "Outil sur mesure",
+     "/pages/outils-metier",
+     "Devis, planning, chiffres : construit pour votre métier.",
+     "dès 590 €, puis 89 € par mois"
     ],
     [
      "Relance de devis",
@@ -111,10 +164,22 @@
      "dès 190 €, puis 29 € par mois"
     ],
     [
-     "Avis Google",
-     "/pages/avis-google-et-relance-clients",
-     "Une demande à chaque client, une réponse à chaque avis.",
-     "dès 79 € par mois"
+     "SAV externalisé",
+     "/pages/sav-externalise",
+     "On répond à vos clients avec vos règles et votre ton.",
+     "dès 190 € par mois"
+    ],
+    [
+     "Automatisation",
+     "/pages/automatisation-ia-entreprise",
+     "Ce qui se répète, on l'automatise.",
+     "au devis"
+    ],
+    [
+     "Formation IA",
+     "/pages/formation-ia-entreprise-lyon",
+     "Une demi-journée sur vos vraies tâches.",
+     "dès 690 €"
     ]
    ]
   ],
@@ -144,53 +209,6 @@
      "/pages/facture-electronique-tpe",
      "Votre outil choisi, réglé et essayé avec vous.",
      "dès 290 €"
-    ]
-   ]
-  ],
-  [
-   "Créer et équiper",
-   [
-    [
-     "Site internet",
-     "/pages/site-internet",
-     "Un site clair, lisible sur téléphone.",
-     "dès 400 €"
-    ],
-    [
-     "Création de boutique",
-     "/pages/creation-site-e-commerce",
-     "Une boutique prête à vendre, en une semaine maximum.",
-     "dès 690 €"
-    ],
-    [
-     "Fiches produits Shopify",
-     "/pages/fiches-produits-shopify",
-     "Textes, traductions et référencement, par lots.",
-     "dès 9 € la fiche"
-    ],
-    [
-     "Vendre sur Amazon",
-     "/pages/vendre-sur-amazon",
-     "Vos fiches, vos stocks et vos avis suivis.",
-     "au devis"
-    ],
-    [
-     "Outil sur mesure",
-     "/pages/outils-metier",
-     "Devis, planning, chiffres : construit pour votre métier.",
-     "dès 590 €, puis 89 € par mois"
-    ],
-    [
-     "Automatisation",
-     "/pages/automatisation-ia-entreprise",
-     "Ce qui se répète, on l'automatise.",
-     "au devis"
-    ],
-    [
-     "Formation IA",
-     "/pages/formation-ia-entreprise-lyon",
-     "Une demi-journée sur vos vraies tâches.",
-     "dès 690 €"
     ]
    ]
   ],
@@ -275,6 +293,14 @@
    "Dès 400 €",
    "/pages/site-internet",
    "Je veux refaire mon site. Son adresse : ",
+   "C'est mon cas"
+  ],
+  [
+   "Je n'ai pas le temps de publier",
+   "Vos réseaux sont tenus chaque mois : le plan, les publications, avec vos photos. Vous validez.",
+   "Dès 290 € par mois",
+   "/pages/gestion-reseaux-sociaux",
+   "Je veux qu'on tienne mes réseaux sociaux. Mon commerce et ma ville : ",
    "C'est mon cas"
   ],
   [

@@ -1,0 +1,226 @@
+{
+ "url": "/pages/boutique-en-ligne-commercant",
+ "axe": "ecommerce",
+ "zone_ld": "FR",
+ "lien": "Boutique en ligne pour commerçant",
+ "title": "Boutique en ligne pour commerçant, dès 690 € · Novyance",
+ "description": "Retrait en magasin, livraison, paiement en ligne : une boutique simple pour votre commerce. En ligne en une semaine maximum, une fois vos produits et vos photos prêts. Dès 690 €.",
+ "kick": "Boutique en ligne pour commerçant",
+ "h1": "Prenez des commandes pendant que vous servez",
+ "lead": "Vendre en ligne quand on tient déjà un commerce, ce n'est pas ouvrir un deuxième magasin. C'est laisser le client commander et payer sans décrocher le téléphone. En ligne en une semaine maximum, une fois vos produits et vos photos prêts.",
+ "pour": "Pour <b>les boulangeries et les traiteurs</b>, <b>les cavistes et les épiceries fines</b>, <b>les fleuristes</b> et les commerces qui vendent aussi à des entreprises.",
+ "carte": {
+  "titre": "Le prix",
+  "sous": "Boutique en ligne",
+  "lignes": [
+   [
+    "Boutique adaptée au téléphone",
+    "compris"
+   ],
+   [
+    "Vos premiers produits mis en ligne avec vous",
+    "compris"
+   ],
+   [
+    "Paiement, retrait en magasin ou livraison",
+    "compris"
+   ],
+   [
+    "Les commandes triées par créneau",
+    "compris"
+   ],
+   [
+    "Une heure de prise en main",
+    "compris"
+   ]
+  ],
+  "total": "Création",
+  "prix": "dès 690 €",
+  "suite": "puis dès 39 € par mois",
+  "note": "L'abonnement de la plateforme et les frais de paiement restent à votre charge, on vous les annonce avant. Suivi : engagement de 6 mois, puis un mois de préavis. TVA non applicable, article 293 B du CGI."
+ },
+ "montre": {
+  "h2": "Une matinée avec la boutique",
+  "lead": "Ce qui arrive pendant le service, et ce que vous voyez au comptoir.",
+  "fictif": "Exemple fictif : noms et situations inventés.",
+  "onglets": [
+   [
+    "Le retrait",
+    [
+     "Ce qui se passe",
+     [
+      "10 h 40, vous êtes au four.",
+      "Une cliente commande une tarte pour six et la paie en ligne."
+     ]
+    ],
+    [
+     "Ce que vous voyez",
+     [
+      "Retrait à 18 h : 1 tarte aux pralines, 6 parts.",
+      "Payée. Mme Perrin, 06 00 00 00 00.",
+      "Rien à encaisser, rien à rappeler."
+     ]
+    ]
+   ],
+   [
+    "La commande d'entreprise",
+    [
+     "Ce qui se passe",
+     [
+      "11 h 15, la file va jusqu'à la porte.",
+      "Le bureau d'à côté commande douze plateaux pour jeudi."
+     ]
+    ],
+    [
+     "Ce que vous voyez",
+     [
+      "Jeudi, 12 h : 12 plateaux déjeuner, livraison au 14 rue des Tanneurs.",
+      "Payée. La facture part au nom de l'entreprise.",
+      "Vous la préparez mercredi soir."
+     ]
+    ]
+   ],
+   [
+    "Le jour férié",
+    [
+     "Ce qui se passe",
+     [
+      "Vous fermez lundi.",
+      "Vous fermez le créneau depuis votre téléphone, en une minute."
+     ]
+    ],
+    [
+     "Ce que vous voyez",
+     [
+      "Lundi : aucun retrait proposé.",
+      "Les clients choisissent mardi.",
+      "Aucun appel pour expliquer."
+     ]
+    ]
+   ]
+  ]
+ },
+ "repere": {
+  "h2": "Téléphone, plateforme de livraison ou votre boutique",
+  "tetes": [
+   "Téléphone",
+   "Plateforme",
+   "Votre boutique"
+  ],
+  "lignes": [
+   [
+    "Pendant le service",
+    "Vous décrochez, ou vous ratez l'appel",
+    "La tablette sonne",
+    "La commande arrive, triée"
+   ],
+   [
+    "Le paiement",
+    "Au retrait",
+    "Versé par la plateforme",
+    "Payé à la commande"
+   ],
+   [
+    "Le coût",
+    "Votre temps",
+    "Une part de chaque commande",
+    "Le suivi et les frais de paiement"
+   ],
+   [
+    "Le client",
+    "Il rappelle si c'est occupé",
+    "Client de la plateforme",
+    "Votre client, son nom et son mail"
+   ]
+  ]
+ },
+ "bloc": {
+  "h2": "Ce qu'on regarde avant de vous dire oui",
+  "intro": [
+   "Une boutique en ligne n'est pas rentable pour tout le monde. Si votre panier moyen est très bas et que vous ne faites pas de retrait, ça ne tiendra pas.",
+   "On en parle trente minutes et on vous le dit franchement, quitte à vous orienter vers un simple site avec un bouton pour commander par téléphone."
+  ],
+  "points": [
+   [
+    "Le retrait en magasin",
+    "C'est souvent ce qui rapporte le plus vite : le client paie, passe prendre, vous ne gérez aucun transport."
+   ],
+   [
+    "Vos vrais produits",
+    "Vos prix, vos photos, vos créneaux. On commence par ce qui se vend le mieux, pas par tout le magasin."
+   ],
+   [
+    "Des commandes lisibles",
+    "Triées par créneau de retrait, avec un récapitulatif du jour à lire au comptoir ou en cuisine."
+   ],
+   [
+    "La fiche Google et Instagram reliés",
+    "Ceux qui vous cherchent tombent sur la bonne page."
+   ]
+  ]
+ },
+ "etapes": [
+  [
+   "Trente minutes",
+   "Ce que vous vendez en ligne, et surtout ce que vous ne vendez pas."
+  ],
+  [
+   "Le devis",
+   "Écrit, sous 24 h ouvrées. Le prix est connu avant de commencer."
+  ],
+  [
+   "La boutique",
+   "Montée avec vous, sur vos vrais produits."
+  ],
+  [
+   "Les essais",
+   "Une commande, un retrait, un paiement : tout est testé avant d'ouvrir."
+  ]
+ ],
+ "oui": [
+  "Une boutique adaptée au téléphone",
+  "Le paiement en ligne",
+  "Le retrait en magasin ou la livraison",
+  "Les fiches des premiers produits",
+  "Une heure de prise en main"
+ ],
+ "non": [
+  "Un très grand catalogue",
+  "Une liaison avec votre caisse",
+  "Les photos professionnelles",
+  "La publicité",
+  "Le stock, la fidélité et les factures automatiques : c'est un outil sur mesure, à part"
+ ],
+ "faq": [
+  [
+   "Je n'ai pas le temps de gérer les commandes en ligne",
+   "C'est pour ça qu'elles arrivent triées par créneau, avec un récapitulatif du jour. Le but : que ça vous prenne moins de temps que le téléphone."
+  ],
+  [
+   "Le retrait en magasin seul, sans livraison, c'est possible ?",
+   "Oui. C'est souvent le bon début : aucun transport à gérer."
+  ],
+  [
+   "Quels frais s'ajoutent ?",
+   "L'abonnement de la plateforme et les frais de paiement. On vous dit lesquels et combien avant de commencer."
+  ],
+  [
+   "Boutique en ligne ou simple site ?",
+   "Si vous ne vendez rien à emporter ou à livrer, un site suffit, dès 400 €. On vous le dit pendant le premier échange."
+  ],
+  [
+   "Et si je veux arrêter ?",
+   "Le suivi mensuel a un engagement de six mois à partir de la mise en ligne. Ensuite, vous arrêtez quand vous voulez, avec un mois de préavis. La boutique et le nom de domaine vous appartiennent."
+  ]
+ ],
+ "proches": [
+  "/pages/gestion-e-commerce",
+  "/pages/creation-site-e-commerce",
+  "/pages/avis-google-et-relance-clients",
+  "/pages/gestion-reseaux-sociaux",
+  "/pages/site-internet",
+  "/pages/nos-services"
+ ],
+ "service": "Création de boutique en ligne pour commerce de proximité",
+ "offre": "690"
+}
