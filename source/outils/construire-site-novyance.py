@@ -472,7 +472,7 @@ def formulaire_exemple(x, url):
             '<label for="x-m" class="sr">Votre email</label><input id="x-m" type="email" name="contact[email]" placeholder="Votre email" autocomplete="email" required></div>'
             '<button class="btn" type="submit">%s</button><p class="mini">%s</p>'
             '<div class="hp" aria-hidden="true"><label for="x-hp">Ne pas remplir</label><input id="x-hp" name="_gotcha" tabindex="-1" autocomplete="off"></div></form>'
-            '<p class="exf-tel"><img src="/assets/nv-aurelien-portrait.jpg" alt="Aurélien Ruotte" width="60" height="60" style="border-radius:50%;object-fit:cover"><span><b>Aurélien Ruotte, fondateur</b>Ou appelez-le : <a href="tel:+33786523681">07 86 52 36 81</a></span></p>'
+            '<p class="exf-tel"><img src="/assets/nv-aurelien-portrait.jpg" alt="Aurélien Ruotte" width="60" height="60" style="border-radius:50%%;object-fit:cover"><span><b>Aurélien Ruotte, fondateur</b>Ou appelez-le : <a href="tel:+33786523681">07 86 52 36 81</a></span></p>'
             % (ENTETE_FORM, ' data-exemple="%s"' % url.split("/")[-1][:40] if x.get("mode") == "exemple" else "", e(x["titre"]), e(x["titre"]), e(x["place"]),
                '<textarea id="x-c" name="contact[%s]" placeholder="%s" required maxlength="900"></textarea>' % (e(x["champ"]), e(x["place"])) if x.get("long") else
                '<input id="x-c" name="contact[%s]" placeholder="%s" required maxlength="300"%s>' % (e(x["champ"]), e(x["place"]), ' inputmode="url"' if x["champ"] == "Site" else ""), e(x["bouton"]), e(x["promesse"])))
