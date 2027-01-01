@@ -36,7 +36,6 @@ PAGES = {
 # pages dont le texte vit dans Shopify : copie du site en ligne (seo/live), nettoyée des scripts Shopify
 LIVE = {
     "seo/live/pages_site-internet-artisan.html": "/pages/site-internet-artisan",
-    "seo/live/pages_boutique-en-ligne-commercant.html": "/pages/boutique-en-ligne-commercant",
     "seo/live/pages_automatisation-ia-entreprise.html": "/pages/automatisation-ia-entreprise",
     "seo/live/pages_application-pilotage-sur-mesure.html": "/pages/application-pilotage-sur-mesure",
     "seo/live/pages_crm-sur-mesure.html": "/pages/crm-sur-mesure",
@@ -139,7 +138,8 @@ PIED = [("/pages/prospection-automatisee", "Agence de prospection B2B"), ("/page
         ("/pages/sav-externalise", "SAV externalisé"), ("/pages/reponse-appels-offres", "Réponse aux appels d'offres"),
         ("/pages/facture-electronique-tpe", "Facture électronique"),
         ("/pages/dossier-rge", "Dossier RGE"), ("/pages/travailler-avec-les-syndics", "Travailler avec les syndics"),
-        ("/pages/artisans-mairies", "Travailler avec les mairies"), ("/pages/commerces-repris", "Commerces repris")]
+        ("/pages/artisans-mairies", "Travailler avec les mairies"), ("/pages/commerces-repris", "Commerces repris"),
+        ("/pages/gestion-reseaux-sociaux", "Gestion des réseaux sociaux"), ("/pages/boutique-en-ligne-commercant", "Boutique en ligne pour commerçant"), ("/pages/site-internet", "Sites internet")]
 # pages écrites mais pas encore proposées (« attente » dans seo/axes) : construites seulement avec --tout, sans aucun lien vers elles sinon
 ATTENTE = set() if "--tout" in sys.argv else {d["url"] for d in (json.loads(f.read_text(encoding="utf-8")) for f in (RACINE / "seo/axes").glob("*.json")) if d.get("attente")}
 PIED = [x for x in PIED if x[0] not in ATTENTE]
@@ -156,6 +156,11 @@ def deux_axes(t):
         h = re.sub(r'<a href="/">(?:Accueil|Prospection)</a>', haut, h, count=1) if re.search(r'<div class="rt">\s*<a href="/">', h) else h.replace('<div class="rt">', '<div class="rt">\n      ' + haut, 1)
         return h
     t = re.sub(r'<header>.*?</header>', entete, t, count=1, flags=re.S)
+    # le même menu du haut partout : quatre liens, puis le bouton de la page
+    menu_haut = ('<a href="/pages/prospection-automatisee">Prospection</a>\n      <a href="/pages/gestion-e-commerce">E-commerce</a>\n      '
+                 '<a href="/pages/site-internet">Sites</a>\n      <a href="/pages/nos-services">Tous nos services</a>\n      ')
+    t = re.sub(r'(<header>.*?<div class="rt">\s*)((?:<a (?![^>]*class="btn")[^>]*>[^<]*</a>\s*)+)(?=<a [^>]*class="btn")',
+               lambda m: m.group(1) + menu_haut if "/pages/prospection-automatisee" in m.group(2) else m.group(0), t, count=1, flags=re.S)
     return re.sub(r'<footer.*?</footer>', lambda m: pied_de_page(), t, count=1, flags=re.S)
 
 
@@ -165,7 +170,8 @@ COLONNES = [
                              "travailler-avec-les-syndics", "artisans-mairies", "commerces-repris",
                              "trouver-clients-climatisation", "trouver-clients-entreprise-nettoyage", "trouver-clients-production-video"]),
     ("Vendre en ligne", ["gestion-e-commerce", "creation-site-e-commerce", "agence-e-commerce-lyon", "agence-shopify-lyon", "referencement-shopify", "fiches-produits-shopify", "vendre-sur-amazon"]),
-    ("Gagner du temps", ["gestion-revendeurs", "sav-externalise", "logiciel-relance-devis", "avis-google-et-relance-clients", "facture-electronique-tpe", "dossier-rge", "formation-ia-entreprise-lyon", "logiciel-traiteur", "standard-telephonique-ia"]),
+    ("Gagner du temps", ["gestion-revendeurs", "sav-externalise", "logiciel-relance-devis", "facture-electronique-tpe", "dossier-rge", "formation-ia-entreprise-lyon", "logiciel-traiteur", "standard-telephonique-ia"]),
+    ("Être visible près de chez vous", ["site-internet", "avis-google-et-relance-clients", "gestion-reseaux-sociaux", "boutique-en-ligne-commercant"]),
 ]
 
 
@@ -174,14 +180,14 @@ def pied_de_page():
     lien = lambda u, l: '<li><a href="%s">%s</a></li>' % (u, l)
     cols = [(titre, [("/pages/" + s, noms["/pages/" + s]) for s in slugs if "/pages/" + s in noms]) for titre, slugs in COLONNES]
     cols[2][1].extend([("/pages/outils-metier", "Outils sur mesure"), ("/pages/automatisation-ia-entreprise", "Automatisation et IA")])
-    cols.append(("Novyance", [("/pages/nos-services", "Tous nos services"), ("/pages/site-internet", "Sites internet"), ("/pages/a-propos", "Qui est Novyance"), ("/blogs/blog", "Blog"),
+    cols.append(("Novyance", [("/pages/nos-services", "Tous nos services"), ("/pages/a-propos", "Qui est Novyance"), ("/blogs/blog", "Blog"),
                               ("/pages/apporteurs-affaires", "Devenir apporteur d'affaires"), ("mailto:contact@novyance.fr", "contact@novyance.fr"), ("tel:+33786523681", "07 86 52 36 81")]))
     return ('<footer class="pied"><style>'
-            '.pied{padding:48px 0 32px;font-size:14px}.pied .wrap{display:block;border-top:0}.pied nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 28px}'
+            '.pied{padding:48px 0 32px;font-size:14px}.pied .wrap{display:block;border-top:0}.pied nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:32px 24px}'
             '.pied b{display:block;font-size:15px;margin-bottom:8px}.pied ul{list-style:none;margin:0;padding:0}.pied li{margin:0;padding:0}'
             '.pied a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;min-height:32px;line-height:1.3}.pied a:hover{text-decoration:underline;color:inherit}'
             '.pied .bas{margin:32px 0 0;padding-top:18px;border-top:1px solid color-mix(in srgb,currentColor 25%%,transparent);font-size:13px;line-height:2}'
-            '@media (max-width:860px){.pied nav{grid-template-columns:repeat(2,minmax(0,1fr))}.pied a{min-height:40px}}</style>'
+            '@media (max-width:1100px){.pied nav{grid-template-columns:repeat(3,minmax(0,1fr))}}@media (max-width:860px){.pied nav{grid-template-columns:repeat(2,minmax(0,1fr))}.pied a{min-height:40px}}</style>'
             '<div class="wrap"><nav aria-label="Toutes les pages">%s</nav>'
             '<p class="bas">Novyance, Lyon 7e · SIRET 940 553 043 00032 · TVA non applicable, art. 293 B du CGI · <a href="/pages/mentions-legales">Mentions légales</a> · <a href="/pages/cgv">CGV</a> · <a href="/pages/confidentialite">Confidentialité</a></p></div></footer>'
             % "".join('<div><b>%s</b><ul>%s</ul></div>' % (x, "".join(lien(u, l) for u, l in y)) for x, y in cols))
@@ -220,6 +226,8 @@ def insecables(t):
 
 def ecrire(sortie, url, contenu):
     contenu = insecables(contenu)
+    for u in ATTENTE:  # aucun lien vers une page en attente
+        contenu = re.sub(r'<li><a href="%s">.*?</a></li>\s*' % re.escape(u), '', contenu, flags=re.S)
     if url != "/":  # l'accueil a son propre menu et son propre pied de page
         contenu = deux_axes(contenu)
     else:
@@ -510,6 +518,7 @@ CSS_ESSAI = """
 .mo-g h3{font-size:18px;margin-bottom:14px}.mo-g p{margin:0 0 11px}.mo-a p{color:var(--muted)}.mo-z p{color:var(--ink2)}
 .rep{padding:clamp(64px,9vw,120px) 0 0}
 .rep table{width:100%;border-collapse:collapse;margin-top:32px;table-layout:fixed}
+@media (max-width:520px){.rep th,.rep td{overflow-wrap:anywhere;hyphens:auto}}
 .rep th,.rep td{text-align:left;padding:16px 18px 16px 0;border-bottom:1px solid var(--line);vertical-align:top}
 .rep thead th,.rep thead td{border-bottom:2px solid var(--ink2);font-family:var(--f-display);color:var(--ink2)}
 .rep tbody th{font-weight:600;color:var(--ink2)}.rep td{color:var(--muted)}
@@ -566,10 +575,10 @@ def pages_axes(sortie):
                    % "".join('<li><a href="%s">%s</a></li>' % (u, e(dict(PIED).get(u, "Tous nos services"))) for u in proches))
         demo = lire(d["demo"]) if d.get("demo") else ""
         sommaire = ('<section class="somm"><div class="wrap"><h2>Tous les services et leurs prix<span class="dot">.</span></h2><div class="somm-l">%s</div></div></section>'
-                    % "".join('<details><summary>%s</summary><ul>%s</ul></details>' % (e(g), "".join('<li><a href="%s"><b>%s</b></a><span>%s</span><em>%s</em></li>' % (u, e(n), e(x), e(p)) for n, u, x, p in [(n, "#devis", x, p) if u in ATTENTE else (n, u, x, p) for n, u, x, p in l])) for g, l in d["sommaire"])) if d.get("sommaire") else ""
+                    % "".join('<details><summary>%s</summary><ul>%s</ul></details>' % (e(g), "".join('<li><a href="%s"><b>%s</b></a><span>%s</span><em>%s</em></li>' % (u, e(n), e(x), e(p)) for n, u, x, p in [(n, "#devis", x, p) if u in ATTENTE else (n, u, x, p) for n, u, x, p in [i[:4] for i in l if not (len(i) > 4 and i[1] in ATTENTE)]])) for g, l in d["sommaire"])) if d.get("sommaire") else ""
         cas = ('<section class="cas"><div class="wrap"><h2>Vous vous reconnaissez ?</h2><ul>%s</ul></div></section>'
                % "".join('<li><h3>%s</h3><p>%s</p><p class="cas-p">%s</p><p class="cas-a"><a class="btn" href="#f-exemple" data-besoin="%s">%s</a>%s</p></li>'
-                         % (e(q), e(r), e(p), e(m), e(b), '<a href="%s">En savoir plus<span class="sr"> : %s</span></a>' % (u, e(q)) if u else "") for q, r, p, u, m, b in d["cas"])) if d.get("cas") else ""
+                         % (e(q), e(r), e(p), e(m), e(b), '<a href="%s">En savoir plus<span class="sr"> : %s</span></a>' % (u, e(q)) if u else "") for q, r, p, u, m, b in d["cas"] if u not in ATTENTE)) if d.get("cas") else ""
         main = top + cas + sommaire + demo + montre(d.get("montre")) + repere(d.get("repere")) + bloc + etapes + perim + faq + voisins
         t = re.sub(r'<section class="top">.*(?=<section class="end")', lambda m: main + "\n  ", t, count=1, flags=re.S)
         t = re.sub(r'<h2>Votre devis, demain.*?</p>', lambda m: '<h2>Parlons-en<span class="dot">.</span></h2><p class="lead">Dites-nous en deux lignes ce que vous vendez et ce qui vous manque. Aurélien vous répond sous 24 h ouvrées.</p>', t, count=1, flags=re.S)
@@ -590,7 +599,7 @@ def pages_axes(sortie):
         ld = [service, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in d["faq"]]},
               {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i, "name": n, "item": SITE + u} for i, (n, u) in enumerate(chemin, 1)]}]
         t = re.sub(r'<script type="application/ld\+json">.*?</script>', lambda m: "\n".join('<script type="application/ld+json">%s</script>' % json.dumps(o, ensure_ascii=False) for o in ld), t, count=1, flags=re.S)
-        t = t.replace("</style>", CSS_SITES + CSS_AXES + (CSS_ESSAI if d.get("essai") else "") + (CSS_DEMO if demo else "") + "</style>", 1)
+        t = t.replace("</style>", CSS_SITES + CSS_AXES + (CSS_ESSAI if d.get("essai") or d.get("montre") or d.get("repere") else "") + (CSS_DEMO if demo else "") + "</style>", 1)
         t = t.replace("</body>", '<script src="/assets/nv-contact.js" defer></script>\n</body>', 1)
         ecrire(sortie, url, t)
         urls.append(url)

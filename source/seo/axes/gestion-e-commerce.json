@@ -101,7 +101,7 @@
   ],
   [
    "Comment calculez-vous la marge ?",
-   "Le prix de vente hors taxes, moins ce que le produit vous coûte à l'achat ou à la fabrication. On note ces coûts et le pourcentage au devis, produit par produit ou par famille. Ensuite, on prend les commandes payées en ligne, sans la livraison ni les retours. Vos ventes en magasin et sur les marchés ne comptent pas."
+   "Le prix de vente hors taxes, moins ce que le produit vous coûte à l'achat ou à la fabrication. On note ces coûts et le pourcentage au devis, produit par produit ou par famille. Ensuite, on prend les commandes payées en ligne, sans la livraison ni les retours. Vos ventes en magasin et sur les marchés ne comptent pas. Exemple fictif : un coffret vendu 40 € hors taxes qui vous coûte 15 € laisse 25 € de marge. Notre pourcentage porte sur ces 25 €, jamais sur les 40 €."
   ],
   [
    "Ma boutique vend déjà. Le pourcentage porte sur tout ?",
