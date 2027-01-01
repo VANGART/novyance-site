@@ -586,11 +586,12 @@ body[data-cible="part"] .cible i{transform:translateX(100%)}
 .k-nt{text-align:left;padding:calc(1.1*var(--u)) calc(1.4*var(--u));border-radius:calc(1.5*var(--u));background:rgba(255,255,255,.93);color:var(--ink);display:grid;gap:calc(.2*var(--u));box-shadow:0 calc(1*var(--u)) calc(2*var(--u)) calc(-1*var(--u)) rgba(72,39,25,.5)}
 .k-nt b{font:600 calc(1.5*var(--u))/1.2 var(--f-body)}.k-nt span{font:400 calc(1.4*var(--u))/1.25 var(--f-body);color:var(--muted)}
 .cine-p{position:absolute;z-index:3;left:calc(3*var(--u));right:calc(3*var(--u));top:calc(2.4*var(--u));display:flex;gap:6px}
-.cine-p button{flex:1;height:18px;padding:7px 0;border:0;background:none;cursor:pointer}
+.cine-p button{flex:1;height:18px;padding:7px 0;border:0;background:none;cursor:pointer;color:inherit}
 .cine-p button::before{content:"";display:block;height:4px;border-radius:9px;background:currentColor;opacity:.25}
 .cine-p i{display:block;height:4px;margin-top:-4px;border-radius:9px;background:currentColor;width:0}
 .cine-p .fait i{width:100%}.cine-p .en i{animation:file var(--t,4s) linear both}
 @keyframes file{from{width:0}to{width:100%}}
+.film .bas{z-index:4;pointer-events:none}.film .bas .son{pointer-events:auto}
 .cine-n{position:absolute;right:calc(3*var(--u));bottom:calc(2*var(--u));font:400 11px/1 var(--f-body);opacity:.6}
 @container cine (max-aspect-ratio:1/1){
   .k-duo{grid-template-columns:minmax(0,1fr);gap:calc(5*var(--u));align-content:center}
@@ -651,7 +652,9 @@ body[data-cible="part"] .cible i{transform:translateX(100%)}
   </section>
 
   <section class="film" aria-label="Novyance en vingt secondes">
-    <div class="cadre"><div class="cine" id="cine" data-ton="nuit"></div></div>
+    <div class="cadre"><div class="cine" id="cine" data-ton="nuit"></div>
+      <div class="bas"><button class="son" id="cine-son" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path id="cine-onde" d="m16 9 5 6m0-6-5 6"/></svg><span id="cine-son-t">Activer le son</span></button></div>
+      <audio id="cine-audio" src="/assets/nv-film-son.mp3" preload="none" loop></audio></div>
   </section>
 
   <div class="band">
@@ -863,8 +866,16 @@ body[data-cible="part"] .cible i{transform:translateX(100%)}
     cine.appendChild(barre); cine.appendChild(el('span', 'cine-n', 'Exemple, noms fictifs'));
     cineJouer(0);
   }
-  if(cine && 'IntersectionObserver' in window) new IntersectionObserver(function(e){ cineVu = e[0].isIntersecting; if(cineVu) cineJouer(cineI); else clearTimeout(cineT); }, {threshold:.35}).observe(cine); else cineVu = true;
-  document.addEventListener('visibilitychange', function(){ if(!document.hidden && cineVu) cineJouer(cineI); });
+  /* le son : coupé au départ, il s'arrête quand le film sort de l'écran */
+  var sonB = $('cine-son'), sonA = $('cine-audio'), sonOn = false;
+  function sonMaj(){ if(!sonA) return; if(sonOn && cineVu && !document.hidden){ var q = sonA.play(); if(q && q.catch) q.catch(function(){}); } else sonA.pause(); }
+  if(sonB && sonA) sonB.addEventListener('click', function(){
+    sonOn = !sonOn; sonA.volume = .7; if(sonOn){ sonA.currentTime = 0; cineJouer(0); }
+    sonB.setAttribute('aria-pressed', String(sonOn)); $('cine-son-t').textContent = sonOn ? 'Couper le son' : 'Activer le son';
+    $('cine-onde').setAttribute('d', sonOn ? 'M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13' : 'm16 9 5 6m0-6-5 6'); sonMaj();
+  });
+  if(cine && 'IntersectionObserver' in window) new IntersectionObserver(function(e){ cineVu = e[0].isIntersecting; if(cineVu) cineJouer(cineI); else clearTimeout(cineT); sonMaj(); }, {threshold:.35}).observe(cine); else cineVu = true;
+  document.addEventListener('visibilitychange', function(){ if(!document.hidden && cineVu) cineJouer(cineI); sonMaj(); });
   /* la démo suit la souris : un léger relief */
   var labo = $('labo');
   if(labo && !reduit && matchMedia('(hover:hover) and (min-width:961px)').matches){
