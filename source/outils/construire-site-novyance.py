@@ -262,10 +262,10 @@ def prospection_v2(t):
     acc = lire("theme-v18/templates/index.liquid")
     def bout(debut, fin):
         i = acc.index(debut); return acc[i:acc.index(fin, i)]
-    meth = bout('<section class="meth" id="methode"', '<section class="vit"') if acc.index('<section class="vit"') > acc.index('<section class="meth"') else bout('<section class="meth" id="methode"', '<section id="travail"')
-    vit = bout('<section class="vit" id="pages"', '<section id="travail"')
-    if '<section class="vit"' in meth:
-        meth = meth[:meth.index('<section class="vit"')]
+    def section(debut):
+        i = acc.index(debut); return acc[i:acc.index("</section>", i) + 10]
+    meth = section('<section class="meth" id="methode"')
+    vit = section('<section class="vit" id="pages"').replace("01 · Le plus demandé : trouver des clients", "La page que reçoit votre prospect")
     css = bout("/* v4 : la méthode */", "/* v4 : le catalogue */") + bout("/* v5 : la vitrine des pages */", "</style>")
     js = bout('<script id="nv-vitrine">', '<script id="nv-labo">')
     sections = (vit + meth).replace('class="wrap"', 'class="nvw"')
