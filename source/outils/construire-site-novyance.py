@@ -257,6 +257,84 @@ def renvoi(cible):
             '<meta http-equiv="refresh" content="0; url=%s"><p><a href="%s">Continuer vers la page</a></p></html>' % (SITE, cible, cible, cible, cible))
 
 
+MESURE = [("On part de vous", "Votre métier, vos clients, vos mots. Pas un modèle qu'on recopie."), ("Le prix est écrit avant", "Vous recevez ce qu'on ferait, le prix et le délai. Vous dites oui ou non."),
+          ("Vous validez tout", "Rien ne part et rien n'est publié sans votre accord."), ("Une seule personne", "Aurélien Ruotte suit votre dossier du début à la fin.")]
+GALERIES = {
+    "pages": ("Ce que reçoit chaque prospect", "Pas un lien vers votre site. Une page faite pour lui", "À vos couleurs, à son nom, avec ce que vous lui proposez. Et vous savez quand il la regarde.",
+              [("nv-ex-traiteur-0.jpg", "maison-verdier.fr/cabinet-arvel", "Votre séminaire de mars, côté table.", "Préparé pour Julie", "#16261D", "#E2B04A", 1),
+               ("nv-ex-lum-0.jpg", "atelier-brune.fr/hotel-des-cimes", "Des luminaires pour vos vingt-quatre chambres.", "Préparé pour Marc", "#0D3136", "#F0A35B", 0),
+               ("nv-ex-agenc-0.jpg", "atelier-cassin.fr/brasserie-du-quai", "La Brasserie du Quai, refaite pour le printemps.", "Préparé pour Hélène", "#10151C", "#C9A063", 1)],
+              ('/pages/prospection-automatisee#pages', "Voir la séquence complète")),
+    "sites": ("Des sites qui vous ressemblent", "Pas un modèle recopié. Un site dessiné pour votre métier", "Vos couleurs, vos photos, vos mots. Lisible sur téléphone, fait pour être trouvé sur Google et dans les réponses des IA.",
+              [("nv-ex-traiteur-0.jpg", "maison-verdier.fr", "Traiteur à Lyon, pour vos équipes.", "Maison Verdier", "#16261D", "#E2B04A", 1),
+               ("nv-ex-lum-0.jpg", "atelier-brune.fr", "Luminaires faits à la main, à vos dimensions.", "Atelier Brune", "#0D3136", "#F0A35B", 0),
+               ("nv-ex-agenc-0.jpg", "atelier-cassin.fr", "Restaurants et commerces, agencés sur mesure.", "Atelier Cassin", "#10151C", "#C9A063", 1)], None),
+    "boutique": ("Une boutique qui donne envie", "Vos produits bien montrés, la commande en trois gestes", "Des fiches claires, de belles photos, le paiement en ligne. Vous êtes prévenu à chaque commande.",
+                 [("nv-ex-lum-1.jpg", "Liseuse Refuge", "Laiton brossé", "à partir de 89 €"), ("nv-ex-agenc-2.jpg", "Bureau Arête", "Chêne massif", "à partir de 420 €"), ("nv-ex-agenc-3.jpg", "Horloge Cime", "Hêtre clair", "à partir de 64 €")], None),
+    "posts": ("Vos réseaux, tenus chaque mois", "Un plan, vos photos, des publications qui partent à l'heure", "Vous envoyez vos photos par message. On écrit, vous validez, on publie.",
+              [("nv-ex-traiteur-1.jpg", "Mardi 9 h", "Le menu du marché de la semaine."), ("nv-ex-traiteur-2.jpg", "Jeudi 12 h", "Un buffet pour quarante, installé en vingt minutes."), ("nv-ex-traiteur-3.jpg", "Samedi 18 h", "La grande table de vendredi soir.")], None)}
+
+
+def galerie(nom):
+    e = html.escape
+    sur, h2, lead, items, lien = GALERIES[nom]
+    if nom in ("pages", "sites"):
+        corps = "".join('<figure class="gx-f%s" style="--c1:%s;--c2:%s"><p class="gx-b"><i></i><i></i><i></i><span>%s</span></p><div class="gx-h"><img src="/assets/%s" alt="" loading="lazy" width="750" height="450"><div><em>%s</em><b>%s</b></div></div></figure>'
+                        % (" serif" if sf else "", c1, c2, e(u), img, e(k), e(t)) for img, u, t, k, c1, c2, sf in items)
+    elif nom == "boutique":
+        corps = "".join('<figure class="gx-pr"><img src="/assets/%s" alt="%s" loading="lazy" width="640" height="480"><figcaption><b>%s</b><span>%s</span><em>%s</em></figcaption><i>Ajouter au panier</i></figure>' % (img, e(n), e(n), e(x), e(p)) for img, n, x, p in items)
+        corps += '<p class="gx-t" aria-hidden="true"><em>✓</em><span><b>Nouvelle commande</b><small>2 articles, payée en ligne</small></span></p>'
+    else:
+        corps = "".join('<figure class="gx-po"><img src="/assets/%s" alt="" loading="lazy" width="640" height="480"><figcaption><em>%s</em><span>%s</span></figcaption></figure>' % (img, e(q), e(t)) for img, q, t in items)
+    return ('<section class="gx gx-%s"><div class="wrap"><p class="gx-s">%s</p><h2>%s<span class="dot">.</span></h2><p class="gx-l">%s</p><div class="gx-g">%s</div><p class="gx-m"><b>Exemples fictifs</b> Noms et prix inventés. %s</p></div></section>'
+            % (nom, e(sur), e(h2), e(lead), corps, '<a href="%s">%s</a>' % lien if lien else "Le vôtre est dessiné pour vous."))
+
+
+def bande_mesure(points=MESURE):
+    e = html.escape
+    return ('<section class="mes mes-n"><div class="wrap"><h2>Toujours sur mesure<span class="dot">.</span></h2><ul>%s</ul></div></section>' % "".join("<li><b>%s</b>%s</li>" % (e(x), e(y)) for x, y in points))
+
+
+def galerie_pour(url, axe):
+    if url == "/pages/gestion-reseaux-sociaux":
+        return "posts"
+    if axe == "ecommerce" or url in ("/pages/fiches-produits-shopify", "/pages/gestion-revendeurs"):
+        return "boutique"
+    if axe == "prospection" or url in ("/pages/prospection-marque-blanche", "/pages/travailler-avec-les-syndics", "/pages/artisans-mairies", "/pages/commerces-repris"):
+        return "pages"
+    return None
+
+CSS_GX = r"""
+.gx{padding:clamp(44px,6vw,84px) 0 0}.gx-s{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-d);margin:0 0 10px}.gx-l{max-width:60ch;margin:14px 0 0;color:var(--muted);font-size:clamp(16px,1.4vw,19px);line-height:1.5}
+.gx-g{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.8vw,24px);margin-top:clamp(24px,3vw,40px)}.gx figure{margin:0}
+.gx-f{border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 40px 70px -44px rgba(72,39,25,.6);transition:transform .35s cubic-bezier(.2,1.3,.4,1)}.gx-f:hover{transform:translateY(-8px) rotate(-.6deg)}
+.gx-f:nth-child(2){transform:translateY(22px)}.gx-f:nth-child(2):hover{transform:translateY(12px) rotate(.6deg)}
+.gx-b{display:flex;align-items:center;gap:5px;margin:0;padding:9px 12px;background:#F1EAE4}.gx-b i{width:8px;height:8px;border-radius:50%;background:#D8CCC3}.gx-b i:first-child{background:var(--accent)}
+.gx-b span{flex:1;margin-left:8px;padding:5px 12px;border-radius:99px;background:#fff;font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.gx-h{position:relative;aspect-ratio:4/3.4;overflow:hidden;background:var(--c1)}.gx-h img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s}.gx-f:hover img{transform:scale(1.08)}
+.gx-h::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,color-mix(in srgb,var(--c1) 94%,transparent) 8%,color-mix(in srgb,var(--c1) 30%,transparent) 70%)}
+.gx-h div{position:absolute;z-index:1;left:0;right:0;bottom:0;padding:clamp(14px,1.8vw,22px);display:grid;gap:8px;color:#fff}
+.gx-h em{font-style:normal;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--c2)}.gx-h b{font:700 clamp(18px,1.9vw,25px)/1.1 var(--f-display);letter-spacing:-.02em}.gx-f.serif b{font-family:Georgia,"Times New Roman",serif;font-weight:500}
+.gx-pr,.gx-po{position:relative;border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -44px rgba(72,39,25,.6);transition:transform .35s cubic-bezier(.2,1.3,.4,1)}.gx-pr:hover,.gx-po:hover{transform:translateY(-8px)}
+.gx-pr img,.gx-po img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
+.gx-pr figcaption{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:16px 18px 8px}.gx-pr b{font:700 18px/1.2 var(--f-display)}.gx-pr span{grid-row:2;color:var(--muted);font-size:14px}.gx-pr em{grid-row:1/3;align-self:center;font-style:normal;font-weight:700;font-size:15px}
+.gx-pr i{display:block;margin:8px 18px 18px;padding:12px;border-radius:99px;background:var(--ink);color:#fff;font-style:normal;font-weight:700;font-size:14.5px;text-align:center}
+.gx-t{position:absolute;right:-6px;top:-18px;display:flex;align-items:center;gap:12px;margin:0;padding:12px 18px 12px 12px;border-radius:18px;background:#fff;box-shadow:0 24px 50px -20px rgba(72,39,25,.6);animation:gx-t 4.5s cubic-bezier(.2,1.5,.35,1) infinite}
+.gx-t em{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#2F8F5B;color:#fff;font-style:normal;font-weight:800}.gx-t span{display:grid;gap:2px;font-size:14px}.gx-t small{color:var(--muted);font-size:12.5px}
+@keyframes gx-t{0%,12%{opacity:0;transform:translateY(-16px) scale(.9)}20%,86%{opacity:1;transform:none}94%,100%{opacity:0;transform:translateY(-10px)}}
+.gx-po figcaption{display:grid;gap:8px;padding:14px 18px 18px;font-size:15px;line-height:1.4}.gx-po em{justify-self:start;font-style:normal;font-size:12px;font-weight:700;padding:6px 11px;border-radius:99px;background:#EAF5EE;color:#2F8F5B}.gx-po em::before{content:"Programmé · "}
+.gx-m{margin:clamp(34px,4vw,48px) 0 0;font-size:13.5px;color:var(--muted)}.gx-m b{color:var(--ink2,var(--ink));margin-right:8px}.gx-m a{color:inherit;font-weight:700}
+.mes-n{padding-top:clamp(44px,6vw,84px)}
+@media (max-width:860px){.gx-g{grid-template-columns:minmax(0,1fr)}.gx-f:nth-child(2){transform:none}.gx-t{right:8px;top:-22px}.gx-h{aspect-ratio:16/10}}
+@media (prefers-reduced-motion:reduce){.gx-t{animation:none}}
+"""
+
+
+CSS_MES = r""".mes{padding:clamp(48px,6vw,88px) 0 0}.mes ul{list-style:none;margin:clamp(22px,3vw,36px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(18px,3vw,40px);border-top:2px solid var(--ink2)}
+.mes li{padding:22px 0;color:var(--muted);line-height:1.5}.mes li b{display:block;font:700 19px/1.2 var(--f-display);color:var(--ink2);margin-bottom:8px}
+@media (max-width:960px){.mes ul{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:640px){.mes ul{grid-template-columns:minmax(0,1fr)}}
+"""
+
 def prospection_v2(t):
     """Page prospection : la méthode et la vitrine des pages de l'accueil, insérées sous l'en-tête."""
     acc = lire("theme-v18/templates/index.liquid")
@@ -291,6 +369,7 @@ def prospection_v2(t):
     ):
         assert t.count(a) == 1, a[:50]
         t = t.replace(a, b, 1)
+    t = t.replace("Un agent IA prépare et envoie les messages.", "Nos outils préparent et envoient les messages, à partir de ce qu'on a lu sur chaque entreprise.")
     return t.replace("</body>", js + "</body>", 1)
 
 
@@ -625,7 +704,10 @@ def pages_axes(sortie):
                   % "".join("<li><b>%s</b>%s</li>" % (e(x), e(y)) for x, y in d["mesure"])) if d.get("mesure") else ""
         if familles:
             sommaire = sommaire.replace("Tous les services et leurs prix", "Un ordre d'idée des prix de départ")
-        main = top + cas + familles + mesure + sommaire + demo + montre(d.get("montre")) + repere(d.get("repere")) + bloc + etapes + perim + faq + voisins
+        gx = galerie_pour(url, d["axe"])
+        if not mesure:
+            mesure = bande_mesure()
+        main = top + cas + familles + (galerie(gx) if gx else "") + mesure + sommaire + demo + montre(d.get("montre")) + repere(d.get("repere")) + bloc + etapes + perim + faq + voisins
         t = re.sub(r'<section class="top">.*(?=<section class="end")', lambda m: main + "\n  ", t, count=1, flags=re.S)
         t = re.sub(r'<h2>Votre devis, demain.*?</p>', lambda m: '<h2>Parlons-en<span class="dot">.</span></h2><p class="lead">Dites-nous en deux lignes ce que vous vendez et ce qui vous manque. Aurélien vous répond sous 24 h ouvrées.</p>', t, count=1, flags=re.S)
         t = t.replace("Recevoir mon devis sous 24 h", "Envoyer ma demande").replace('class="g">Devis sous 24 h', 'class="g">Écrire').replace("Votre devis arrive sous 24 h, par mail.", "Aurélien vous répond sous 24 h ouvrées.")
@@ -645,7 +727,7 @@ def pages_axes(sortie):
         ld = [service, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in d["faq"]]},
               {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i, "name": n, "item": SITE + u} for i, (n, u) in enumerate(chemin, 1)]}]
         t = re.sub(r'<script type="application/ld\+json">.*?</script>', lambda m: "\n".join('<script type="application/ld+json">%s</script>' % json.dumps(o, ensure_ascii=False) for o in ld), t, count=1, flags=re.S)
-        t = t.replace("</style>", CSS_SITES + CSS_AXES + (CSS_ESSAI if d.get("essai") or d.get("montre") or d.get("repere") else "") + (CSS_DEMO if demo else "") + "</style>", 1)
+        t = t.replace("</style>", CSS_SITES + CSS_AXES + CSS_GX + (CSS_ESSAI if d.get("essai") or d.get("montre") or d.get("repere") else "") + (CSS_DEMO if demo else "") + "</style>", 1)
         t = t.replace("</body>", '<script src="/assets/nv-contact.js" defer></script>\n</body>', 1)
         ecrire(sortie, url, t)
         urls.append(url)
@@ -878,6 +960,10 @@ def main():
     urls = []
     for src, url in PAGES.items():
         page = liquid(lire(src), url)
+        if url == "/pages/site-internet":
+            i = page.index("</section>") + 10
+            page = page[:i] + galerie("sites") + bande_mesure() + page[i:]
+            page = page.replace("</style>", CSS_MES + CSS_GX + "</style>", 1)
         if "</body>" in page:
             page = page.replace("</body>", '<script src="/assets/nv-contact.js" defer></script>\n</body>', 1)
         ecrire(sortie, url, page)
