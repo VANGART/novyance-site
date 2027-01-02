@@ -276,6 +276,7 @@ def prospection_v2(t):
             ".hd h1{font-size:clamp(30px,4.2vw,48px);line-height:1.06;letter-spacing:-.03em}.hd-p{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}"
             ".hd-p li{padding:9px 15px;border-radius:99px;background:#fff;font-size:14.5px;font-weight:600;box-shadow:inset 0 0 0 1.5px var(--hair)}.hd-p li::before{content:'✓ ';color:var(--accent-d)}.devis-m b{color:var(--ink)}"
             "@media (max-width:640px){.nvw{padding:0 20px}}")
+    css, js = liquid(css, "/pages/prospection-automatisee"), liquid(js, "/pages/prospection-automatisee")
     t = t.replace("</style>", base + css + "</style>", 1)
     t = t.replace('<main class="wrap">', '<main><div class="wrap">', 1)
     assert t.count('<div class="rte">') == 1 and t.count("</main>") == 1
