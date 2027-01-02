@@ -226,6 +226,11 @@ def insecables(t):
 
 def ecrire(sortie, url, contenu):
     contenu = insecables(contenu)
+    # iPhone : Safari zoome dans un champ écrit en moins de 16 px, et les anciens Safari veulent le préfixe du flou
+    if "ios-16" not in contenu:
+        contenu = contenu.replace("</head>", '<style id="ios-16">@media (max-width:760px){input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:16px!important}}</style></head>', 1)
+    contenu = re.sub(r"-webkit-backdrop-filter:[^;}]*;", "", contenu)
+    contenu = re.sub(r"(?<!-webkit-)backdrop-filter:(blur\([^)]*\)(?: saturate\([^)]*\))?)", r"-webkit-backdrop-filter:\1;backdrop-filter:\1", contenu)
     for u in ATTENTE:  # aucun lien vers une page en attente
         contenu = re.sub(r'<li><a href="%s">.*?</a></li>\s*' % re.escape(u), '', contenu, flags=re.S)
     if url != "/":  # l'accueil a son propre menu et son propre pied de page
