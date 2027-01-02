@@ -72,7 +72,7 @@
   .dot{color:var(--orange);}
   .btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;padding:13px 22px;border-radius:100px;background:var(--orange);color:var(--ink);border:0;cursor:pointer;text-decoration:none;transition:background .3s,box-shadow .35s;}
   .btn:hover{background:#FF7A3A;box-shadow:0 12px 28px -14px rgba(255,104,31,.7);}
-  header{position:sticky;top:0;z-index:50;background:rgba(243,246,250,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--hair-2);}
+  header{position:sticky;top:0;z-index:50;background:rgba(243,246,250,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--hair-2);}
   header .wrap{max-width:1180px;display:flex;justify-content:space-between;align-items:center;height:62px;}
   .brand{font-family:var(--t);font-weight:700;font-size:20px;letter-spacing:-.03em;text-decoration:none;}
   header .rt{display:flex;gap:18px;align-items:center;font-size:13.5px;font-weight:500;}
@@ -199,7 +199,7 @@
 .vp-art::after{content:"";position:absolute;right:6%;top:14%;width:min(38%,340px);aspect-ratio:4/5;border-radius:22px;background:linear-gradient(160deg,color-mix(in srgb,var(--c2) 70%,#fff),color-mix(in srgb,var(--c1) 70%,var(--c2)));box-shadow:0 40px 80px -30px rgba(0,0,0,.7),inset 0 0 0 1px rgba(255,255,255,.25);transform:rotate(4deg)}
 .vp-n,.vp-hc{position:relative}.vp-n{display:flex;justify-content:space-between;align-items:center;gap:12px}
 .vp-l{display:flex;align-items:center;gap:10px}.vp-l em,.vp-s em{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--c2);color:var(--c1);font:800 14px/1 var(--f-display);font-style:normal}.vp-l b{font-size:16px}
-.vp-pour{padding:8px 14px;border-radius:99px;background:rgba(255,255,255,.14);backdrop-filter:blur(8px);font-size:13px;font-weight:600}
+.vp-pour{padding:8px 14px;border-radius:99px;background:rgba(255,255,255,.14);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);font-size:13px;font-weight:600}
 .vp-hc{max-width:min(620px,58%)}.vp-k{font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--c2)}
 .vp-h h3{font:700 clamp(30px,4.6vw,58px)/1.02 var(--f-display);letter-spacing:-.03em;margin:12px 0 14px;text-wrap:balance}
 .vp-h p{font-size:clamp(15px,1.4vw,18px);line-height:1.5;opacity:.9;max-width:46ch}
@@ -280,7 +280,7 @@ img.vp-art{animation:vp-z 22s ease-in-out infinite alternate}@keyframes vp-z{fro
 .vit-s button::before,.vit-s button::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:100%;border-radius:3px;background:rgba(255,255,255,.28)}
 .vit-s button::after{background:#fff;transform:scaleX(0);transform-origin:left}.vit-s .fait button::after{transform:none}.vit-s .fait button,.vit-s .en button{color:#fff}
 .vit-s .en button::after{animation:vs-p 2s linear both}.vit-s li:nth-child(3).en button::after{animation-duration:3.3s}.vit-s li:nth-child(4).en button::after{animation-duration:5.2s}@keyframes vs-p{to{transform:none}}
-.vit-ov{position:absolute;z-index:4;inset:0;display:grid;place-items:center;padding:58px 18px 18px;background:color-mix(in srgb,var(--c1,#111) 72%,transparent);backdrop-filter:blur(10px);opacity:0;pointer-events:none;transition:opacity .35s}
+.vit-ov{position:absolute;z-index:4;inset:0;display:grid;place-items:center;padding:58px 18px 18px;background:color-mix(in srgb,var(--c1,#111) 72%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);opacity:0;pointer-events:none;transition:opacity .35s}
 .vit-ov.on{opacity:1}
 .vo-c{width:min(520px,100%);padding:clamp(18px,2.4vw,26px);border-radius:22px;background:#fff;color:var(--ink);box-shadow:0 50px 90px -30px rgba(0,0,0,.7);animation:vo-pop .55s cubic-bezier(.2,1.5,.35,1) both}
 @keyframes vo-pop{from{opacity:0;transform:translateY(40px) scale(.86) rotate(-2deg)}}
@@ -310,6 +310,10 @@ img.vp-art{animation:vp-z 22s ease-in-out infinite alternate}@keyframes vp-z{fro
 @keyframes vo-n{from{opacity:0;transform:translateY(26px) scale(.8)}}
 @media (max-width:760px){.vo-fin{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr;justify-items:center;gap:10px}.vo-t{font-size:30px;text-align:center}.vo-t em{display:inline}.vo-tel{width:230px;height:100%;transform:none;animation-name:vo-n}}
 @media (prefers-reduced-motion:reduce){.vo-t,.vo-tel,.vo-n{animation:none}}
+
+/* iPhone : pas de zoom au clic dans un champ, étapes plus faciles à toucher */
+@media (max-width:760px){input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:16px!important}}
+.vit-s button{position:relative}.vit-s button::after{content:"";position:absolute;inset:-12px 0 -14px}
 </style>
 
 
@@ -339,7 +343,7 @@ img.vp-art{animation:vp-z 22s ease-in-out infinite alternate}@keyframes vp-z{fro
 
 
 <meta name="request-id" content="b922ccbd-b491-4e4e-8e0c-6f9c870981e2-1793639243"        >
-</head>
+<style id="ios-16">@media (max-width:760px){input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:16px!important}}</style></head>
 <body>
 
 <header>
