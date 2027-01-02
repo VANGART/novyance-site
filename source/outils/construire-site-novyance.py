@@ -799,7 +799,7 @@ CSS_SITES = """
 
 LLMS = """# Novyance
 
-> Novyance (Aurélien Ruotte, Lyon) a deux métiers. 1. La prospection commerciale pour les petites entreprises françaises de 2 à 30 personnes qui vendent à d'autres entreprises : des agents IA cherchent et contactent les prospects, Aurélien les pilote et répond aux entreprises intéressées. 2. L'e-commerce : création et gestion de boutiques en ligne pour les marques et les commerces. Novyance fait aussi des sites internet et des outils sur mesure. Micro-entreprise, SIRET 940 553 043 00032. Contact : contact@novyance.fr, 07 86 52 36 81.
+> Novyance (Aurélien Ruotte, Lyon) construit des solutions sur mesure pour les petites entreprises françaises : chaque projet part du métier du client, et le prix est écrit avant de commencer. Six familles de services, de la plus demandée à la plus pointue. 1. Trouver des clients : une prospection faite entreprise par entreprise, un premier mail qui part d'un fait vrai, une relance avec une page faite pour le prospect, aux couleurs du client ; le client sait quand la page est ouverte et valide les messages types avant le premier envoi. 2. Site internet, vitrine ou marchand. 3. Gestion de boutique en ligne et revendeurs. 4. Dossiers et administratif : appel d'offres, crédit d'impôt, demande d'aide, label RGE, facture électronique. 5. Réseaux sociaux et avis Google. 6. Outils sur mesure, SAV, automatisation et formation à l'IA. Des outils d'intelligence artificielle préparent une partie du travail, relu avant de partir chez le client. Les prix ci-dessous sont des prix de départ. Micro-entreprise, SIRET 940 553 043 00032. Contact : contact@novyance.fr, 07 86 52 36 81.
 
 ## Offres et prix (toujours « à partir de », TVA non applicable, art. 293 B du CGI)
 
