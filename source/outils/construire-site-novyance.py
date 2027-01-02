@@ -257,6 +257,43 @@ def renvoi(cible):
             '<meta http-equiv="refresh" content="0; url=%s"><p><a href="%s">Continuer vers la page</a></p></html>' % (SITE, cible, cible, cible, cible))
 
 
+def prospection_v2(t):
+    """Page prospection : la méthode et la vitrine des pages de l'accueil, insérées sous l'en-tête."""
+    acc = lire("theme-v18/templates/index.liquid")
+    def bout(debut, fin):
+        i = acc.index(debut); return acc[i:acc.index(fin, i)]
+    def section(debut):
+        i = acc.index(debut); return acc[i:acc.index("</section>", i) + 10]
+    meth = section('<section class="meth" id="methode"')
+    vit = section('<section class="vit" id="pages"').replace("01 · Le plus demandé : trouver des clients", "La page que reçoit votre prospect")
+    css = bout("/* v4 : la méthode */", "/* v4 : le catalogue */") + bout("/* v5 : la vitrine des pages */", "</style>")
+    js = bout('<script id="nv-vitrine">', '<script id="nv-labo">')
+    sections = (vit + meth).replace('class="wrap"', 'class="nvw"')
+    base = (":root{--accent:#FF681F;--accent-d:#C2470F;--good:#2F8F5B;--card:#fff;--r:20px;--f-display:'Space Grotesk','Helvetica Neue',Arial,sans-serif;--f-body:'DM Sans','Helvetica Neue',Arial,sans-serif}"
+            "html{overflow-x:clip}.nvw{max-width:1180px;margin:0 auto;padding:0 28px}.nv2 h2{font:700 clamp(30px,4.4vw,52px)/1.04 var(--f-display);letter-spacing:-.03em;margin:0}.nv2 h3{margin:0}.nv2 p{margin:0}"
+            ".nv2 .dot{color:var(--accent)}.sec-head{display:grid;gap:18px;max-width:820px;margin-bottom:clamp(28px,4vw,48px)}.nv2 .sur{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-d)}"
+            ".nv2 .lead{font-size:clamp(17px,1.5vw,20px);line-height:1.5;max-width:60ch}.nv2 .mini{font-size:13.5px;color:var(--muted)}.nv2 section{margin:0}.hd{padding-bottom:44px}"
+            ".hd h1{font-size:clamp(30px,4.2vw,48px);line-height:1.06;letter-spacing:-.03em}.hd-p{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}"
+            ".hd-p li{padding:9px 15px;border-radius:99px;background:#fff;font-size:14.5px;font-weight:600;box-shadow:inset 0 0 0 1.5px var(--hair)}.hd-p li::before{content:'✓ ';color:var(--accent-d)}.devis-m b{color:var(--ink)}"
+            "@media (max-width:640px){.nvw{padding:0 20px}}")
+    css, js = liquid(css, "/pages/prospection-automatisee"), liquid(js, "/pages/prospection-automatisee")
+    t = t.replace("</style>", base + css + "</style>", 1)
+    t = t.replace('<main class="wrap">', '<main><div class="wrap">', 1)
+    assert t.count('<div class="rte">') == 1 and t.count("</main>") == 1
+    t = t.replace('<div class="rte">', '</div><div class="nv2">' + sections + '</div><div class="wrap"><div class="rte">', 1).replace("</main>", "</div></main>", 1)
+    for a, b in (
+        ("Prospection commerciale à la commission : on cherche, vous rencontrez les intéressés", "Prospection commerciale à la commission. On cherche vos clients un par un, vous rencontrez les intéressés"),
+        ("Vous n'avez ni commercial ni soirées à y passer. Novyance fait de la prospection automatisée pour les TPE et PME qui vendent aux pros : nos agents IA cherchent et écrivent en votre nom, Aurélien répond aux intéressés. À la commission, vous payez 490 € au lancement, puis 15 % des ventes signées. Ou un prix fixe, dès 390 € par mois.",
+         "Pas un mail envoyé à mille adresses. On choisit chaque entreprise, on lui écrit en votre nom, et elle reçoit une page faite pour elle, à vos couleurs. Vous savez qui l'a ouverte. On relance au bon moment, et vous rencontrez les intéressés.</p><ul class=\"hd-p\"><li>Une recherche entreprise par entreprise</li><li>Une page à son nom pour chaque prospect</li><li>Vous savez qui l'a ouverte</li><li>Payé en partie sur vos ventes signées</li></ul><p hidden>"),
+        ('<h2 id="prix">Le prix</h2>', '<h2 id="prix">Le prix</h2><p><strong>Toujours sur mesure.</strong> Ce sont des prix de départ. Le vôtre dépend de ce que vous vendez et à qui : il est écrit avant de commencer.</p>'),
+        ("<h2>Qui fait le travail : des agents, et une personne qui répond</h2>", "<h2>Qui fait le travail</h2>"),
+        ("<strong>Les agents.</strong> Chacun a une tâche précise. L'un cherche des entreprises, un autre vérifie les informations, un autre écrit.", "<strong>Nos outils.</strong> Ils lisent l'actualité et le site de chaque entreprise, vérifient les informations et préparent le message et la page."),
+    ):
+        assert t.count(a) == 1, a[:50]
+        t = t.replace(a, b, 1)
+    return t.replace("</body>", js + "</body>", 1)
+
+
 def date_fr(d):
     return d.strftime("%d/%m/%Y")
 
@@ -555,7 +592,7 @@ def pages_axes(sortie):
         url, c, b = d["url"], d["carte"], d.get("bloc")
         axe, tete = tetes[d["axe"]]
         t = liquid(lire("theme-v18/templates/page.sites.liquid"), url)
-        carte = ('<div class="devis" aria-label="%s"><div class="devis-h"><b>%s</b><span>%s</span></div>%s<div class="total"><span>%s</span><div><b>%s</b><small>%s</small></div></div><p class="devis-p">%s</p></div>'
+        carte = ('<div class="devis" aria-label="%s"><div class="devis-h"><b>%s</b><span>%s</span></div>%s<div class="total"><span>%s</span><div><b>%s</b><small>%s</small></div></div><p class="devis-p">%s</p><p class="devis-p devis-m"><b>Toujours sur mesure.</b> C\'est un prix de départ : le vôtre est calculé pour vous et écrit avant de commencer.</p></div>'
                  % (e(c["titre"]), e(c["titre"]), e(c["sous"]), "".join('<div class="ligne inc"><span>%s</span><span>%s</span></div>' % (e(x), e(y)) for x, y in c["lignes"]),
                     e(c["total"]), e(c["prix"]), e(c["suite"]), e(c["note"])))
         fil = '<p class="fil"><a href="/">Accueil</a> · %s%s</p>' % ('' if url == tete else '<a href="%s">%s</a> · ' % (tete, e(axe)), e(d["lien"]))
@@ -848,6 +885,8 @@ def main():
             urls.append(url)
     for src, url in LIVE.items():
         page = nettoyer(lire(src), url)
+        if url == "/pages/prospection-automatisee":
+            page = prospection_v2(page)
         ecrire(sortie, url, page)
         if not re.search(r'<meta name="robots" content="[^"]*noindex', page):
             urls.append(url)
